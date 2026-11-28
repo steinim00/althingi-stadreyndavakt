@@ -140,7 +140,7 @@ def _hero_panel(pid: str, label: str, subset: list, active: bool) -> str:
     if wrong:
         f = wrong[0]
         body = (
-            '<article class="hero-item">'
+            '<article class="hero-item">' + _party_logo(f["party"])
             + ('<span class="pill wrong confirmed">Staðfest rangt</span>' if f.get("confirmed") else "") +
             f'<p class="hero-date">{E(_pretty(f["date"]))} · {E(f["speaker"])} · {E(f["party"])}</p>'
             f'<h3>{E(f["title"])}</h3>'
@@ -196,6 +196,19 @@ def _wrong_sorted(items: list) -> list:
     return sorted(items, key=lambda f: (bool(f.get("confirmed")), _parse(f["date"])), reverse=True)
 
 
+# Merki flokka (sótt af Kjóstu rétt, hýst í docs/flokkar/)
+PARTY_LOGO = {"Samfylkingin": "samfylkingin", "Viðreisn": "vidreisn", "Flokkur fólksins": "flokkur-folksins",
+              "Sjálfstæðisflokkurinn": "sjalfstaedisflokkurinn", "Framsókn": "framsoknarflokkurinn",
+              "Miðflokkurinn": "midflokkurinn"}
+
+
+def _party_logo(party: str) -> str:
+    slug = PARTY_LOGO.get(party)
+    if not slug:
+        return ""
+    return f'<img class="plogo" src="flokkar/{slug}.png" alt="{E(party)}" title="{E(party)}" loading="lazy">'
+
+
 def _anchor(f: dict) -> str:
     return re.sub(r"[^A-Za-z0-9_-]", "-", str(f.get("key", "")))
 
@@ -215,7 +228,7 @@ def card(f: dict) -> str:
         pill = "Staðfest rangt"
     return (
         f'<article class="card" id="{_anchor(f)}" data-s="{f["status"]}"{" data-confirmed" if conf else ""} {_attrs(f)}>\n'
-        f'  <span class="pill {f["status"]}{" confirmed" if conf else ""}">{pill}</span>\n'
+        f'  {_party_logo(f["party"])}<span class="pill {f["status"]}{" confirmed" if conf else ""}">{pill}</span>\n'
         f'  <h3>{E(f["speaker"])}</h3>\n'
         f'  <p class="who">{E(f["party"])} · {E(_pretty(f["date"]))}{_permalink(f)}</p>\n'
         f'  <p class="topic">{E(f["title"])}</p>\n'
@@ -264,7 +277,7 @@ def render(root: Path) -> None:
         cards.append(_head("new", "Óyfirfarið", "Tölur og fullyrðingar sem hafa verið dregnar út úr ræðum en ekki sannreyndar enn. Þær eru hvorki staðfestar né hraktar."))
         for c in sorted(cands, key=lambda c: _parse(c["date"]), reverse=True)[:5000]:
             cards.append(
-                f'<article class="card" id="{_anchor(c)}" data-s="new" {_attrs(c)}>\n  <span class="pill new">Óyfirfarið</span>\n'
+                f'<article class="card" id="{_anchor(c)}" data-s="new" {_attrs(c)}>\n  {_party_logo(c["party"])}<span class="pill new">Óyfirfarið</span>\n'
                 f'  <h3>{E(c["speaker"])}</h3>\n  <p class="who">{E(c["party"])} · {E(_pretty(c["date"]))}</p>\n'
                 f'{_speech_block({**c, "speaker": c["speaker"], "party": c["party"]})}\n</article>'
             )
