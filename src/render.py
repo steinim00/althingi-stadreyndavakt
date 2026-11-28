@@ -333,7 +333,7 @@ def render(root: Path) -> None:
             f'  <div class="np-strip"><span>{strip_left}</span><span id="np-date">Reykjavík, {today.day}. {MONTHS[today.month - 1]}</span><span>Verð: ókeypis</span></div>\n'
             '  <div class="np-mast">\n'
             f'    <div class="np-note"><b>Næsti þingfundur</b>{next_note or "óákveðinn"}</div>\n'
-            '    <a class="np-title" href="index.html">Staðreyndavakt Alþingis</a>\n'
+            '    <a class="np-title" href="index.html"><img src="masthead.svg" alt="Staðreyndavakt Alþingis" width="886" height="83"></a>\n'
             '    <div class="np-note"><b>Allir flokkar</b>fá sömu mælistiku. Heimildir fylgja.</div>\n'
             '  </div>\n'
             f'  <nav class="np-nav" aria-label="Flýtileiðir">{nav}</nav>\n'
