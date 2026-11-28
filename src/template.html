@@ -401,7 +401,7 @@ footer { display: block; border-radius: 12px; margin-top: 44px; border-top: 0; }
 @media print { .np-note { display: none; } }
 
 @media (min-width: 1500px) { .results { grid-template-columns: repeat(3, minmax(0, 1fr)); } .three { grid-template-columns: repeat(3, 1fr); } }
-.hero { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); }
+@media (min-width: 861px) { .hero { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); } }
 
 /* Veðrað og notað: eins og gamall Moggi */
 body { background-color: var(--bg);
@@ -439,6 +439,15 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
 .card[data-confirmed] { --card-bg: linear-gradient(to right, var(--wrong) 0 9px, transparent 9px), linear-gradient(var(--wrong-bg), var(--surface) 120px), var(--surface); }
 .card, .hero-main, .hero .agenda { padding-left: 24px; padding-right: 22px; }
 @media print { .card::before, .card::after, .hero-main::before, .hero-main::after, .hero .agenda::before, .hero .agenda::after { display: none; } .card, .hero-main, .hero .agenda { filter: none; border: 1px solid #999 !important; } }
+
+/* Merki flokks í hægra horni spjalds */
+.plogo { position: absolute; top: 14px; right: 18px; height: 46px; width: auto; max-width: 52px; object-fit: contain; z-index: 1; filter: drop-shadow(0 1px 1px rgba(60, 40, 10, .25)); }
+.card { position: relative; }
+.card .pill, .card h3, .card .who { max-width: calc(100% - 70px); }
+.hero-item { padding-right: 70px; min-height: 60px; }
+.hero-item .plogo { top: 22px; right: 26px; height: 58px; max-width: 64px; }
+@media (max-width: 560px) { .plogo { height: 36px; max-width: 42px; top: 12px; right: 14px; } .hero-item { padding-right: 0; } .hero-item .plogo { position: static; float: right; height: 42px; margin: 0 0 8px 12px; } }
+@media print { .plogo { filter: none; } }
 .hidden { display: none; }
 @media (prefers-reduced-motion: no-preference) { .filters button { transition: background .15s; } }
 </style>
