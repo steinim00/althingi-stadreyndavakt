@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="is"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Staðreyndavakt Alþingis — útlit frá 1913 (hönnunartillaga)</title>
+<style>
+@font-face{font-family:"OldStd";src:url(fonts/OldStandardTT-400.ttf);font-weight:400}
+@font-face{font-family:"OldStd";src:url(fonts/OldStandardTT-700.ttf);font-weight:700}
+@font-face{font-family:"OldStd";src:url(fonts/OldStandardTT-400i.ttf);font-weight:400;font-style:italic}
+@font-face{font-family:"Fell";src:url(fonts/IMFellEnglish-400.ttf)}
+@font-face{font-family:"Fell";src:url(fonts/IMFellEnglish-400i.ttf);font-style:italic}
+@font-face{font-family:"Fraktur";src:url(fonts/UnifrakturMaguntia-400.ttf)}
+:root{--paper:#ede3c8;--ink:#1d1812;--red:#8c1b11;--rule:#2a241b}
+*{box-sizing:border-box;border-radius:0}
+body{margin:0;background:#cfc3a3;font-family:"OldStd",Georgia,serif;color:var(--ink);line-height:1.5}
+.page{max-width:1120px;margin:24px auto;padding:34px 44px 40px;background:var(--paper);position:relative;box-shadow:0 0 0 1px #b8a982,0 18px 50px rgba(40,25,5,.35);
+  background-image:radial-gradient(ellipse at 50% 40%,rgba(255,250,230,.55),rgba(150,120,60,.18) 100%)}
+.page::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.35;mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .27 0 0 0 0 .12 0 0 0 .55 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.page>*{position:relative}
+.topline{display:flex;justify-content:space-between;font-family:"Fell",serif;font-size:14px;letter-spacing:.06em;text-transform:uppercase;border-top:3px double var(--rule);border-bottom:1px solid var(--rule);padding:5px 2px}
+.mast{display:grid;grid-template-columns:200px 1fr 200px;gap:20px;align-items:center;padding:14px 0 10px}
+.mast h1{font-family:"Fraktur","OldStd",serif;font-weight:400;font-size:76px;line-height:1;margin:0;text-align:center;letter-spacing:.01em}
+.box{border:1px solid var(--rule);outline:1px solid var(--rule);outline-offset:3px;padding:7px 9px;font-size:13px;text-align:center;line-height:1.35}
+.box b{display:block;font-family:"Fell",serif;text-transform:uppercase;letter-spacing:.08em;font-size:12px;border-bottom:1px solid var(--rule);margin-bottom:4px;padding-bottom:3px}
+.motto{text-align:center;font-style:italic;font-size:16px;border-top:1px solid var(--rule);border-bottom:3px double var(--rule);padding:5px 0;margin-bottom:6px}
+nav{text-align:center;font-family:"Fell",serif;text-transform:uppercase;letter-spacing:.2em;font-size:14px;padding:4px 0 12px;border-bottom:1px solid var(--rule)}
+nav span{margin:0 14px}
+nav i{font-style:normal}
+.grid{display:grid;grid-template-columns:2.1fr 1fr;gap:0;margin-top:18px}
+.main{padding-right:26px;border-right:1px solid var(--rule)}
+.side{padding-left:26px}
+.kicker{margin:0 0 4px;font-family:"Fell",serif;text-transform:uppercase;letter-spacing:.12em;font-size:13px}
+.stamp{display:inline-block;border:2px solid var(--red);color:var(--red);padding:1px 8px;font-weight:700;letter-spacing:.14em;transform:rotate(-1.5deg);margin-right:8px}
+.lead h2{font-size:50px;line-height:1.02;margin:6px 0 8px;font-weight:700;text-align:center;letter-spacing:-.01em}
+.lead .kicker{text-align:center}
+.byline{text-align:center;font-family:"Fell",serif;font-style:italic;font-size:16px;margin:0 0 10px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:3px 0}
+.lead .body{column-count:2;column-gap:26px;column-rule:1px solid var(--rule);text-align:justify;hyphens:auto;font-size:16.5px}
+.lead .body p{margin:0 0 8px}
+.lead .body p:first-child::first-letter{font-size:3.4em;float:left;line-height:.85;padding:4px 6px 0 0;font-weight:700}
+.quote{font-style:italic}
+.srcs{font-size:13px;margin:6px 0 0;border-top:1px solid var(--rule);padding-top:4px}
+.srcs a{color:inherit;text-decoration:underline dotted}
+.rulefancy{text-align:center;margin:22px 0 16px;font-size:18px;letter-spacing:.6em;border-top:3px double var(--rule);padding-top:8px}
+.story{margin-bottom:20px}
+.story h2{font-size:27px;line-height:1.1;margin:4px 0 6px;font-weight:700}
+.story .byline{text-align:left;border:0;padding:0;font-size:15px}
+.story .body{text-align:justify;font-size:15.5px}
+.story .body p{margin:0 0 6px}
+.agenda h3{font-family:"Fell",serif;text-transform:uppercase;letter-spacing:.14em;font-size:15px;text-align:center;margin:0 0 4px}
+.agenda .date{text-align:center;font-weight:700;font-size:20px;line-height:1.1;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:5px 0;margin:4px 0 8px}
+.agenda ol{list-style:none;padding:0;margin:0;font-size:15px}
+.agenda li{padding:6px 0;border-bottom:1px dotted var(--rule)}
+.agenda li i{font-size:13px;color:#4a4032}
+.n{font-weight:700}
+.tally{display:grid;grid-template-columns:1fr 1fr;margin-top:18px;border:3px double var(--rule)}
+.tally div{text-align:center;padding:8px 4px}
+.tally div+div{border-left:1px solid var(--rule)}
+.tally b{display:block;font-size:46px;line-height:1}
+.tally span{font-family:"Fell",serif;text-transform:uppercase;letter-spacing:.1em;font-size:12px}
+.tally .r b{color:var(--red)}
+.small{font-size:14px;font-style:italic;text-align:center;margin-top:14px}
+footer{margin-top:22px;border-top:3px double var(--rule);padding-top:6px;text-align:center;font-family:"Fell",serif;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+</style></head><body><div class="page">
+<div class="topline"><span>Nr. 44 · 158. löggjafarþing</span><span>Reykjavík, föstudaginn 28. nóvember</span><span>Verð: ókeypis</span></div>
+<div class="mast">
+ <div class="box"><b>Næsti þingfundur</b>mánudaginn 30. nóvember<br>kl. 13:30<br>4 dagskrárliðir</div>
+ <h1>Staðreyndavakt Alþingis</h1>
+ <div class="box"><b>Mælistikan</b>Allir flokkar fá sömu meðferð.<br>Allt með heimildum.</div>
+</div>
+<div class="motto">Tölur og fullyrðingar úr ræðum þingmanna, bornar saman við opinber gögn</div>
+<nav><span>Dagskrá</span><i>❦</i><span>Niðurstöður</span><i>❦</i><span>Flokkar</span><i>❦</i><span>Aðferð</span></nav>
+<div class="grid"><div class="main">
+<article class="lead">
+<p class="kicker"><span class="stamp">STAÐFEST RANGT</span> Viðreisn</p>
+<h2>Vextir „enn 1% lægri“ en við valdatöku</h2>
+<p class="byline">Úr ræðu Þorgerður Katrín Gunnarsdóttir, 18. nóvember</p>
+<div class="body">
+<p class="quote">„Við erum enn með 1% lægri vexti heldur en þeir voru þegar þessi ríkisstjórn tók við.“</p>
+<p>Stýrivextir eru 8% eftir ákvörðun 18. nóvember. Þeir voru 8,5% eftir ákvörðun 20. nóvember 2024. Munurinn er 0,5 prósentustig. Miðað er við að ríkisstjórnin hafi tekið við í lok desember 2024 og að vextir hafi þá verið óbreyttir; það var ekki flett upp sérstaklega.</p>
+</div>
+<p class="srcs"><i>Heimildir:</i> <a href="https://www.mbl.is/frettir/innlent/2026/11/18/tekst_vonandi_an_thess_ad_valda_enn_meiri_skada/">Mbl.is: stýrivextir óbreyttir í 8%</a> · <a href="https://sedlabanki.is/library/Skraarsafn/Peningamal/2024/november-2024/PM24_4_yfirlysing.pdf">Seðlabankinn: yfirlýsing 20. nóvember 2024</a></p>
+</article>
+<div class="rulefancy">❧ ❧ ❧</div>
+<article class="story">
+<p class="kicker"><span class="stamp">LÍKLEGA RANGT</span> Framsókn</p>
+<h2>Halli ársins 2026 „úr 28 milljörðum í 90“</h2>
+<p class="byline">Úr ræðu Stefán Vagn Stefánsson, 18. nóvember</p>
+<div class="body">
+<p class="quote">„Hallinn á fjárlögum fyrir árið 2026 hefur farið úr 28 milljörðum í 90.“</p>
+<p>Talan 28 milljarðar er rétt: fjárlög 2026 gerðu ráð fyrir rúmlega 28 ma.kr. halla. En talan 90 stenst ekki: samkvæmt fjárlagafrumvarpi 2027 er halli ársins 2026 áætlaður um 67 ma.kr. (−1,3% af landsframleiðslu), það er rúmlega 39 ma.kr. umfram fjárlög.</p>
+</div>
+<p class="srcs"><i>Heimildir:</i> <a href="https://www.stjornarradid.is/verkefni/opinber-fjarmal/fjarlog/fjarlog-fyrir-arid-2027/greinargerd/kafli/3-markmid-i-rikisfjarmalum">Fjárlög 2027, greinargerð: Afkomuhorfur ársins 2026</a> · <a href="https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/12/19/Fjarlog-fyrir-arid-2026-samthykkt-Markviss-forgangsrodun-i-thagu-grunnthjonustu-og-innvida/">Stjórnarráðið: Fjárlög fyrir árið 2026 samþykkt</a></p>
+</article><article class="story">
+<p class="kicker"><span class="stamp">LÍKLEGA RANGT</span> Framsókn</p>
+<h2>Halli ársins 2026 „um 90 milljarðar“</h2>
+<p class="byline">Úr ræðu Stefán Vagn Stefánsson, 19. nóvember</p>
+<div class="body">
+<p class="quote">„halla sitja núna hljóðir þegar fyrir liggur að hallinn verður um 90 milljarðar.“</p>
+<p>Fjárlagafrumvarp 2027 metur halla ársins 2026 um 67 ma.kr. (−1,3% af landsframleiðslu), rúmlega 39 ma.kr. umfram fjárlög (28 ma.kr.). Talan 90 ma.kr. kemur hvergi fram í frumvarpinu og er um 23 ma.kr. hærri en opinbera matið.</p>
+</div>
+<p class="srcs"><i>Heimildir:</i> <a href="https://www.stjornarradid.is/verkefni/opinber-fjarmal/fjarlog/fjarlog-fyrir-arid-2027/greinargerd/kafli/3-markmid-i-rikisfjarmalum">Fjárlög 2027, greinargerð: Afkomuhorfur ársins 2026</a> · <a href="https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/12/19/Fjarlog-fyrir-arid-2026-samthykkt-Markviss-forgangsrodun-i-thagu-grunnthjonustu-og-innvida/">Stjórnarráðið: Fjárlög fyrir árið 2026 samþykkt</a></p>
+</article>
+</div><aside class="side">
+<div class="agenda box"><h3>Dagskrá Alþingis</h3><div class="date">Mánudagur 30. nóvember<br><small style="font-size:13px;font-weight:400">kl. 13:30 · 44. fundur</small></div><ol><li><span class="n">1.</span> Óundirbúinn fyrirspurnatími<br><i></i></li><li><span class="n">2.</span> Stafrænt kynferðisofbeldi<br><i>sérstök umræða</i></li><li><span class="n">3.</span> Evrópska efnahagssvæðið<br><i>Frumvarp til laga · 2. umræða</i></li><li><span class="n">4.</span> Breyting á ýmsum lögum vegna sameiningar sýslumannsembætta<br><i>Frumvarp til laga · 1. umræða</i></li></ol></div>
+<div class="tally"><div class="r"><b>1</b><span>Staðfest rangt</span></div><div><b>2</b><span>Líklega rangt</span></div></div>
+<p class="small">Óstaðfest, rétt og óyfirfarið er að finna á síðunni „Niðurstöður“.</p>
+</aside></div>
+<footer>❦ &nbsp; Staðreyndavakt Alþingis — prentað í Reykjavík á vefnum &nbsp; ❦</footer>
+</div></body></html>
