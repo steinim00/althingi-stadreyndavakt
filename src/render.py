@@ -323,7 +323,6 @@ def render(root: Path) -> None:
             '    <a class="np-title" href="index.html">Staðreyndavakt Alþingis</a>\n'
             '    <div class="np-note"><b>Allir flokkar</b>fá sömu mælistiku. Heimildir fylgja.</div>\n'
             '  </div>\n'
-            '  <div class="np-tag">Tölur og fullyrðingar úr ræðum þingmanna, bornar saman við opinber gögn</div>\n'
             f'  <nav class="np-nav" aria-label="Flýtileiðir">{nav}</nav>\n'
             '</div></header>'
         )
