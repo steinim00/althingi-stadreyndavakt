@@ -300,13 +300,35 @@ def render(root: Path) -> None:
     (root / "docs").mkdir(exist_ok=True)
     for old in ("flokkar.html", "adferd.html"):  # síður sem hafa verið fjarlægðar
         (root / "docs" / old).unlink(missing_ok=True)
+    today = datetime.now(timezone.utc)
+    next_note = ""
+    if ag and ag.get("date"):
+        try:
+            nd = datetime.strptime(ag["date"], "%d.%m.%Y")
+            next_note = f"{WEEKDAYS[nd.weekday()]} {nd.day}. {MONTHS[nd.month - 1]} kl. {E(ag.get('time', ''))}"
+        except ValueError:
+            pass
+    strip_left = f"{E(str(ag.get('lthing', '')))}. löggjafarþing · {E(str(ag.get('fundur', '')))}. fundur" if ag else "Alþingi"
     for fname, (cur, title, main) in pages.items():
-        nav = "".join(
+        links = [
             f'<a href="{h}"' + (' aria-current="page"' if key and key == cur else "") + f">{lbl}</a>"
             for h, lbl, key in nav_items
+        ]
+        nav = "<i></i>".join(links)
+        header = (
+            '<header class="np"><div class="np-in">\n'
+            f'  <div class="np-strip"><span>{strip_left}</span><span id="np-date">Reykjavík, {today.day}. {MONTHS[today.month - 1]}</span><span>Verð: ókeypis</span></div>\n'
+            '  <div class="np-mast">\n'
+            f'    <div class="np-note"><b>Næsti þingfundur</b>{next_note or "óákveðinn"}</div>\n'
+            '    <a class="np-title" href="index.html">Staðreyndavakt Alþingis</a>\n'
+            '    <div class="np-note"><b>Allir flokkar</b>fá sömu mælistiku. Heimildir fylgja.</div>\n'
+            '  </div>\n'
+            '  <div class="np-tag">Tölur og fullyrðingar úr ræðum þingmanna, bornar saman við opinber gögn</div>\n'
+            f'  <nav class="np-nav" aria-label="Flýtileiðir">{nav}</nav>\n'
+            '</div></header>'
         )
         full_title = title if fname == "index.html" else f"{title} · Staðreyndavakt Alþingis"
-        out = tpl.replace("{{MAIN}}", main).replace("{{NAV}}", nav).replace("{{TITLE}}", E(full_title))
+        out = tpl.replace("{{HEADER}}", header).replace("{{MAIN}}", main).replace("{{TITLE}}", E(full_title))
         (root / "docs" / fname).write_text(out, encoding="utf-8")
 
 
