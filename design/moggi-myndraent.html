@@ -1,0 +1,109 @@
+<!DOCTYPE html><html lang="is"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Staðreyndavakt Alþingis — myndrænni útgáfa (hönnunartillaga)</title>
+<style>
+@font-face{font-family:"OldStd";src:url(fonts/OldStandardTT-400.ttf);font-weight:400}
+@font-face{font-family:"OldStd";src:url(fonts/OldStandardTT-700.ttf);font-weight:700}
+@font-face{font-family:"OldStd";src:url(fonts/OldStandardTT-400i.ttf);font-weight:400;font-style:italic}
+@font-face{font-family:"Fraktur";src:url(fonts/UnifrakturMaguntia-400.ttf)}
+@font-face{font-family:"League";src:url(fonts/LeagueGothic-400.ttf)}
+@font-face{font-family:"Oswald";src:url(fonts/Oswald-400.ttf);font-weight:400}
+@font-face{font-family:"Oswald";src:url(fonts/Oswald-600.ttf);font-weight:600}
+:root{--paper:#fbf9f3;--ink:#17140f;--red:#b3201f;--green:#1f6b52;--grey:#8a8272}
+*{box-sizing:border-box;border-radius:0}
+body{margin:0;background:#ece8dc;font-family:"OldStd",Georgia,serif;color:var(--ink)}
+.page{max-width:1160px;margin:0 auto;padding:26px 32px 40px;background:var(--paper)}
+.top{display:flex;justify-content:space-between;align-items:center;border-bottom:4px solid var(--ink);padding-bottom:8px}
+h1{font-family:"Fraktur",serif;font-weight:400;font-size:58px;line-height:1;margin:0}
+nav{font-family:"League",sans-serif;letter-spacing:.2em;font-size:21px;display:flex;gap:26px}
+nav span:first-child{border-bottom:4px solid var(--red)}
+.date{font-family:"Oswald",sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase;display:flex;justify-content:space-between;padding:5px 0;border-bottom:1px solid var(--ink)}
+.grid{display:grid;grid-template-columns:1fr 330px;gap:30px;margin-top:20px}
+.card{border:2px solid var(--ink);padding:18px 20px;margin-bottom:22px;background:#fff}
+.card.conf{border:4px solid var(--red);box-shadow:8px 8px 0 var(--red)}
+.tag{display:flex;align-items:center;gap:14px;margin-bottom:6px}
+.stamp{font-family:"League",sans-serif;font-size:24px;letter-spacing:.14em;background:var(--ink);color:var(--paper);padding:0 12px;line-height:1.35}
+.conf .stamp{background:var(--red);transform:rotate(-2deg);font-size:30px;padding:0 16px}
+.who{font-family:"Oswald",sans-serif;font-size:14px;letter-spacing:.06em}
+.chip{font-family:"League",sans-serif;font-size:24px;background:var(--ink);padding:0 7px;margin-right:4px;vertical-align:middle;line-height:1.3;display:inline-block}
+h3{font-family:"League",sans-serif;font-weight:400;font-size:44px;line-height:1;margin:4px 0 12px;letter-spacing:.005em}
+.conf h3{font-size:76px;line-height:.92}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}
+.duo>div{padding:12px 16px 12px 0}
+.duo>div+div{padding:12px 0 12px 18px;border-left:2px solid var(--ink)}
+.lab{display:flex;align-items:center;gap:7px;font-family:"Oswald",sans-serif;font-weight:600;font-size:12px;letter-spacing:.14em;margin-bottom:6px}
+.lab svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2}
+.said .lab{color:var(--red)}.fact .lab{color:var(--green)}
+blockquote{margin:0;font-style:italic;font-size:21px;line-height:1.3}
+.fact p{margin:0;font-size:18px;line-height:1.45}
+.chartwrap{margin-top:14px;padding:10px 14px 4px;background:#f2eee2;border:1px solid var(--ink)}
+.chart{width:100%;max-width:560px;display:block}
+.ct{font-family:"Oswald",sans-serif;font-size:13px;letter-spacing:.1em;text-transform:uppercase;fill:var(--ink)}
+.cl{font-family:"OldStd",serif;font-size:13.5px;fill:var(--ink)}.cv{font-family:"League",sans-serif;font-size:22px;fill:var(--ink)}
+.b-claim{fill:var(--red)}.b-fact{fill:var(--green)}.b-base{fill:var(--grey)}
+.src{margin:10px 0 0;font-size:13px;font-style:italic;color:#4a4234}.src a{color:inherit}
+.three{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.three .card{margin:0}.three h3{font-size:32px}.three .duo{grid-template-columns:1fr}.three .duo>div+div{border-left:0;border-top:1px solid var(--ink);padding-left:0}
+.three blockquote{font-size:17px}.three .fact p{font-size:15.5px}
+aside .box{border:2px solid var(--ink);margin-bottom:22px}
+.agenda h4,.parties h4,.tally h4{margin:0;background:var(--ink);color:var(--paper);font-family:"League",sans-serif;font-weight:400;letter-spacing:.18em;font-size:22px;padding:3px 14px}
+.when{display:flex;align-items:center;gap:14px;padding:12px 14px;border-bottom:1px solid var(--ink)}
+.when .d{font-family:"League",sans-serif;font-size:64px;line-height:.9;color:var(--red)}
+.when .m{font-family:"Oswald",sans-serif;letter-spacing:.14em;font-size:14px;line-height:1.3}
+.agenda ol{list-style:none;margin:0;padding:6px 14px 10px}
+.agenda li{display:flex;gap:12px;padding:9px 0;border-bottom:1px dotted var(--ink);align-items:flex-start}
+.agenda li:last-child{border:0}
+.agenda li b{flex:none;width:30px;height:30px;background:var(--red);color:#fff;font-family:"League",sans-serif;font-size:22px;text-align:center;line-height:30px;font-weight:400}
+.agenda li span{font-size:16px;line-height:1.25}.agenda li i{display:block;font-size:13px;color:#5a5142}
+.tally .big{display:grid;grid-template-columns:1fr 1fr}
+.tally .big div{text-align:center;padding:10px 4px}.tally .big div+div{border-left:2px solid var(--ink)}
+.tally b{display:block;font-family:"League",sans-serif;font-weight:400;font-size:88px;line-height:.9}
+.tally .r{background:var(--red);color:#fff}
+.tally span{font-family:"Oswald",sans-serif;font-size:12px;letter-spacing:.14em}
+.parties ul{list-style:none;margin:0;padding:8px 14px 12px;font-family:"Oswald",sans-serif;font-size:14px}.parties li{padding:4px 0}
+</style></head><body><div class="page">
+<div class="top"><h1>Staðreyndavakt Alþingis</h1><nav><span>DAGSKRÁ</span><span>NIÐURSTÖÐUR</span></nav></div>
+<div class="date"><span>158. löggjafarþing · 44. fundur</span><span>Reykjavík, föstudaginn 28. nóvember</span><span>Allir flokkar · sama mælistika</span></div>
+<div class="grid"><main>
+<article class="card conf">
+<div class="tag"><span class="stamp">STAÐFEST RANGT</span> <span class="who"><span class="chip" style="color:#ff9a3c">xC</span> Viðreisn</span></div>
+<h3>Vextir „enn 1% lægri“ en við valdatöku</h3>
+<div class="duo"><div class="said"><span class="lab"><svg viewBox="0 0 24 24"><path d="M3 4h18v12H9l-6 5z"/></svg>ÞINGMAÐURINN SAGÐI · 18. nóvember</span><blockquote>„Við erum enn með 1% lægri vexti heldur en þeir voru þegar þessi ríkisstjórn tók við.“</blockquote></div>
+<div class="fact"><span class="lab"><svg viewBox="0 0 24 24"><path d="M4 3h12l4 4v14H4zM7 11h10M7 15h10"/></svg>STAÐREYNDIN</span><p>Stýrivextir eru 8% eftir ákvörðun 18. nóvember. Þeir voru 8,5% eftir ákvörðun 20. nóvember 2024. Munurinn er 0,5 prósentustig. Miðað er við að ríkisstjórnin hafi tekið við í lok desember 2024 og að vextir hafi þá verið óbreyttir; það var ekki flett upp sérstaklega.</p></div></div>
+<div class="chartwrap"><svg viewBox="0 0 470 126" class="chart" role="img" aria-label="Munur á vöxtum (prósentustig)"><text x="0" y="16" class="ct">Munur á vöxtum (prósentustig)</text><text x="0" y="43" class="cl">Fullyrðing: „1% lægri“</text><rect x="190" y="30" width="179.2" height="24" class="b-claim"/><text x="377.2" y="48" class="cv">1 pp</text><text x="0" y="89" class="cl">Staðreynd: 8,5% → 8,0%</text><rect x="190" y="76" width="89.6" height="24" class="b-fact"/><text x="287.6" y="94" class="cv">0.5 pp</text></svg></div>
+<p class="src">Heimildir: <a href="https://www.mbl.is/frettir/innlent/2026/11/18/tekst_vonandi_an_thess_ad_valda_enn_meiri_skada/">Mbl.is: stýrivextir óbreyttir í 8%</a> · <a href="https://sedlabanki.is/library/Skraarsafn/Peningamal/2024/november-2024/PM24_4_yfirlysing.pdf">Seðlabankinn: yfirlýsing 20. nóvember 2024</a></p></article>
+<article class="card">
+<div class="tag"><span class="stamp">LÍKLEGA RANGT</span> <span class="who"><span class="chip" style="color:#5fbf7a">xB</span> Framsókn</span></div>
+<h3>Halli ársins 2026 „úr 28 milljörðum í 90“</h3>
+<div class="duo"><div class="said"><span class="lab"><svg viewBox="0 0 24 24"><path d="M3 4h18v12H9l-6 5z"/></svg>ÞINGMAÐURINN SAGÐI · 18. nóvember</span><blockquote>„Hallinn á fjárlögum fyrir árið 2026 hefur farið úr 28 milljörðum í 90.“</blockquote></div>
+<div class="fact"><span class="lab"><svg viewBox="0 0 24 24"><path d="M4 3h12l4 4v14H4zM7 11h10M7 15h10"/></svg>STAÐREYNDIN</span><p>Talan 28 milljarðar er rétt: fjárlög 2026 gerðu ráð fyrir rúmlega 28 ma.kr. halla. En talan 90 stenst ekki: samkvæmt fjárlagafrumvarpi 2027 er halli ársins 2026 áætlaður um 67 ma.kr. (−1,3% af landsframleiðslu), það er rúmlega 39 ma.kr. umfram fjárlög.</p></div></div>
+<div class="chartwrap"><svg viewBox="0 0 470 172" class="chart" role="img" aria-label="Halli ríkissjóðs 2026 (ma.kr.)"><text x="0" y="16" class="ct">Halli ríkissjóðs 2026 (ma.kr.)</text><text x="0" y="43" class="cl">Fjárlög 2026</text><rect x="190" y="30" width="60.2" height="24" class="b-base"/><text x="258.2" y="48" class="cv">28 ma.</text><text x="0" y="89" class="cl">Opinbert mat nú</text><rect x="190" y="76" width="144.1" height="24" class="b-fact"/><text x="342.1" y="94" class="cv">67 ma.</text><text x="0" y="135" class="cl">Fullyrðing (Stefán Vagn)</text><rect x="190" y="122" width="193.5" height="24" class="b-claim"/><text x="391.5" y="140" class="cv">90 ma.</text></svg></div>
+<p class="src">Heimildir: <a href="https://www.stjornarradid.is/verkefni/opinber-fjarmal/fjarlog/fjarlog-fyrir-arid-2027/greinargerd/kafli/3-markmid-i-rikisfjarmalum">Fjárlög 2027, greinargerð: Afkomuhorfur ársins 2026</a> · <a href="https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/12/19/Fjarlog-fyrir-arid-2026-samthykkt-Markviss-forgangsrodun-i-thagu-grunnthjonustu-og-innvida/">Stjórnarráðið: Fjárlög fyrir árið 2026 samþykkt</a></p></article>
+<div class="three"><article class="card">
+<div class="tag"><span class="stamp">LÍKLEGA RANGT</span> <span class="who"><span class="chip" style="color:#5fbf7a">xB</span> Framsókn</span></div>
+<h3>Útlán Byggðastofnunar til landbúnaðar</h3>
+<div class="duo"><div class="said"><span class="lab"><svg viewBox="0 0 24 24"><path d="M3 4h18v12H9l-6 5z"/></svg>ÞINGMAÐURINN SAGÐI · 10. nóvember</span><blockquote>„Ef ég fer rétt með, frú forseti, eru útlán Byggðastofnunar í dag til landbúnaðar eitthvað um 30 milljarðar og Byggðastofnun er algjör lykilstofnun í því að nýliðun og kynslóðaskipti geti átt sér stað í landbúnaði.“</blockquote></div>
+<div class="fact"><span class="lab"><svg viewBox="0 0 24 24"><path d="M4 3h12l4 4v14H4zM7 11h10M7 15h10"/></svg>STAÐREYNDIN</span><p>Samkvæmt ársskýrslu Byggðastofnunar námu útlán til landbúnaðar rúmlega 16,4 milljörðum króna í lok árs 2025, eða 56% af lánasafninu. Öll útlán stofnunarinnar voru um 29,1 milljarður 30. júní 2026, svo talan um…</p></div></div>
+
+<p class="src">Heimildir: <a href="https://www.byggdastofnun.is/static/files/Arsskyrslur/arsskyrsla_byggdast_2026-vef2.pdf">Ársskýrsla Byggðastofnunar 2025</a> · <a href="https://www.byggdastofnun.is/is/frettir/arshlutareikningur-byggdastofnunar-januar-juni-2026">Byggðastofnun: Árshlutareikningur janúar–júní 2026</a></p></article><article class="card">
+<div class="tag"><span class="stamp">LÍKLEGA RANGT</span> <span class="who"><span class="chip" style="color:#29b6f6">xD</span> Sjálfstæðisflokkurinn</span></div>
+<h3>Baðlón: almennt þrep er 24%, ekki 25%</h3>
+<div class="duo"><div class="said"><span class="lab"><svg viewBox="0 0 24 24"><path d="M3 4h18v12H9l-6 5z"/></svg>ÞINGMAÐURINN SAGÐI · 10. september</span><blockquote>„Það á að taka þennan afmarkaða geira og hækka hann sérstaklega úr 11% upp í 25% virðisaukaskatt.“</blockquote></div>
+<div class="fact"><span class="lab"><svg viewBox="0 0 24 24"><path d="M4 3h12l4 4v14H4zM7 11h10M7 15h10"/></svg>STAÐREYNDIN</span><p>Frumvarpið leggur til að baðlón færist úr 11% þrepi virðisaukaskatts í almenna þrepið. Almenna þrepið er 24%, ekki 25%. Mögulega er um mismæli að ræða.</p></div></div>
+
+<p class="src">Heimildir: <a href="https://www.althingi.is/altext/pdf/158/s/0002.pdf">Þingskjal 2 á 158. þingi: breyting á ýmsum lögum vegna fjárlaga 2027</a> · <a href="https://www.stjornarradid.is/verkefni/opinber-fjarmal/fjarlog/fjarlog-fyrir-arid-2027/greinargerd/kafli/4-tekjur-a1-hluta-rikissjods/">Fjárlagafrumvarp 2027, 4. kafli: Tekjur A1-hluta ríkissjóðs</a></p></article><article class="card">
+<div class="tag"><span class="stamp">LÍKLEGA RANGT</span> <span class="who"><span class="chip" style="color:#ff9a3c">xC</span> Viðreisn</span></div>
+<h3>Tímasetning leiðtogafundar NATO</h3>
+<div class="duo"><div class="said"><span class="lab"><svg viewBox="0 0 24 24"><path d="M3 4h18v12H9l-6 5z"/></svg>ÞINGMAÐURINN SAGÐI · 10. september</span><blockquote>„Eins og kunnugt er stefnir ríkisstjórnin að því að Ísland verji 1,5% af vergri landsframleiðslu til varnartengdra innviða og verkefna eigi síðar en árið 2035 og jafnvel fyrr eins og ákveðið var á leiðtogafundi Atlantshafsbandalagsins í júlí í fyrra og er hér um að ræða vörðu á þeirri vegferð.“</blockquote></div>
+<div class="fact"><span class="lab"><svg viewBox="0 0 24 24"><path d="M4 3h12l4 4v14H4zM7 11h10M7 15h10"/></svg>STAÐREYNDIN</span><p>Leiðtogafundur Atlantshafsbandalagsins í Haag, þar sem samið var um viðmiðið, var haldinn í júní 2025 en ekki í júlí. Yfirlýsing fundarins er dagsett 25. júní 2025. Þar er gert ráð fyrir að allt að 1,5% af…</p></div></div>
+
+<p class="src">Heimildir: <a href="https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2025/06/25/the-hague-summit-declaration">NATO: The Hague Summit Declaration (25.6.2025)</a></p></article><article class="card">
+<div class="tag"><span class="stamp">LÍKLEGA RANGT</span> <span class="who"><span class="chip" style="color:#ff4d5d">xS</span> Samfylkingin</span></div>
+<h3>Hvenær var síðast lagt fram frumvarp með afgangi?</h3>
+<div class="duo"><div class="said"><span class="lab"><svg viewBox="0 0 24 24"><path d="M3 4h18v12H9l-6 5z"/></svg>ÞINGMAÐURINN SAGÐI · 11. september</span><blockquote>„Síðast var lagt fram fjárlagafrumvarp með afgangi árið 2017 fyrir árið 2018 og nú förum við loksins úr mínus í plús, fyrr en áætlað var af fyrri ríkisstjórn.“</blockquote></div>
+<div class="fact"><span class="lab"><svg viewBox="0 0 24 24"><path d="M4 3h12l4 4v14H4zM7 11h10M7 15h10"/></svg>STAÐREYNDIN</span><p>Fjárlagafrumvarpið fyrir 2019, sem var kynnt í september 2018, gerði ráð fyrir um 29 ma.kr. afgangi, eða 1% af VLF. Það er því ekki rétt að frumvarp með afgangi hafi síðast verið lagt fram 2017 fyrir árið 2018…</p></div></div>
+
+<p class="src">Heimildir: <a href="https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2018/09/11/Fjarlagafrumvarp-2019/">Stjórnarráðið: Fjárlagafrumvarp 2019 (11.9.2018)</a> · <a href="https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2017/09/12/Fjarlagafrumvarp-2018/">Stjórnarráðið: Fjárlagafrumvarp 2018 (12.9.2017)</a></p></article></div>
+</main><aside>
+<div class="box agenda"><h4>DAGSKRÁ ALÞINGIS</h4><div class="when"><div class="d">30</div><div class="m">NÓVEMBER<br>MÁNUDAGUR KL. 13:30<br>44. fundur</div></div><ol><li><b>1</b><span>Óundirbúinn fyrirspurnatími<i></i></span></li><li><b>2</b><span>Stafrænt kynferðisofbeldi<i></i></span></li><li><b>3</b><span>Evrópska efnahagssvæðið<i>2. umræða</i></span></li><li><b>4</b><span>Breyting á ýmsum lögum vegna sameiningar sýslumannsembætta<i>1. umræða</i></span></li></ol></div>
+<div class="box tally"><h4>TÖLUR DAGSINS</h4><div class="big"><div class="r"><b>1</b><span>STAÐFEST RANGT</span></div><div><b>11</b><span>LÍKLEGA RANGT</span></div></div></div>
+<div class="box parties"><h4>FLOKKAR</h4><ul><li><span class="chip" style="color:#ff9a3c">xC</span> Viðreisn</li><li><span class="chip" style="color:#ffd43b">xF</span> Flokkur fólksins</li><li><span class="chip" style="color:#ff4d5d">xS</span> Samfylkingin</li><li><span class="chip" style="color:#29b6f6">xD</span> Sjálfstæðisflokkurinn</li></ul></div>
+</aside></div></div></body></html>
