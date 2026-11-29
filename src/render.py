@@ -330,7 +330,7 @@ def render(root: Path) -> None:
         nav = "<i></i>".join(links)
         header = (
             '<header class="np"><div class="np-in">\n'
-            f'  <div class="np-strip"><span>{strip_left}</span><span id="np-date">Reykjavík, {today.day}. {MONTHS[today.month - 1]}</span><span>Verð: ókeypis</span></div>\n'
+            f'  <div class="np-strip"><span>{strip_left}</span><span id="np-date">Reykjavík, {today.day}. {MONTHS[today.month - 1]}</span><span>Verð: 2,00 kr.</span></div>\n'
             '  <div class="np-mast">\n'
             f'    <div class="np-note"><b>Næsti þingfundur</b>{next_note or "óákveðinn"}</div>\n'
             '    <a class="np-title" href="index.html"><img src="masthead.svg" alt="Staðreyndavakt Alþingis" width="886" height="83"></a>\n'
