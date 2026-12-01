@@ -30,7 +30,7 @@ heimild stangast á við fullyrðinguna; ef heimild finnst ekki er niðurstaðan
 ## Stillingar (umhverfisbreytur)
 
 `START_DATE` (sjálfgefið 2026-11-19), `MAX_FETCH` (150), `MAX_CLAIMS` (40),
-`MAX_CANDIDATES` (300), `LTHING` (158), `CLAUDE_MODEL`.
+`MAX_CANDIDATES` (300), `LTHING` (158), `CLAUDE_MODEL` (sjálfgefið claude-opus-5-5), `CLAUDE_EFFORT` (medium).
 
 ## Þekktar takmarkanir
 
