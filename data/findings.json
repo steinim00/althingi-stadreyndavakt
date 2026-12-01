@@ -8089,5 +8089,67 @@
   "sources": [],
   "checked": "2026-12-01",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261124T163236.html"
+ },
+ {
+  "key": "d4df4a5c18ef",
+  "status": "wrong",
+  "title": "„14.000 íbúar Bláskógabyggðar“",
+  "claim": "Mér finnst miður að heyra það að á fundum þá er Sjálfstæðisflokkurinn ítrekað að reyna að telja fólki trú um það, hvort sem er í Bláskógabyggð eða annars staðar, að þetta snúist um eitthvað allt annað, þetta sé bein skattlagning á 14.000 íbúa Bláskógabyggðar.",
+  "speaker": "Þorgerður Katrín Gunnarsdóttir",
+  "party": "Viðreisn",
+  "date": "30.11.2026",
+  "facts": "Íbúar Bláskógabyggðar voru 1.453 þann 1. janúar 2026 (1.362 árið áður), samkvæmt ársreikningi sveitarfélagsins og tölum Hagstofunnar. Talan 14.000 er því um tífalt of há. Hún stendur svona í ræðuskrá Alþingis og gæti verið ritvilla; ekki var kannað hvort Sjálfstæðisflokkurinn hafi nefnt þessa tölu.",
+  "sources": [
+   {
+    "title": "Bláskógabyggð: Greinargerð við ársreikning 2025",
+    "url": "https://www.blaskogabyggd.is/static/files/pdf/2026/05/greinagerd-seinni-umraedu-um-arsreikning-blaskogabyggdar-2025.pdf"
+   },
+   {
+    "title": "Hagstofan (via citypopulation): Bláskógabyggð",
+    "url": "https://citypopulation.de/en/iceland/admin/suðurland/8721__bláskógabyggð"
+   }
+  ],
+  "checked": "2026-12-01",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261130T135701.html"
+ },
+ {
+  "key": "10aa0842a3f4",
+  "status": "open",
+  "title": "Fljótagöng: 85% eigið fé og 21,5 milljarða kostnaður",
+  "claim": "Það liggur fyrir að ríkið þarf að setja 85% eigið fé í framkvæmdina en hún er metin á 21,5 milljarða.",
+  "speaker": "Stefán Vagn Stefánsson",
+  "party": "Framsókn",
+  "date": "30.11.2026",
+  "facts": "Hvorki 85% hlutur ríkisins né kostnaðurinn 21,5 milljarðar fannst í opinberum gögnum sem ég hafði aðgang að. Samgönguáætlun setur Fljótagöng (5,2 km) efst í forgang og stefnir á framkvæmdir 2027; innviðafélagið Göng og brú á að sjá um þau. Heimildir um fjármögnun eru árlegt hlutafé frá ríkinu, veggjöld og lán með ríkisábyrgð.",
+  "sources": [
+   {
+    "title": "Stjórnarráðið: Innviðafélag, Göng og brú ohf.",
+    "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026/07/01/Innvidafelag-Gong-og-bru-ohf/"
+   },
+   {
+    "title": "Stjórnarráðið: Ný samgönguáætlun samþykkt",
+    "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026/06/12/Ny-samgonguaaetlun-samthykkt-a-Althingi/"
+   }
+  ],
+  "checked": "2026-12-01",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261130T140229.html"
+ },
+ {
+  "key": "e402af46013d",
+  "status": "open",
+  "title": "Verksamningur við Heiðu Kristínu: 17.500 kr. á tímann",
+  "claim": "Það voru greiddar 17.500 kr. og miðað við ráðgjöf, sem eins og við vitum með almannatengla sem eru að taka m.a. frá 23.000–28.000 kr., þá er þetta lægra en það og frekar sanngjörn greiðsla.",
+  "speaker": "Þorgerður Katrín Gunnarsdóttir",
+  "party": "Viðreisn",
+  "date": "30.11.2026",
+  "facts": "Samkvæmt Morgunblaðinu greiddi utanríkisráðuneytið Nebraska ehf. samtals 14 milljónir króna án vsk. í átta reikningum og samdi munnlega um að taka tillit til aukinnar vinnu. Tímagjaldið 17.500 kr. og viðmiðunartölur almannatengla (23.000–28.000 kr.) fundust ekki í heimildunum.",
+  "sources": [
+   {
+    "title": "Morgunblaðið: Sömdu munnlega um aukaþóknun (18.11.2026)",
+    "url": "https://www.mbl.is/frettir/innlent/2026/11/18/somdu_munnlega_um_aukathoknun/"
+   }
+  ],
+  "checked": "2026-12-01",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261130T133847.html"
  }
 ]
