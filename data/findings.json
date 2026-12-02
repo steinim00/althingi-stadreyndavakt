@@ -8151,5 +8151,99 @@
   ],
   "checked": "2026-12-01",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261130T133847.html"
+ },
+ {
+  "key": "41f664c9367a",
+  "status": "open",
+  "title": "5% nýta strætó samkvæmt ferðavenjum 2025",
+  "claim": "Svo erum við auðvitað enn þá á þeim stað, sem er kannski kjarni máls, að samkvæmt ferðavenjum 2025 þá erum við enn þá með 5% af fólki sem nýtir strætó.",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "16.11.2026",
+  "facts": "Ferðavenjukönnun 2025 segir almenningssamgöngur og hjólreiðar hvor um sig um 4% allra ferða (á landsvísu). 43,7% íbúa höfuðborgarsvæðisins greiddu fyrir strætóferð haustið 2025. Hlutfall ferða með strætó á höfuðborgarsvæðinu fannst ekki í aðgengilegum texta, og „5% fólks“ er annar mælikvarði en „4% ferða“. Vantar svæðisskiptar tölur.",
+  "sources": [
+   {
+    "title": "Stjórnarráðið: Ferðavenjukönnun 2025",
+    "url": "https://www.stjornarradid.is/verkefni/samgongur/samgonguaaetlun/ferdavenjukonnun-2025/"
+   },
+   {
+    "title": "Stjórnarráðið: Ferðum landsmanna fjölgar lítillega (7. júlí 2026)",
+    "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026/07/07/Ferdum-landsmanna-fjolgar-litillega-a-ny-samkvaemt-nyrri-ferdavenjukonnun/"
+   }
+  ],
+  "checked": "2026-12-02",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T142441.html"
+ },
+ {
+  "key": "3d2c8c72f9f8",
+  "status": "open",
+  "title": "Stýrivextir „hátt í 15%“ fyrir fyrirtæki",
+  "claim": "Ef menn eru að hækka kostnað fyrirtækja þá þarf það á endanum að fara út í verðlagið og þegar menn eru komnir með stýrivexti hátt í 15% fyrir venjuleg fyrirtæki þá mun það að sjálfsögðu auka kostnað þeirra og að einhverju leyti seytla út í verðlagið.",
+  "speaker": "Sigurjón Þórðarson",
+  "party": "Flokkur fólksins",
+  "date": "17.11.2026",
+  "facts": "Ekki tókst að sækja gögn frá Seðlabankanum (aðgangur hafnaði). Stýrivextir eru annað en útlánsvextir fyrirtækja, og fullyrðingin blandar þeim saman; ekki hægt að skera úr án vaxtatalna.",
+  "sources": [
+   {
+    "title": "Seðlabanki Íslands",
+    "url": "https://www.sedlabanki.is"
+   }
+  ],
+  "checked": "2026-12-02",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261117T145204.html"
+ },
+ {
+  "key": "d0c35cedf394",
+  "status": "open",
+  "title": "Örfélög 80,9% (2023) og 81,6% (2024)",
+  "claim": "Þá kom fram að miðað við greiningu á ársreikningum félaga ársins 2024 og 2023 flokkuðust 80,9% félaga árið 2023 sem örfélög og 81,6% félaga árið 2024.",
+  "speaker": "Arna Lára Jónsdóttir",
+  "party": "Samfylkingin",
+  "date": "17.11.2026",
+  "facts": "Ekki tókst að lesa frumvarpið (mál 77 á 158. þingi) á vef Alþingis; síðan svaraði með villu. Tölurnar eru því óstaðfestar.",
+  "sources": [
+   {
+    "title": "Alþingi: þingmál 77 á 158. þingi",
+    "url": "https://www.althingi.is/altext/158/s/77.html"
+   }
+  ],
+  "checked": "2026-12-02",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261117T193200.html"
+ },
+ {
+  "key": "965e5001d594",
+  "status": "open",
+  "title": "Byggðamál lækka um 1,1 ma.kr. milli ára",
+  "claim": "Þar kemur fram að fjárheimildirnar til byggðamála munu lækka um 1,1 milljarð á næsta ári, á milli ára, og þar af eru um 700 milljónir vegna niðurlagningar framkvæmdanefndar um Grindavík.",
+  "speaker": "Stefán Vagn Stefánsson",
+  "party": "Framsókn",
+  "date": "30.11.2026",
+  "facts": "Í fjárlagafrumvarpi 2027 eru heimildir málaflokks 08.20 Byggðamál samtals um 1.916 m.kr. (17,9 hjá forsætisráðuneyti og 1.898,1 hjá innviðaráðuneyti). Samanburður við 2026 og lína um framkvæmdanefnd um Grindavík (700 m.kr.) fannst ekki í þeim hluta frumvarpsins sem var lesinn, svo lækkunin er óstaðfest.",
+  "sources": [
+   {
+    "title": "Frumvarp til fjárlaga 2027 (þskj. 1)",
+    "url": "https://www.althingi.is/altext/pdf/158/s/0001.pdf"
+   }
+  ],
+  "checked": "2026-12-02",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261130T134029.html"
+ },
+ {
+  "key": "aa4002563ae0",
+  "status": "open",
+  "title": "IWF: 14% aukning milli ára ekki staðfest",
+  "claim": "Eftirlitsaðilinn Internet Watch Foundation talar um að aukning hafi verið um 14% milli ára í fyrra og að gervigreindin sé að hjálpa til líka við að hægt sé að framleiða grófara efni.",
+  "speaker": "Halla Hrund Logadóttir",
+  "party": "Framsókn",
+  "date": "30.11.2026",
+  "facts": "Í samantekt ársskýrslu IWF 2025 er ekkert 14% hlutfall. Skýrslur sem metnar voru jukust um 6% (451.210) og staðfest barnaníðsefni um 7% (311.610); myndbönd jukust um 50%. Gervigreind er sögð auka magn, raunsæi og alvarleika efnis (3.443 gervigreindarmyndbönd, 260-föld aukning). 14% gæti átt við annan mælikvarða sem ekki fannst, því er ekki hægt að telja fullyrðinguna ranga.",
+  "sources": [
+   {
+    "title": "IWF: Annual Data & Insights Report 2025 – samantekt",
+    "url": "https://www.iwf.org.uk/annual-data-insights-report-2025/executive-summary/"
+   }
+  ],
+  "checked": "2026-12-02",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261130T144732.html"
  }
 ]
