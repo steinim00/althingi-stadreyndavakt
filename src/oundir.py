@@ -56,7 +56,7 @@ def build(speeches: list[dict], parties: dict, lthing: int = 158) -> list[dict]:
                 "date": m["dagur"],
                 "topic": asker["mheiti"],
                 "asker": asker["nafn"], "asker_party": parties.get(asker["id"], ""),
-                "asked": ans["nafn"], "asked_party": parties.get(ans["id"], ""),
+                "asked": ans["nafn"], "asked_title": ans.get("titill", "") or next((x.get("titill", "") for x in g if x["id"] == ans["id"] and x.get("titill")), ""), "asked_party": parties.get(ans["id"], ""),
                 "speeches": [_html(s["xml"]) for s in g if s["id"] != chair],
             })
     return out

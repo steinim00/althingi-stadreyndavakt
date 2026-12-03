@@ -1,10 +1,12 @@
 [
  {
+  "lthing": 158,
   "date": "14.09.2026",
   "topic": "gildi umsóknar Íslands að ESB",
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20260914T133440.html",
@@ -14,11 +16,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "14.09.2026",
   "topic": "framlög til samgangna",
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20260914T134137.html",
@@ -28,11 +32,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "14.09.2026",
   "topic": "bankaskattur og afleiðingar hans",
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20260914T134807.html",
@@ -42,11 +48,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "14.09.2026",
   "topic": "afleiðingar krónutöluhækkunar gjalda á vísitölu neysluverðs",
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20260914T135606.html",
@@ -56,11 +64,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "14.09.2026",
   "topic": "skatta- og vaxtahækkanir og ráðgjöf fjármálaráðs",
   "asker": "Guðlaugur Þór Þórðarson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20260914T140232.html",
@@ -70,11 +80,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "17.09.2026",
   "topic": "bann við hvalveiðum",
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20260917T133122.html",
@@ -84,11 +96,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "17.09.2026",
   "topic": "þjónusta við börn með fjölþættan vanda",
   "asker": "Rósa Guðbjartsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20260917T133813.html",
@@ -98,11 +112,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "17.09.2026",
   "topic": "málaflokkur útlendingamála",
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20260917T134547.html",
@@ -112,11 +128,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "17.09.2026",
   "topic": "atvinnustarfsemi á haf- og strandsvæðum",
   "asker": "Halla Hrund Logadóttir",
   "asker_party": "Framsókn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20260917T135325.html",
@@ -126,11 +144,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "21.09.2026",
   "topic": "fjármögnun Fljótaganga",
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20260921T134002.html",
@@ -140,11 +160,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "21.09.2026",
   "topic": "hlaðvörp og breyting á lögum um fjölmiðla",
   "asker": "Árni Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Logi Einarsson",
+  "asked_title": "menningar-, nýsköpunar- og háskólaráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20260921T134652.html",
@@ -154,11 +176,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "21.09.2026",
   "topic": "gjaldtaka í lagareldi",
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20260921T135359.html",
@@ -168,11 +192,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "21.09.2026",
   "topic": "skortur á dýralæknum og starfsskilyrði þeirra",
   "asker": "Þórarinn Ingi Pétursson",
   "asker_party": "Framsókn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20260921T140200.html",
@@ -182,11 +208,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "24.09.2026",
   "topic": "ástæða afsagnar mennta- og barnamálaráðherra",
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20260924T133214.html",
@@ -196,11 +224,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "24.09.2026",
   "topic": "gjaldskrárhækkanir",
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20260924T134022.html",
@@ -210,11 +240,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "24.09.2026",
   "topic": "árangur í orkuskiptum",
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20260924T134711.html",
@@ -224,11 +256,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "24.09.2026",
   "topic": "aðkoma ráðherra að afsögn mennta- og barnamálaráðherra",
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20260924T135511.html",
@@ -238,11 +272,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "24.09.2026",
   "topic": "aðdragandi afsagnar ráðherra",
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20260924T140233.html",
@@ -252,11 +288,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "05.10.2026",
   "topic": "hækkun kílómetragjalds",
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261005T133514.html",
@@ -266,11 +304,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "05.10.2026",
   "topic": "afsögn fyrrverandi mennta- og barnamálaráðherra",
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261005T134312.html",
@@ -280,11 +320,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "05.10.2026",
   "topic": "aðgerðir einkaaðila",
   "asker": "Diljá Mist Einarsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261005T135010.html",
@@ -294,11 +336,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "05.10.2026",
   "topic": "niðurfelling vaxtabóta og staða tekjulágra",
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261005T140313.html",
@@ -308,11 +352,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "08.10.2026",
   "topic": "fyrirhuguð sameining lögregluembætta",
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261008T135555.html",
@@ -322,11 +368,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "08.10.2026",
   "topic": "frumvarp til laga um breytingu á húsaleigulögum",
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261008T140315.html",
@@ -336,11 +384,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "08.10.2026",
   "topic": "gjaldtaka af erlendum ferðamönnum",
   "asker": "Sigurður Örn Hilmarsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261008T141049.html",
@@ -350,11 +400,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "08.10.2026",
   "topic": "búvörusamningar og rekstrarskilyrði landbúnaðar",
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261008T141836.html",
@@ -364,11 +416,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "08.10.2026",
   "topic": "áhrif af hækkunum á sköttum og gjöldum",
   "asker": "Þórarinn Ingi Pétursson",
   "asker_party": "Framsókn",
   "asked": "Ragnar Þór Ingólfsson",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261008T142649.html",
@@ -378,11 +432,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "13.10.2026",
   "topic": "frumvarp um leigubremsu",
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261013T133745.html",
@@ -392,11 +448,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "13.10.2026",
   "topic": "afstaða stjórnvalda til rannsókna á olíu- og gasvinnslu",
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261013T134524.html",
@@ -406,11 +464,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "13.10.2026",
   "topic": "krónutölugjöld og verðbólgumarkmið",
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261013T135210.html",
@@ -420,11 +480,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "13.10.2026",
   "topic": "staða RÚV og stuðningur við einkarekna fjölmiðla",
   "asker": "Bryndís Haraldsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Logi Einarsson",
+  "asked_title": "menningar-, nýsköpunar- og háskólaráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261013T135947.html",
@@ -434,11 +496,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "13.10.2026",
   "topic": "upptaka náttúru- og innviðagjalds",
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261013T140810.html",
@@ -448,11 +512,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "15.10.2026",
   "topic": "greinargerð vegna málshöfðunar ESA",
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261015T133412.html",
@@ -462,11 +528,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "15.10.2026",
   "topic": "framkvæmd jafnlaunavottunar",
   "asker": "Diljá Mist Einarsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261015T134015.html",
@@ -476,11 +544,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "15.10.2026",
   "topic": "ráðgjöf fyrir utanríkisráðherra vegna þjóðaratkvæðagreiðslu",
   "asker": "Nanna Margrét Gunnlaugsdóttir",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261015T134714.html",
@@ -490,11 +560,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "15.10.2026",
   "topic": "framlög til samgöngumála",
   "asker": "Þórarinn Ingi Pétursson",
   "asker_party": "Framsókn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261015T135255.html",
@@ -504,11 +576,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "15.10.2026",
   "topic": "afstaða innviðaráðherra til bókunar 35",
   "asker": "Sigurður Örn Hilmarsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261015T135948.html",
@@ -518,11 +592,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "19.10.2026",
   "topic": "nýr námsmatskvarði í grunnskóla",
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261019T134945.html",
@@ -532,11 +608,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "19.10.2026",
   "topic": "aðgerðir stjórnvalda til að bæta námsárangur íslenskra grunnskólabarna",
   "asker": "Jón Pétur Zimsen",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261019T135737.html",
@@ -546,11 +624,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "19.10.2026",
   "topic": "breytingar á námsmatskvarða",
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261019T140512.html",
@@ -560,11 +640,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "19.10.2026",
   "topic": "nýr námsmatskvarði í grunnskóla",
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261019T134945.html",
@@ -574,11 +656,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "19.10.2026",
   "topic": "breytingar á námsmatskvarða",
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261019T140512.html",
@@ -588,11 +672,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "19.10.2026",
   "topic": "nýr námsmatskvarði í grunnskóla",
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261019T134945.html",
@@ -602,11 +688,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "19.10.2026",
   "topic": "aðgerðir stjórnvalda til að bæta námsárangur íslenskra grunnskólabarna",
   "asker": "Jón Pétur Zimsen",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261019T135737.html",
@@ -616,11 +704,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "19.10.2026",
   "topic": "breytingar á námsmatskvarða",
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261019T140512.html",
@@ -630,11 +720,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "19.10.2026",
   "topic": "nýr námsmatskvarði í grunnskóla",
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261019T134945.html",
@@ -644,11 +736,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "19.10.2026",
   "topic": "breytingar á námsmatskvarða",
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261019T140512.html",
@@ -658,11 +752,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "22.10.2026",
   "topic": "innleiðing stafrænna lausna innan heilbrigðiskerfisins",
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261022T133126.html",
@@ -672,11 +768,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "22.10.2026",
   "topic": "heilsuefling eldra fólks",
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261022T133906.html",
@@ -686,11 +784,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "22.10.2026",
   "topic": "fyrirkomulag fæðingarorlofs",
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Ragnar Þór Ingólfsson",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261022T134703.html",
@@ -700,11 +800,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "22.10.2026",
   "topic": "gildi umsóknar Íslands um aðild að Evrópusambandinu",
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261022T135356.html",
@@ -714,11 +816,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "22.10.2026",
   "topic": "losun og binding kolefnis",
   "asker": "Þórarinn Ingi Pétursson",
   "asker_party": "Framsókn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261022T135951.html",
@@ -728,11 +832,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "02.11.2026",
   "topic": "áhrif skattahækkana á ferðamannastaði á Suðurlandi",
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261102T133704.html",
@@ -742,11 +848,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "02.11.2026",
   "topic": "ummæli framkvæmdastjóra þingflokks Flokks fólksins um kjarnorkuvopn",
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261102T134447.html",
@@ -756,11 +864,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "02.11.2026",
   "topic": "aðgerðir vegna skipulagðrar glæpastarfsemi",
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261102T135144.html",
@@ -770,11 +880,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "02.11.2026",
   "topic": "föst starfsstöð Landhelgisgæslunnar á Akureyri",
   "asker": "Njáll Trausti Friðbertsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261102T135906.html",
@@ -784,11 +896,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "05.11.2026",
   "topic": "ráðgjöf vegna gerðar Sundabrautar og nýrra Hvalfjarðarganga",
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261105T140045.html",
@@ -798,11 +912,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "05.11.2026",
   "topic": "stofnun og rekstur Ganga og brúar ohf.",
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261105T140728.html",
@@ -812,11 +928,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "05.11.2026",
   "topic": "frumvarp um leigubremsu",
   "asker": "Sigurður Örn Hilmarsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Ragnar Þór Ingólfsson",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261105T141425.html",
@@ -826,11 +944,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "05.11.2026",
   "topic": "bókun 35 og málshöfðun ESA",
   "asker": "Ingibjörg Davíðsdóttir",
   "asker_party": "Miðflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261105T142153.html",
@@ -840,11 +960,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "09.11.2026",
   "topic": "vitneskja forsætisráðherra um afsögn forstjóra Landsvirkjunar",
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261109T133419.html",
@@ -854,11 +976,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "09.11.2026",
   "topic": "skipunartími forstjóra Landsvirkjunar",
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261109T135056.html",
@@ -868,11 +992,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "09.11.2026",
   "topic": "hækkun kostnaðarmats vegna Sundabrautar og Hvalfjarðarganga",
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261109T140411.html",
@@ -882,11 +1008,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "11.11.2026",
   "topic": "óundirbúinn fyrirspurnatími",
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261111T134246.html",
@@ -896,11 +1024,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "11.11.2026",
   "topic": "innleiðing nýs námsmatskvarða",
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261111T134827.html",
@@ -910,11 +1040,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "11.11.2026",
   "topic": "frumvarp um almennar íbúðir",
   "asker": "Árni Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Ragnar Þór Ingólfsson",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261111T135616.html",
@@ -924,11 +1056,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "11.11.2026",
   "topic": "stofnun brottfararstöðvar",
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261111T140424.html",
@@ -938,11 +1072,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "11.11.2026",
   "topic": "samskipti fjármála- og efnahagsráðherra og Landsvirkjunar",
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261111T141202.html",
@@ -952,11 +1088,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "11.11.2026",
   "topic": "innleiðing nýs námsmatskvarða",
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261111T134827.html",
@@ -966,11 +1104,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "11.11.2026",
   "topic": "frumvarp um almennar íbúðir",
   "asker": "Árni Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Ragnar Þór Ingólfsson",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261111T135616.html",
@@ -980,11 +1120,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "11.11.2026",
   "topic": "stofnun brottfararstöðvar",
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261111T140424.html",
@@ -994,11 +1136,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "11.11.2026",
   "topic": "samskipti fjármála- og efnahagsráðherra og Landsvirkjunar",
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261111T141202.html",
@@ -1008,11 +1152,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "11.11.2026",
   "topic": "frumvarp um almennar íbúðir",
   "asker": "Árni Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Ragnar Þór Ingólfsson",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261111T135616.html",
@@ -1022,11 +1168,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "11.11.2026",
   "topic": "stofnun brottfararstöðvar",
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261111T140424.html",
@@ -1036,11 +1184,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "11.11.2026",
   "topic": "innleiðing nýs námsmatskvarða",
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261111T134827.html",
@@ -1050,11 +1200,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "11.11.2026",
   "topic": "frumvarp um almennar íbúðir",
   "asker": "Árni Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Ragnar Þór Ingólfsson",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261111T135616.html",
@@ -1064,11 +1216,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "11.11.2026",
   "topic": "stofnun brottfararstöðvar",
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261111T140424.html",
@@ -1078,11 +1232,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "11.11.2026",
   "topic": "samskipti fjármála- og efnahagsráðherra og Landsvirkjunar",
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261111T141202.html",
@@ -1092,11 +1248,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "11.11.2026",
   "topic": "frumvarp um almennar íbúðir",
   "asker": "Árni Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Ragnar Þór Ingólfsson",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261111T135616.html",
@@ -1106,11 +1264,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "11.11.2026",
   "topic": "stofnun brottfararstöðvar",
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261111T140424.html",
@@ -1120,11 +1280,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "16.11.2026",
   "topic": "óundirbúinn fyrirspurnatími",
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261116T133637.html",
@@ -1134,11 +1296,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "16.11.2026",
   "topic": "endurskoðun stjórnar efnahagsmála",
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261116T134315.html",
@@ -1148,11 +1312,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "16.11.2026",
   "topic": "einkunnakerfi í 10. bekk",
   "asker": "Jón Pétur Zimsen",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261116T135926.html",
@@ -1162,11 +1328,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "16.11.2026",
   "topic": "endurskoðun stjórnar efnahagsmála",
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261116T134315.html",
@@ -1176,11 +1344,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "16.11.2026",
   "topic": "einkunnakerfi í 10. bekk",
   "asker": "Jón Pétur Zimsen",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261116T135926.html",
@@ -1190,11 +1360,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "16.11.2026",
   "topic": "einkunnakerfi í 10. bekk",
   "asker": "Jón Pétur Zimsen",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261116T135926.html",
@@ -1204,11 +1376,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "16.11.2026",
   "topic": "endurskoðun stjórnar efnahagsmála",
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261116T134315.html",
@@ -1218,11 +1392,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "16.11.2026",
   "topic": "einkunnakerfi í 10. bekk",
   "asker": "Jón Pétur Zimsen",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261116T135926.html",
@@ -1232,11 +1408,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "16.11.2026",
   "topic": "einkunnakerfi í 10. bekk",
   "asker": "Jón Pétur Zimsen",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261116T135926.html",
@@ -1246,11 +1424,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "18.11.2026",
   "topic": "ný spá Seðlabankans um hagþróun",
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261118T133159.html",
@@ -1260,11 +1440,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "18.11.2026",
   "topic": "horfur og aðgerðir í efnahagsmálum",
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261118T134022.html",
@@ -1274,11 +1456,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "18.11.2026",
   "topic": "hagstjórn ríkisstjórnarinnar",
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261118T134815.html",
@@ -1288,11 +1472,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "18.11.2026",
   "topic": "viðbrögð við efnahagsspá",
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261118T135613.html",
@@ -1302,11 +1488,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "18.11.2026",
   "topic": "stofnun brottfararstöðvar",
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261118T140418.html",
@@ -1316,11 +1504,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "23.11.2026",
   "topic": "hagræðing í ríkisrekstri og stjórn efnahagsmála",
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261123T133124.html",
@@ -1330,11 +1520,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "23.11.2026",
   "topic": "leiðir til lækkunar verðbólgu og ofkæling í hagkerfinu",
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261123T133914.html",
@@ -1344,11 +1536,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "23.11.2026",
   "topic": "Ráðning verktaka til pólitískrar ráðgjafar",
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261123T134643.html",
@@ -1358,11 +1552,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "23.11.2026",
   "topic": "afstaða ráðherra til viðskipta fyrrverandi formanns atvinnuveganefndar",
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261123T135313.html",
@@ -1372,11 +1568,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "23.11.2026",
   "topic": "stefna í vernd og nýtingu þjóðlenda",
   "asker": "Halla Hrund Logadóttir",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261123T135945.html",
@@ -1386,11 +1584,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "30.11.2026",
   "topic": "ráðning pólitísks ráðgjafa vegna þjóðaratkvæðagreiðslu",
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261130T133255.html",
@@ -1400,11 +1600,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "30.11.2026",
   "topic": "niðurskurður fjárheimilda til byggðamála",
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261130T134029.html",
@@ -1414,11 +1616,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "30.11.2026",
   "topic": "fyrirsjáanleiki í ferðaþjónustu vegna gjaldtöku",
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261130T134753.html",
@@ -1428,11 +1632,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "30.11.2026",
   "topic": "athugasemdir utanríkisráðuneytis við frumvarp um náttúru- og innviðagjald",
   "asker": "Ingveldur Anna Sigurðardóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261130T135526.html",
@@ -1442,11 +1648,13 @@
   ]
  },
  {
+  "lthing": 158,
   "date": "30.11.2026",
   "topic": "fjármögnun Fljótaganga",
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/158/rad20261130T140229.html",
@@ -1462,6 +1670,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20250915T150351.html",
@@ -1477,6 +1686,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20250915T151024.html",
@@ -1492,6 +1702,7 @@
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20250915T151755.html",
@@ -1507,6 +1718,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20250918T103324.html",
@@ -1522,6 +1734,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20250918T104110.html",
@@ -1537,6 +1750,7 @@
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20250918T104847.html",
@@ -1552,6 +1766,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20250918T105324.html",
@@ -1567,6 +1782,7 @@
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20250918T105952.html",
@@ -1582,6 +1798,7 @@
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20250922T152050.html",
@@ -1597,6 +1814,7 @@
   "asker": "Guðlaugur Þór Þórðarson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20250925T103157.html",
@@ -1612,6 +1830,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20250925T104709.html",
@@ -1627,6 +1846,7 @@
   "asker": "Karl Gauti Hjaltason",
   "asker_party": "Miðflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20250925T105444.html",
@@ -1642,6 +1862,7 @@
   "asker": "Halla Hrund Logadóttir",
   "asker_party": "Framsókn",
   "asked": "Logi Einarsson",
+  "asked_title": "menningar-, nýsköpunar- og háskólaráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20250925T110121.html",
@@ -1657,6 +1878,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251006T150226.html",
@@ -1672,6 +1894,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251006T150930.html",
@@ -1687,6 +1910,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251006T151702.html",
@@ -1702,6 +1926,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251014T133903.html",
@@ -1717,6 +1942,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251014T134706.html",
@@ -1732,6 +1958,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251014T135448.html",
@@ -1747,6 +1974,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251014T140230.html",
@@ -1762,6 +1990,7 @@
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Logi Einarsson",
+  "asked_title": "menningar-, nýsköpunar- og háskólaráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251014T140959.html",
@@ -1777,6 +2006,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251016T103852.html",
@@ -1792,6 +2022,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251016T105327.html",
@@ -1807,6 +2038,7 @@
   "asker": "Þórarinn Ingi Pétursson",
   "asker_party": "Framsókn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251016T110121.html",
@@ -1822,6 +2054,7 @@
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251023T103309.html",
@@ -1837,6 +2070,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251023T104141.html",
@@ -1852,6 +2086,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251023T104916.html",
@@ -1867,6 +2102,7 @@
   "asker": "Jón Gunnarsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251023T105715.html",
@@ -1882,6 +2118,7 @@
   "asker": "Eiríkur S. Svavarsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251023T110610.html",
@@ -1897,6 +2134,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251103T150655.html",
@@ -1912,6 +2150,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251103T151410.html",
@@ -1927,6 +2166,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251103T152203.html",
@@ -1942,6 +2182,7 @@
   "asker": "Guðlaugur Þór Þórðarson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251103T152929.html",
@@ -1957,6 +2198,7 @@
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251103T153714.html",
@@ -1972,6 +2214,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251106T103253.html",
@@ -1987,6 +2230,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251106T104013.html",
@@ -2002,6 +2246,7 @@
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251106T104739.html",
@@ -2017,6 +2262,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251106T105527.html",
@@ -2032,6 +2278,7 @@
   "asker": "Vilhjálmur Árnason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251106T110314.html",
@@ -2047,6 +2294,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251110T153836.html",
@@ -2062,6 +2310,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251110T155238.html",
@@ -2077,6 +2326,7 @@
   "asker": "Guðlaugur Þór Þórðarson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251110T155746.html",
@@ -2092,6 +2342,7 @@
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251112T150256.html",
@@ -2107,6 +2358,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251112T151055.html",
@@ -2122,6 +2374,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251112T151842.html",
@@ -2137,6 +2390,7 @@
   "asker": "Jón Gunnarsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251112T152552.html",
@@ -2152,6 +2406,7 @@
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Logi Einarsson",
+  "asked_title": "menningar-, nýsköpunar- og háskólaráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251112T153440.html",
@@ -2167,6 +2422,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251117T150703.html",
@@ -2182,6 +2438,7 @@
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251117T151541.html",
@@ -2197,6 +2454,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251117T152250.html",
@@ -2212,6 +2470,7 @@
   "asker": "Diljá Mist Einarsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251117T153043.html",
@@ -2227,6 +2486,7 @@
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251117T153808.html",
@@ -2242,6 +2502,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251124T150334.html",
@@ -2257,6 +2518,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251124T151114.html",
@@ -2272,6 +2534,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251124T151841.html",
@@ -2287,6 +2550,7 @@
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251202T133959.html",
@@ -2302,6 +2566,7 @@
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251202T140158.html",
@@ -2317,6 +2582,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251204T105308.html",
@@ -2332,6 +2598,7 @@
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251204T110052.html",
@@ -2347,6 +2614,7 @@
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251204T110800.html",
@@ -2362,6 +2630,7 @@
   "asker": "Diljá Mist Einarsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251204T111556.html",
@@ -2377,6 +2646,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251204T112321.html",
@@ -2392,6 +2662,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251209T130125.html",
@@ -2407,6 +2678,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251209T130817.html",
@@ -2422,6 +2694,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251209T132218.html",
@@ -2437,6 +2710,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251209T133030.html",
@@ -2452,6 +2726,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251209T133721.html",
@@ -2465,6 +2740,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251211T103248.html",
@@ -2480,6 +2756,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251211T104001.html",
@@ -2495,6 +2772,7 @@
   "asker": "Rósa Guðbjartsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251211T104719.html",
@@ -2510,6 +2788,7 @@
   "asker": "Ingibjörg Davíðsdóttir",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251211T105504.html",
@@ -2525,6 +2804,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251215T103306.html",
@@ -2540,6 +2820,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251215T104123.html",
@@ -2555,6 +2836,7 @@
   "asker": "Jón Pétur Zimsen",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20251215T105545.html",
@@ -2570,6 +2852,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260114T152256.html",
@@ -2585,6 +2868,7 @@
   "asker": "Diljá Mist Einarsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260114T153804.html",
@@ -2600,6 +2884,7 @@
   "asker": "Þórarinn Ingi Pétursson",
   "asker_party": "Framsókn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260114T154517.html",
@@ -2615,6 +2900,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260119T150303.html",
@@ -2630,6 +2916,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260119T151106.html",
@@ -2645,6 +2932,7 @@
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260119T151920.html",
@@ -2660,6 +2948,7 @@
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260119T152629.html",
@@ -2675,6 +2964,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260122T103253.html",
@@ -2690,6 +2980,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260122T104059.html",
@@ -2705,6 +2996,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260122T104842.html",
@@ -2720,6 +3012,7 @@
   "asker": "Rósa Guðbjartsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260122T110357.html",
@@ -2735,6 +3028,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260127T133506.html",
@@ -2750,6 +3044,7 @@
   "asker": "Þórdís Kolbrún Reykfjörð Gylfadóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Ragnar Þór Ingólfsson",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260127T134150.html",
@@ -2765,6 +3060,7 @@
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260127T134942.html",
@@ -2780,6 +3076,7 @@
   "asker": "Brynjar Níelsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Ragnar Þór Ingólfsson",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260127T135717.html",
@@ -2795,6 +3092,7 @@
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260127T140252.html",
@@ -2810,6 +3108,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260129T111205.html",
@@ -2825,6 +3124,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260129T111205.html",
@@ -2840,6 +3140,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260129T111205.html",
@@ -2855,6 +3156,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260129T111205.html",
@@ -2870,6 +3172,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260129T111205.html",
@@ -2885,6 +3188,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260129T111205.html",
@@ -2900,6 +3204,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260129T111205.html",
@@ -2915,6 +3220,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260129T111205.html",
@@ -2930,6 +3236,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260129T111205.html",
@@ -2945,6 +3252,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260129T111205.html",
@@ -2960,6 +3268,7 @@
   "asker": "Vilhjálmur Árnason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260202T152532.html",
@@ -2975,6 +3284,7 @@
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260202T153331.html",
@@ -2990,6 +3300,7 @@
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Sigurjón Þórðarson",
+  "asked_title": "",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260202T154013.html",
@@ -3005,6 +3316,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260205T103210.html",
@@ -3020,6 +3332,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260205T104033.html",
@@ -3035,6 +3348,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260205T104817.html",
@@ -3050,6 +3364,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260205T105608.html",
@@ -3065,6 +3380,7 @@
   "asker": "Jón Pétur Zimsen",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260205T110332.html",
@@ -3080,6 +3396,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260209T150357.html",
@@ -3095,6 +3412,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Ragnar Þór Ingólfsson",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260209T151132.html",
@@ -3110,6 +3428,7 @@
   "asker": "Jón Gunnarsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260209T151949.html",
@@ -3125,6 +3444,7 @@
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260209T153351.html",
@@ -3140,6 +3460,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260216T150455.html",
@@ -3155,6 +3476,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260216T151233.html",
@@ -3170,6 +3492,7 @@
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260216T152736.html",
@@ -3185,6 +3508,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Ragnar Þór Ingólfsson",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260219T103750.html",
@@ -3200,6 +3524,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Ragnar Þór Ingólfsson",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260219T104626.html",
@@ -3215,6 +3540,7 @@
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260219T105341.html",
@@ -3230,6 +3556,7 @@
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260219T110148.html",
@@ -3245,6 +3572,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260302T154239.html",
@@ -3260,6 +3588,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260302T155036.html",
@@ -3275,6 +3604,7 @@
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260302T155835.html",
@@ -3290,6 +3620,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260302T160549.html",
@@ -3305,6 +3636,7 @@
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260302T155835.html",
@@ -3320,6 +3652,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260302T160549.html",
@@ -3335,6 +3668,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260302T160549.html",
@@ -3350,6 +3684,7 @@
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260302T155835.html",
@@ -3365,6 +3700,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260302T160549.html",
@@ -3380,6 +3716,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260302T160549.html",
@@ -3395,6 +3732,7 @@
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260305T103146.html",
@@ -3410,6 +3748,7 @@
   "asker": "Ingibjörg Davíðsdóttir",
   "asker_party": "Miðflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260305T103811.html",
@@ -3425,6 +3764,7 @@
   "asker": "Sigurður Örn Hilmarsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260305T104615.html",
@@ -3440,6 +3780,7 @@
   "asker": "Halla Hrund Logadóttir",
   "asker_party": "Framsókn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260305T105303.html",
@@ -3455,6 +3796,7 @@
   "asker": "Jóhann Friðrik Friðriksson",
   "asker_party": "Framsókn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260305T110123.html",
@@ -3470,6 +3812,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260309T155408.html",
@@ -3485,6 +3828,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260309T160214.html",
@@ -3500,6 +3844,7 @@
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260309T160917.html",
@@ -3515,6 +3860,7 @@
   "asker": "Þórarinn Ingi Pétursson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260309T161643.html",
@@ -3530,6 +3876,7 @@
   "asker": "Jóhann Friðrik Friðriksson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260309T162406.html",
@@ -3545,6 +3892,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260316T150534.html",
@@ -3560,6 +3908,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260316T151257.html",
@@ -3575,6 +3924,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260316T152026.html",
@@ -3590,6 +3940,7 @@
   "asker": "Bryndís Haraldsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260316T152801.html",
@@ -3605,6 +3956,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260323T153438.html",
@@ -3620,6 +3972,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260323T154216.html",
@@ -3635,6 +3988,7 @@
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Ragnar Þór Ingólfsson",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260323T154915.html",
@@ -3650,6 +4004,7 @@
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260323T155555.html",
@@ -3665,6 +4020,7 @@
   "asker": "Fida Abu Libdeh",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260323T160410.html",
@@ -3680,6 +4036,7 @@
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260326T130922.html",
@@ -3695,6 +4052,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260413T150523.html",
@@ -3710,6 +4068,7 @@
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260413T151408.html",
@@ -3725,6 +4084,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260413T151926.html",
@@ -3740,6 +4100,7 @@
   "asker": "Bryndís Haraldsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260413T152717.html",
@@ -3755,6 +4116,7 @@
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260413T153356.html",
@@ -3770,6 +4132,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260416T103139.html",
@@ -3785,6 +4148,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260416T104026.html",
@@ -3800,6 +4164,7 @@
   "asker": "Njáll Trausti Friðbertsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260416T104852.html",
@@ -3815,6 +4180,7 @@
   "asker": "Þórarinn Ingi Pétursson",
   "asker_party": "Framsókn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260416T105557.html",
@@ -3830,6 +4196,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260420T150437.html",
@@ -3845,6 +4212,7 @@
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260420T152751.html",
@@ -3860,6 +4228,7 @@
   "asker": "Halla Hrund Logadóttir",
   "asker_party": "Framsókn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260420T153512.html",
@@ -3875,6 +4244,7 @@
   "asker": "Nanna Margrét Gunnlaugsdóttir",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260422T150945.html",
@@ -3890,6 +4260,7 @@
   "asker": "Þorsteinn B Sæmundsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260422T152936.html",
@@ -3905,6 +4276,7 @@
   "asker": "Guðlaugur Þór Þórðarson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260427T151915.html",
@@ -3920,6 +4292,7 @@
   "asker": "Karl Gauti Hjaltason",
   "asker_party": "Miðflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260427T153452.html",
@@ -3935,6 +4308,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260430T103427.html",
@@ -3950,6 +4324,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260430T104204.html",
@@ -3965,6 +4340,7 @@
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260430T104926.html",
@@ -3980,6 +4356,7 @@
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260430T105717.html",
@@ -3995,6 +4372,7 @@
   "asker": "Dagbjört Hákonardóttir",
   "asker_party": "Samfylkingin",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260430T111221.html",
@@ -4010,6 +4388,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260520T153933.html",
@@ -4025,6 +4404,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260520T154715.html",
@@ -4040,6 +4420,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260520T155404.html",
@@ -4055,6 +4436,7 @@
   "asker": "Jónína Brynjólfsdóttir",
   "asker_party": "Framsókn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260520T160223.html",
@@ -4070,6 +4452,7 @@
   "asker": "Sigurður Örn Hilmarsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260520T160916.html",
@@ -4085,6 +4468,7 @@
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260522T103237.html",
@@ -4100,6 +4484,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260522T103925.html",
@@ -4115,6 +4500,7 @@
   "asker": "Njáll Trausti Friðbertsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260522T105554.html",
@@ -4130,6 +4516,7 @@
   "asker": "Halla Hrund Logadóttir",
   "asker_party": "Framsókn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260522T110302.html",
@@ -4145,6 +4532,7 @@
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260526T133221.html",
@@ -4160,6 +4548,7 @@
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Ragnar Þór Ingólfsson",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260526T133840.html",
@@ -4175,6 +4564,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Ragnar Þór Ingólfsson",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260526T134438.html",
@@ -4190,6 +4580,7 @@
   "asker": "Þórarinn Ingi Pétursson",
   "asker_party": "Framsókn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260526T135929.html",
@@ -4205,6 +4596,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260528T103156.html",
@@ -4220,6 +4612,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260528T103932.html",
@@ -4235,6 +4628,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260528T104709.html",
@@ -4250,6 +4644,7 @@
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260528T105501.html",
@@ -4265,6 +4660,7 @@
   "asker": "Bryndís Haraldsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260528T110217.html",
@@ -4280,6 +4676,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260528T103932.html",
@@ -4295,6 +4692,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260528T104709.html",
@@ -4310,6 +4708,7 @@
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260528T105501.html",
@@ -4325,6 +4724,7 @@
   "asker": "Bryndís Haraldsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260528T110217.html",
@@ -4340,6 +4740,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260528T104709.html",
@@ -4355,6 +4756,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260528T103932.html",
@@ -4370,6 +4772,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260528T104709.html",
@@ -4385,6 +4788,7 @@
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260528T105501.html",
@@ -4400,6 +4804,7 @@
   "asker": "Bryndís Haraldsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260528T110217.html",
@@ -4415,6 +4820,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260528T104709.html",
@@ -4430,6 +4836,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260601T103136.html",
@@ -4445,6 +4852,7 @@
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260601T103927.html",
@@ -4460,6 +4868,7 @@
   "asker": "Þórarinn Ingi Pétursson",
   "asker_party": "Framsókn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260601T104641.html",
@@ -4475,6 +4884,7 @@
   "asker": "Jón Pétur Zimsen",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Ragnar Þór Ingólfsson",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260601T105428.html",
@@ -4490,6 +4900,7 @@
   "asker": "Nanna Margrét Gunnlaugsdóttir",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260601T110142.html",
@@ -4505,6 +4916,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260604T103323.html",
@@ -4520,6 +4932,7 @@
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260604T104110.html",
@@ -4535,6 +4948,7 @@
   "asker": "Hildur Sverrisdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260604T104858.html",
@@ -4550,6 +4964,7 @@
   "asker": "Njáll Trausti Friðbertsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260604T105649.html",
@@ -4565,6 +4980,7 @@
   "asker": "Þórarinn Ingi Pétursson",
   "asker_party": "Framsókn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260604T110422.html",
@@ -4580,6 +4996,7 @@
   "asker": "Pawel Bartoszek",
   "asker_party": "Viðreisn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260604T111020.html",
@@ -4595,6 +5012,7 @@
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260608T103220.html",
@@ -4610,6 +5028,7 @@
   "asker": "Guðlaugur Þór Þórðarson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260608T103926.html",
@@ -4625,6 +5044,7 @@
   "asker": "Jón Gunnarsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260608T104803.html",
@@ -4640,6 +5060,7 @@
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260608T105718.html",
@@ -4655,6 +5076,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260608T110424.html",
@@ -4670,6 +5092,7 @@
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260611T104647.html",
@@ -4685,6 +5108,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260615T103227.html",
@@ -4700,6 +5124,7 @@
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260615T104022.html",
@@ -4715,6 +5140,7 @@
   "asker": "Diljá Mist Einarsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260615T104800.html",
@@ -4730,6 +5156,7 @@
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260615T105535.html",
@@ -4745,6 +5172,7 @@
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/157/rad20260615T110312.html",
@@ -4760,6 +5188,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250211T133926.html",
@@ -4775,6 +5204,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250211T134530.html",
@@ -4790,6 +5220,7 @@
   "asker": "Hildur Sverrisdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250211T135252.html",
@@ -4805,6 +5236,7 @@
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250211T135821.html",
@@ -4820,6 +5252,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250211T140431.html",
@@ -4835,6 +5268,7 @@
   "asker": "Karl Gauti Hjaltason",
   "asker_party": "Miðflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "samgöngu- og sveitarstjórnarráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250213T105105.html",
@@ -4850,6 +5284,7 @@
   "asker": "Karl Gauti Hjaltason",
   "asker_party": "Miðflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "samgöngu- og sveitarstjórnarráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250213T105105.html",
@@ -4865,6 +5300,7 @@
   "asker": "Karl Gauti Hjaltason",
   "asker_party": "Miðflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "samgöngu- og sveitarstjórnarráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250213T105105.html",
@@ -4880,6 +5316,7 @@
   "asker": "Karl Gauti Hjaltason",
   "asker_party": "Miðflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "samgöngu- og sveitarstjórnarráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250213T105105.html",
@@ -4895,6 +5332,7 @@
   "asker": "Karl Gauti Hjaltason",
   "asker_party": "Miðflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "samgöngu- og sveitarstjórnarráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250213T105105.html",
@@ -4910,6 +5348,7 @@
   "asker": "Karl Gauti Hjaltason",
   "asker_party": "Miðflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "samgöngu- og sveitarstjórnarráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250213T105105.html",
@@ -4925,6 +5364,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250217T150319.html",
@@ -4940,6 +5380,7 @@
   "asker": "Njáll Trausti Friðbertsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250217T151603.html",
@@ -4955,6 +5396,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250220T103040.html",
@@ -4970,6 +5412,7 @@
   "asker": "Hildur Sverrisdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250220T103709.html",
@@ -4985,6 +5428,7 @@
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250220T104402.html",
@@ -5000,6 +5444,7 @@
   "asker": "Rósa Guðbjartsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250220T105110.html",
@@ -5015,6 +5460,7 @@
   "asker": "Nanna Margrét Gunnlaugsdóttir",
   "asker_party": "Miðflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250220T105914.html",
@@ -5030,6 +5476,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250303T150405.html",
@@ -5045,6 +5492,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250303T151045.html",
@@ -5060,6 +5508,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250303T153325.html",
@@ -5075,6 +5524,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250303T153325.html",
@@ -5090,6 +5540,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250303T153325.html",
@@ -5105,6 +5556,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250303T153325.html",
@@ -5120,6 +5572,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Ásthildur Lóa Þórsdóttir",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250306T103057.html",
@@ -5135,6 +5588,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250306T103823.html",
@@ -5150,6 +5604,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "samgöngu- og sveitarstjórnarráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250306T104603.html",
@@ -5165,6 +5620,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250306T105257.html",
@@ -5180,6 +5636,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Logi Einarsson",
+  "asked_title": "menningar-, nýsköpunar- og háskólaráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250306T105905.html",
@@ -5195,6 +5652,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250311T133423.html",
@@ -5210,6 +5668,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Ásthildur Lóa Þórsdóttir",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250311T134755.html",
@@ -5225,6 +5684,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250311T135515.html",
@@ -5240,6 +5700,7 @@
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250311T140224.html",
@@ -5255,6 +5716,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250317T150219.html",
@@ -5270,6 +5732,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250317T150850.html",
@@ -5285,6 +5748,7 @@
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Ásthildur Lóa Þórsdóttir",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250317T151559.html",
@@ -5300,6 +5764,7 @@
   "asker": "Bryndís Haraldsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Ásthildur Lóa Þórsdóttir",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250317T152024.html",
@@ -5315,6 +5780,7 @@
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Logi Einarsson",
+  "asked_title": "menningar-, nýsköpunar- og háskólaráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250317T152710.html",
@@ -5330,6 +5796,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250320T103213.html",
@@ -5345,6 +5812,7 @@
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250320T103900.html",
@@ -5360,6 +5828,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250320T104550.html",
@@ -5375,6 +5844,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250320T105210.html",
@@ -5390,6 +5860,7 @@
   "asker": "Njáll Trausti Friðbertsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Logi Einarsson",
+  "asked_title": "menningar-, nýsköpunar- og háskólaráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250327T105116.html",
@@ -5405,6 +5876,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250403T105509.html",
@@ -5420,6 +5892,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250407T151048.html",
@@ -5435,6 +5908,7 @@
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250407T151713.html",
@@ -5450,6 +5924,7 @@
   "asker": "Vilhjálmur Árnason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250407T152316.html",
@@ -5465,6 +5940,7 @@
   "asker": "Halla Hrund Logadóttir",
   "asker_party": "Framsókn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250407T153019.html",
@@ -5480,6 +5956,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250410T103242.html",
@@ -5495,6 +5972,7 @@
   "asker": "Karl Gauti Hjaltason",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250410T104006.html",
@@ -5510,6 +5988,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250410T104635.html",
@@ -5525,6 +6004,7 @@
   "asker": "Halla Hrund Logadóttir",
   "asker_party": "Framsókn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250410T105306.html",
@@ -5540,6 +6020,7 @@
   "asker": "Ingibjörg Davíðsdóttir",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250410T110034.html",
@@ -5555,6 +6036,7 @@
   "asker": "Hanna Katrín Friðriksson",
   "asker_party": "Viðreisn",
   "asked": "Þórunn Sveinbjarnardóttir",
+  "asked_title": "",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250410T110332.html",
@@ -5569,6 +6051,7 @@
   "asker": "Ingibjörg Davíðsdóttir",
   "asker_party": "Miðflokkurinn",
   "asked": "Þórunn Sveinbjarnardóttir",
+  "asked_title": "",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250410T110520.html",
@@ -5582,6 +6065,7 @@
   "asker": "Hanna Katrín Friðriksson",
   "asker_party": "Viðreisn",
   "asked": "Þórunn Sveinbjarnardóttir",
+  "asked_title": "",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250410T110649.html",
@@ -5595,6 +6079,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250508T103151.html",
@@ -5610,6 +6095,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250508T103819.html",
@@ -5625,6 +6111,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250508T104446.html",
@@ -5640,6 +6127,7 @@
   "asker": "Jón Pétur Zimsen",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Guðmundur Ingi Kristinsson",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250508T105150.html",
@@ -5655,6 +6143,7 @@
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250508T105910.html",
@@ -5670,6 +6159,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250512T154332.html",
@@ -5685,6 +6175,7 @@
   "asker": "Þórdís Kolbrún Reykfjörð Gylfadóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250512T155944.html",
@@ -5700,6 +6191,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Logi Einarsson",
+  "asked_title": "menningar-, nýsköpunar- og háskólaráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250515T105316.html",
@@ -5715,6 +6207,7 @@
   "asker": "Bryndís Haraldsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Logi Einarsson",
+  "asked_title": "menningar-, nýsköpunar- og háskólaráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250515T110017.html",
@@ -5730,6 +6223,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250515T110736.html",
@@ -5745,6 +6239,7 @@
   "asker": "Nanna Margrét Gunnlaugsdóttir",
   "asker_party": "Miðflokkurinn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250515T111524.html",
@@ -5760,6 +6255,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250519T150248.html",
@@ -5775,6 +6271,7 @@
   "asker": "Áslaug Arna Sigurbjörnsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250519T151034.html",
@@ -5790,6 +6287,7 @@
   "asker": "Karl Gauti Hjaltason",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250519T151814.html",
@@ -5805,6 +6303,7 @@
   "asker": "Halla Hrund Logadóttir",
   "asker_party": "Framsókn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250519T152545.html",
@@ -5820,6 +6319,7 @@
   "asker": "Jónína Brynjólfsdóttir",
   "asker_party": "Framsókn",
   "asked": "Inga Sæland",
+  "asked_title": "félags- og húsnæðismálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250519T153322.html",
@@ -5835,6 +6335,7 @@
   "asker": "Þorgrímur Sigmundsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250522T104005.html",
@@ -5850,6 +6351,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250522T104612.html",
@@ -5865,6 +6367,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250526T155652.html",
@@ -5880,6 +6383,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250526T160348.html",
@@ -5895,6 +6399,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250526T161158.html",
@@ -5910,6 +6415,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250526T161725.html",
@@ -5925,6 +6431,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250602T151746.html",
@@ -5940,6 +6447,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250602T152417.html",
@@ -5955,6 +6463,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250602T153118.html",
@@ -5970,6 +6479,7 @@
   "asker": "Jón Gunnarsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250602T153847.html",
@@ -5985,6 +6495,7 @@
   "asker": "Þórarinn Ingi Pétursson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250602T154623.html",
@@ -6000,6 +6511,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250605T103129.html",
@@ -6015,6 +6527,7 @@
   "asker": "Hildur Sverrisdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250605T103939.html",
@@ -6030,6 +6543,7 @@
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Guðmundur Ingi Kristinsson",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250605T104638.html",
@@ -6045,6 +6559,7 @@
   "asker": "Ingibjörg Davíðsdóttir",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250605T105343.html",
@@ -6060,6 +6575,7 @@
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
   "asked": "Guðmundur Ingi Kristinsson",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250605T110148.html",
@@ -6075,6 +6591,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250610T133259.html",
@@ -6090,6 +6607,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250610T134007.html",
@@ -6105,6 +6623,7 @@
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
   "asked": "Guðmundur Ingi Kristinsson",
+  "asked_title": "mennta- og barnamálaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250610T140012.html",
@@ -6120,6 +6639,7 @@
   "asker": "Hildur Sverrisdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250613T112604.html",
@@ -6135,6 +6655,7 @@
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250613T113237.html",
@@ -6150,6 +6671,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250613T114015.html",
@@ -6165,6 +6687,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250613T114605.html",
@@ -6180,6 +6703,7 @@
   "asker": "Nanna Margrét Gunnlaugsdóttir",
   "asker_party": "Miðflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250613T114947.html",
@@ -6195,6 +6719,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250613T115608.html",
@@ -6208,6 +6733,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250616T151424.html",
@@ -6223,6 +6749,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250616T152125.html",
@@ -6238,6 +6765,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250616T152944.html",
@@ -6253,6 +6781,7 @@
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250616T153722.html",
@@ -6268,6 +6797,7 @@
   "asker": "Sigríður Á. Andersen",
   "asker_party": "Miðflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250616T154421.html",
@@ -6283,6 +6813,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250620T103105.html",
@@ -6298,6 +6829,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250620T103847.html",
@@ -6313,6 +6845,7 @@
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250620T104512.html",
@@ -6328,6 +6861,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250620T105117.html",
@@ -6343,6 +6877,7 @@
   "asker": "Jón Gunnarsson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250620T105803.html",
@@ -6358,6 +6893,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250623T154242.html",
@@ -6373,6 +6909,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250623T155022.html",
@@ -6388,6 +6925,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250623T155706.html",
@@ -6403,6 +6941,7 @@
   "asker": "Hildur Sverrisdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250623T160500.html",
@@ -6418,6 +6957,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250626T100208.html",
@@ -6433,6 +6973,7 @@
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250626T100845.html",
@@ -6448,6 +6989,7 @@
   "asker": "Jóhann Friðrik Friðriksson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250626T102915.html",
@@ -6463,6 +7005,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "asked_title": "dómsmálaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250701T133215.html",
@@ -6478,6 +7021,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250701T133925.html",
@@ -6493,6 +7037,7 @@
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250701T134646.html",
@@ -6508,6 +7053,7 @@
   "asker": "Guðlaugur Þór Þórðarson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250701T135319.html",
@@ -6523,6 +7069,7 @@
   "asker": "Þorgrímur Sigmundsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250701T140254.html",
@@ -6538,6 +7085,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250701T133925.html",
@@ -6553,6 +7101,7 @@
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250701T134646.html",
@@ -6568,6 +7117,7 @@
   "asker": "Guðlaugur Þór Þórðarson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250701T135319.html",
@@ -6583,6 +7133,7 @@
   "asker": "Þorgrímur Sigmundsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250701T140254.html",
@@ -6598,6 +7149,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250701T133925.html",
@@ -6613,6 +7165,7 @@
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250701T134646.html",
@@ -6628,6 +7181,7 @@
   "asker": "Guðlaugur Þór Þórðarson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250701T135319.html",
@@ -6643,6 +7197,7 @@
   "asker": "Þorgrímur Sigmundsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250701T140254.html",
@@ -6658,6 +7213,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250701T133925.html",
@@ -6673,6 +7229,7 @@
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250701T134646.html",
@@ -6688,6 +7245,7 @@
   "asker": "Guðlaugur Þór Þórðarson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250701T135319.html",
@@ -6703,6 +7261,7 @@
   "asker": "Þorgrímur Sigmundsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250701T140254.html",
@@ -6718,6 +7277,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250701T133925.html",
@@ -6733,6 +7293,7 @@
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250701T134646.html",
@@ -6748,6 +7309,7 @@
   "asker": "Guðlaugur Þór Þórðarson",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250701T135319.html",
@@ -6763,6 +7325,7 @@
   "asker": "Þorgrímur Sigmundsson",
   "asker_party": "Miðflokkurinn",
   "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250701T140254.html",
@@ -6778,6 +7341,7 @@
   "asker": "Guðrún Hafsteinsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250704T130216.html",
@@ -6793,6 +7357,7 @@
   "asker": "Sigurður Ingi Jóhannsson",
   "asker_party": "Framsókn",
   "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
   "asked_party": "Samfylkingin",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250704T130852.html",
@@ -6808,6 +7373,7 @@
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
   "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
   "asked_party": "Flokkur fólksins",
   "speeches": [
    "https://www.althingi.is/altext/raeda/156/rad20250704T132127.html",

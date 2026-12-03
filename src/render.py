@@ -250,7 +250,7 @@ def _oundir(items: list) -> str:
             f'  {_party_logo(i["asker_party"])}<h3>{E(i["topic"][:1].upper() + i["topic"][1:])}</h3>\n'
             f'  <p class="who">{E(_pretty(i["date"]))} · {t}. þing</p>\n'
             f'  <p class="asked"><b>{E(i["asker"])}</b> ({E(i["asker_party"] or "?")}) spurði '
-            f'<b>{E(i["asked"])}</b> ({E(i["asked_party"])})</p>\n'
+            f'<b>{E(i["asked"])}</b>{(", " + E(i["asked_title"])) if i.get("asked_title") else ""} ({E(i["asked_party"])})</p>\n'
             f'  <p class="more">{links}</p>\n</article>')
     ts = sorted({i.get("lthing", 158) for i in items}, reverse=True)
     def btn(attr, val, label, on=False):
