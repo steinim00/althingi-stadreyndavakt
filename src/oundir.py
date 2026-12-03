@@ -8,6 +8,7 @@ import re
 from pathlib import Path
 
 MARK = "óundirbúinn fyrirspurnatími"
+NON_MP = {"Daði Már Kristófersson": "Viðreisn", "Alma D. Möller": "Samfylkingin"}  # ráðherrar utan þings
 MAX_MIN = 45  # tímarammi eftir að forseti opnar liðinn
 GOVERNMENT = ("Samfylkingin", "Viðreisn", "Flokkur fólksins")  # ráðherrar svara
 MAX_GROUP = 6  # lengri lotur eru venjulegar umræður, ekki fyrirspurn
@@ -25,16 +26,19 @@ def _html(xml: str) -> str:
 def build(speeches: list[dict], parties: dict, lthing: int = 158) -> list[dict]:
     ordered = sorted(speeches, key=lambda s: s["xml"])
     out: list[dict] = []
+    party = lambda s: parties.get(s["id"], "") or NON_MP.get(s["nafn"], "")
     for i, m in enumerate(ordered):
-        if m["mheiti"].strip().lower() != MARK:
+        if m["mheiti"].strip().lower() != MARK or not m.get("forseti"):
             continue
-        t0, chair = _ts(m["xml"]), m["id"]
+        t0 = _ts(m["xml"])
         groups: list[list[dict]] = []
         for s in ordered[i + 1:]:
             if s["dagur"] != m["dagur"] or not (0 <= _ts(s["xml"]) - t0 <= MAX_MIN):
                 break
             if s["teg"] != "ræða":
                 break
+            if s.get("forseti"):  # forseti grípur inn í; það er ekki spurning
+                continue
             if groups and groups[-1][0]["mheiti"] == s["mheiti"]:
                 groups[-1].append(s)
             else:
@@ -42,22 +46,18 @@ def build(speeches: list[dict], parties: dict, lthing: int = 158) -> list[dict]:
         for g in groups:
             if len(g) > MAX_GROUP:
                 break
-            people = [s for s in g if s["id"] != chair]
-            if len(people) < 2:
-                continue
-            asker = people[0]
-            ans = next((s for s in people if s["id"] != asker["id"]), None)
-            if not ans:
-                continue
-            if parties.get(ans["id"], "") not in GOVERNMENT:
-                continue
+            asker = g[0]
+            ans = next((s for s in g if s["id"] != asker["id"] and s.get("titill")), None)
+            if not ans or asker.get("titill"):
+                continue  # aðeins ráðherrar svara
             out.append({
                 "lthing": lthing,
                 "date": m["dagur"],
                 "topic": asker["mheiti"],
-                "asker": asker["nafn"], "asker_party": parties.get(asker["id"], ""),
-                "asked": ans["nafn"], "asked_title": ans.get("titill", "") or next((x.get("titill", "") for x in g if x["id"] == ans["id"] and x.get("titill")), ""), "asked_party": parties.get(ans["id"], ""),
-                "speeches": [_html(s["xml"]) for s in g if s["id"] != chair],
+                "asker": asker["nafn"], "asker_party": party(asker),
+                "asked": ans["nafn"], "asked_title": ans["titill"],
+                "asked_party": party(ans),
+                "speeches": [_html(s["xml"]) for s in g],
             })
     return out
 

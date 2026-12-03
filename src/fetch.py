@@ -64,7 +64,7 @@ def parse_speech_list(xml: str, days: int = 100) -> list[dict]:
         if _local(el.tag) != "ræða":
             continue
         rec = {"nafn": "", "id": "", "dagur": "", "teg": "", "mflokkur": "", "mheiti": "",
-               "html": "", "xml": "", "titill": ""}
+               "html": "", "xml": "", "titill": "", "forseti": False}
         for ch in el.iter():
             t = _local(ch.tag)
             txt = (ch.text or "").strip()
@@ -72,6 +72,8 @@ def parse_speech_list(xml: str, days: int = 100) -> list[dict]:
                 rec["id"] = ch.get("id", "")
             elif t == "xml" and "/raedur/" in txt:
                 rec["xml"] = txt.replace("http://", "https://")
+            elif t == "forsetiAlþingis":
+                rec["forseti"] = True
             elif t == "ráðherra" and not rec["titill"]:
                 rec["titill"] = txt
             elif t == "nafn" and not rec["nafn"]:
