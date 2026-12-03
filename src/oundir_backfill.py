@@ -5,6 +5,7 @@ vistaðir í data/parties-<þing>.json svo að endurkeyrsla sæki þá ekki aftu
 """
 import json
 import sys
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 from . import fetch, extract, oundir
@@ -20,7 +21,10 @@ class Lazy(dict):
     def get(self, k, default=None):
         if k and k not in self:
             fetch.polite_sleep(1.5)
-            self[k] = extract.canon_party(fetch.party_of_mp(self.session, k, self.lthing))
+            try:
+                self[k] = extract.canon_party(fetch.party_of_mp(self.session, k, self.lthing))
+            except ET.ParseError:  # t.d. forseti Íslands hefur enga þingsetu
+                self[k] = ""
         return super().get(k, default)
 
 
@@ -29,7 +33,8 @@ def main(lthings: list[int]) -> None:
     for t in lthings:
         pf = ROOT / "data" / f"parties-{t}.json"
         base = json.loads(pf.read_text(encoding="utf-8")) if pf.exists() else {}
-        speeches = fetch.speech_list(session, t, days=3000)
+        speeches = fetch.parse_speech_list(
+            Path(f"/tmp/rl{t}.xml").read_text(encoding="utf-8"), days=3000)
         parties = Lazy(session, t, base)
         oundir.refresh(ROOT, speeches, parties, t)
         pf.write_text(json.dumps(dict(parties), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

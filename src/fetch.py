@@ -54,6 +54,10 @@ def speech_list(session: requests.Session, lthing: int, days: int = 100) -> list
     svo allt þingið er sótt og síað hér.
     """
     xml = _get(session, f"{BASE}/altext/xml/raedulisti/?lthing={lthing}")
+    return parse_speech_list(xml, days)
+
+
+def parse_speech_list(xml: str, days: int = 100) -> list[dict]:
     root = ET.fromstring(xml.encode("utf-8"))
     out = []
     for el in root.iter():
