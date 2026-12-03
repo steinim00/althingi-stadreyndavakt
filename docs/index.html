@@ -118,7 +118,13 @@ h2 {
   cursor: pointer;
 }
 .filters button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
-.uq[hidden] { display: none !important; }
+.uq-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; margin-top: 20px; align-items: start; }
+.uq-box h3 { margin: 0 0 10px; font-size: 20px; }
+.uq-box ol { list-style: none; margin: 0; padding: 0; }
+.uq-box li { position: relative; display: flex; justify-content: space-between; gap: 12px; padding: 5px 0; border-bottom: 1px solid var(--line); }
+.uq-box li b { font-variant-numeric: tabular-nums; }
+.uq-n i { font-style: normal; font-size: 13px; opacity: .7; }
+.uq-bar { position: absolute; left: 0; bottom: -1px; height: 2px; background: var(--accent); }
 .filters button:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 
 .card {
