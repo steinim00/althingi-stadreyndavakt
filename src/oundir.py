@@ -19,10 +19,10 @@ def _ts(xml: str) -> int:
 
 
 def _html(xml: str) -> str:
-    return xml.replace("/xml/158/raedur/", "/altext/raeda/158/").replace(".xml", ".html")
+    return re.sub(r"/xml/(\d+)/raedur/", r"/altext/raeda/\1/", xml).replace(".xml", ".html")
 
 
-def build(speeches: list[dict], parties: dict) -> list[dict]:
+def build(speeches: list[dict], parties: dict, lthing: int = 158) -> list[dict]:
     ordered = sorted(speeches, key=lambda s: s["xml"])
     out: list[dict] = []
     for i, m in enumerate(ordered):
@@ -52,6 +52,7 @@ def build(speeches: list[dict], parties: dict) -> list[dict]:
             if parties.get(ans["id"], "") not in GOVERNMENT:
                 continue
             out.append({
+                "lthing": lthing,
                 "date": m["dagur"],
                 "topic": asker["mheiti"],
                 "asker": asker["nafn"], "asker_party": parties.get(asker["id"], ""),
@@ -61,12 +62,12 @@ def build(speeches: list[dict], parties: dict) -> list[dict]:
     return out
 
 
-def refresh(root: Path, speeches: list[dict], parties: dict) -> None:
-    items = build(speeches, parties)
+def refresh(root: Path, speeches: list[dict], parties: dict, lthing: int = 158) -> None:
+    items = build(speeches, parties, lthing)
     if not items:
         return
     p = root / "data" / "oundirbunar.json"
     old = json.loads(p.read_text(encoding="utf-8")) if p.exists() else []
     new_days = {i["date"] for i in items}
-    merged = [o for o in old if o["date"] not in new_days] + items
+    merged = [o for o in old if not (o.get("lthing", 158) == lthing and o["date"] in new_days)] + items
     p.write_text(json.dumps(merged, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

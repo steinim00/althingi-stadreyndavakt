@@ -239,32 +239,38 @@ def card(f: dict) -> str:
 
 
 def _oundir(items: list) -> str:
-    def key(i):
-        return _parse(i["date"])
     rows = []
-    for i in sorted(items, key=key, reverse=True):
+    for i in sorted(items, key=lambda i: (i.get("lthing", 158), _parse(i["date"])), reverse=True):
         side = "stjorn" if i["asker_party"] in GOVERNMENT else "stjornarandstada"
+        t = i.get("lthing", 158)
         links = " · ".join(f'<a href="{E(u, quote=True)}" rel="noopener" target="_blank">Ræða {n}</a>'
                            for n, u in enumerate(i["speeches"], 1))
         rows.append(
-            f'<article class="card uq" data-side="{side}" data-p="{E(i["asker_party"], quote=True)}">\n'
+            f'<article class="card uq" data-side="{side}" data-t="{t}">\n'
             f'  {_party_logo(i["asker_party"])}<h3>{E(i["topic"][:1].upper() + i["topic"][1:])}</h3>\n'
-            f'  <p class="who">{E(_pretty(i["date"]))}</p>\n'
+            f'  <p class="who">{E(_pretty(i["date"]))} · {t}. þing</p>\n'
             f'  <p class="asked"><b>{E(i["asker"])}</b> ({E(i["asker_party"] or "?")}) spurði '
             f'<b>{E(i["asked"])}</b> ({E(i["asked_party"])})</p>\n'
             f'  <p class="more">{links}</p>\n</article>')
-    filt = (
-        '<div class="filters" role="group" aria-label="Sía eftir spyrli">\n'
-        '  <button type="button" data-side="all" aria-pressed="true">Allir</button>\n'
-        '  <button type="button" data-side="stjornarandstada" aria-pressed="false">Frá stjórnarandstöðu</button>\n'
-        '  <button type="button" data-side="stjorn" aria-pressed="false">Frá stjórnarliði</button>\n</div>\n')
-    js = ("<script>(function(){var b=document.querySelectorAll('[data-side].filters button, .filters [data-side]'),"
-          "r=document.querySelectorAll('.uq'),h=location.hash.replace('#s=','');"
-          "function s(v){b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.side===v)});"
-          "r.forEach(function(c){c.hidden=v!=='all'&&c.dataset.side!==v});"
-          "try{history.replaceState(null,'',v==='all'?location.pathname:'#s='+v)}catch(e){}}"
-          "b.forEach(function(x){x.onclick=function(){s(x.dataset.side)}});"
-          "s(['stjorn','stjornarandstada'].indexOf(h)>=0?h:'all')})();</script>")
+    ts = sorted({i.get("lthing", 158) for i in items}, reverse=True)
+    def btn(attr, val, label, on=False):
+        return f'  <button type="button" data-{attr}="{val}" aria-pressed="{str(on).lower()}">{label}</button>\n'
+    filt = ('<div class="filters" role="group" aria-label="Sía eftir spyrli">\n'
+            + btn("side", "all", "Allir", True) + btn("side", "stjornarandstada", "Frá stjórnarandstöðu")
+            + btn("side", "stjorn", "Frá stjórnarliði") + '</div>\n')
+    if len(ts) > 1:
+        filt += ('<div class="filters" role="group" aria-label="Sía eftir þingi" style="margin-top:8px">\n'
+                 + btn("t", "all", "Öll þing", True) + "".join(btn("t", t, f"{t}. þing") for t in ts) + '</div>\n')
+    js = ("<script>(function(){var st={side:'all',t:'all'},r=document.querySelectorAll('.uq'),"
+          "b=document.querySelectorAll('.filters button');"
+          "function ap(){b.forEach(function(x){var k=x.dataset.side!==undefined?'side':'t';"
+          "x.setAttribute('aria-pressed',x.dataset[k]===st[k])});"
+          "r.forEach(function(c){c.hidden=(st.side!=='all'&&c.dataset.side!==st.side)||(st.t!=='all'&&c.dataset.t!==st.t)});"
+          "var h=[];if(st.side!=='all')h.push('s='+st.side);if(st.t!=='all')h.push('t='+st.t);"
+          "try{history.replaceState(null,'',location.pathname+(h.length?'#'+h.join('&'):''))}catch(e){}}"
+          "b.forEach(function(x){x.onclick=function(){var k=x.dataset.side!==undefined?'side':'t';st[k]=x.dataset[k];ap()}});"
+          "location.hash.slice(1).split('&').forEach(function(p){var a=p.split('=');"
+          "if(a[0]==='s')st.side=a[1];if(a[0]==='t')st.t=a[1]});ap()})();</script>")
     return ('<h1 class="page-h">Óundirbúnar fyrirspurnir</h1>\n' + filt +
             '<div class="results">\n' + "\n\n".join(rows) + "\n</div>\n" + js)
 
