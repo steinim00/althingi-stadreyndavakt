@@ -239,20 +239,11 @@ def card(f: dict) -> str:
 
 
 def _oundir(items: list) -> str:
-    rows = []
-    for i in sorted(items, key=lambda i: (i.get("lthing", 158), _parse(i["date"])), reverse=True):
-        side = "stjorn" if i["asker_party"] in GOVERNMENT else "stjornarandstada"
-        t = i.get("lthing", 158)
-        links = " · ".join(f'<a href="{E(u, quote=True)}" rel="noopener" target="_blank">Ræða {n}</a>'
-                           for n, u in enumerate(i["speeches"], 1))
-        rows.append(
-            f'<article class="card uq" data-side="{side}" data-t="{t}">\n'
-            f'  {_party_logo(i["asker_party"])}<h3>{E(i["topic"][:1].upper() + i["topic"][1:])}</h3>\n'
-            f'  <p class="who">{E(_pretty(i["date"]))} · {t}. þing</p>\n'
-            f'  <p class="asked"><b>{E(i["asker"])}</b> ({E(i["asker_party"] or "?")}) spurði '
-            f'<b>{E(i["asked"])}</b>{(", " + E(i["asked_title"])) if i.get("asked_title") else ""} ({E(i["asked_party"])})</p>\n'
-            f'  <p class="more">{links}</p>\n</article>')
-    ts = sorted({i.get("lthing", 158) for i in items}, reverse=True)
+    import json as _j
+    recs = [{"s": "stjorn" if i["asker_party"] in GOVERNMENT else "stjornarandstada",
+             "t": str(i.get("lthing", 158)), "a": i["asker"], "ap": i["asker_party"],
+             "m": i["asked"], "mp": i["asked_party"]} for i in items]
+    ts = sorted({r["t"] for r in recs}, reverse=True)
     def btn(attr, val, label, on=False):
         return f'  <button type="button" data-{attr}="{val}" aria-pressed="{str(on).lower()}">{label}</button>\n'
     filt = ('<div class="filters" role="group" aria-label="Sía eftir spyrli">\n'
@@ -261,18 +252,27 @@ def _oundir(items: list) -> str:
     if len(ts) > 1:
         filt += ('<div class="filters" role="group" aria-label="Sía eftir þingi" style="margin-top:8px">\n'
                  + btn("t", "all", "Öll þing", True) + "".join(btn("t", t, f"{t}. þing") for t in ts) + '</div>\n')
-    js = ("<script>(function(){var st={side:'all',t:'all'},r=document.querySelectorAll('.uq'),"
-          "b=document.querySelectorAll('.filters button');"
+    boxes = ('<div class="uq-grid">\n'
+             '<section class="card uq-box"><h3>Spyrjendur</h3><ol id="uq-a"></ol></section>\n'
+             '<section class="card uq-box"><h3>Ráðherrar sem svöruðu</h3><ol id="uq-m"></ol></section>\n</div>\n')
+    js = ("<script>(function(){var D=" + _j.dumps(recs, ensure_ascii=False).replace("</", "<\\/") + ";"
+          "var st={side:'all',t:'all'},b=document.querySelectorAll('.filters button');"
+          "function esc(x){return x.replace(/[&<>\"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','\"':'&quot;'}[c]})}"
+          "function list(id,nk,pk){var c={};D.forEach(function(r){if((st.side!=='all'&&r.s!==st.side)||(st.t!=='all'&&r.t!==st.t))return;"
+          "var k=r[nk]+'|'+r[pk];c[k]=(c[k]||0)+1});"
+          "var a=Object.keys(c).sort(function(x,y){return c[y]-c[x]||x.localeCompare(y,'is')});"
+          "var m=a.length?c[a[0]]:1;"
+          "document.getElementById(id).innerHTML=a.map(function(k){var p=k.split('|');"
+          "return '<li><span class=\"uq-n\">'+esc(p[0])+' <i>'+esc(p[1])+'</i></span><b>'+c[k]+'</b>"
+          "<span class=\"uq-bar\" style=\"width:'+Math.round(c[k]/m*100)+'%\"></span></li>'}).join('')}"
           "function ap(){b.forEach(function(x){var k=x.dataset.side!==undefined?'side':'t';"
-          "x.setAttribute('aria-pressed',x.dataset[k]===st[k])});"
-          "r.forEach(function(c){c.hidden=(st.side!=='all'&&c.dataset.side!==st.side)||(st.t!=='all'&&c.dataset.t!==st.t)});"
+          "x.setAttribute('aria-pressed',x.dataset[k]===st[k])});list('uq-a','a','ap');list('uq-m','m','mp');"
           "var h=[];if(st.side!=='all')h.push('s='+st.side);if(st.t!=='all')h.push('t='+st.t);"
           "try{history.replaceState(null,'',location.pathname+(h.length?'#'+h.join('&'):''))}catch(e){}}"
           "b.forEach(function(x){x.onclick=function(){var k=x.dataset.side!==undefined?'side':'t';st[k]=x.dataset[k];ap()}});"
           "location.hash.slice(1).split('&').forEach(function(p){var a=p.split('=');"
           "if(a[0]==='s')st.side=a[1];if(a[0]==='t')st.t=a[1]});ap()})();</script>")
-    return ('<h1 class="page-h">Óundirbúnar fyrirspurnir</h1>\n' + filt +
-            '<div class="results">\n' + "\n\n".join(rows) + "\n</div>\n" + js)
+    return '<h1 class="page-h">Óundirbúnar fyrirspurnir</h1>\n' + filt + boxes + js
 
 
 def render(root: Path) -> None:
