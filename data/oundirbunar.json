@@ -1,5 +1,101 @@
 [
  {
+  "lthing": 157,
+  "date": "05.03.2026",
+  "topic": "flug til Ísafjarðar",
+  "asker": "Ólafur Adolfsson",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
+  "asked_party": "Flokkur fólksins",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260305T103146.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260305T103328.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260305T103452.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260305T103628.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "05.03.2026",
+  "topic": "samgöngusáttmáli höfuðborgarsvæðisins",
+  "asker": "Ingibjörg Davíðsdóttir",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Eyjólfur Ármannsson",
+  "asked_title": "innviðaráðherra",
+  "asked_party": "Flokkur fólksins",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260305T103811.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260305T104031.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260305T104259.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260305T104430.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "05.03.2026",
+  "topic": "réttaráhrif tengingar bóta við launavísitölu",
+  "asker": "Sigurður Örn Hilmarsson",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Inga Sæland",
+  "asked_title": "mennta- og barnamálaráðherra",
+  "asked_party": "Flokkur fólksins",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260305T104615.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260305T104822.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260305T105024.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260305T105136.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "05.03.2026",
+  "topic": "birgðastaða eldsneytis á Íslandi",
+  "asker": "Halla Hrund Logadóttir",
+  "asker_party": "Framsókn",
+  "asked": "Jóhann Páll Jóhannsson",
+  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260305T105303.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260305T105549.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260305T105815.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260305T105952.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "05.03.2026",
+  "topic": "borgaraþjónusta við Íslendinga erlendis",
+  "asker": "Jóhann Friðrik Friðriksson",
+  "asker_party": "Framsókn",
+  "asked": "Þorgerður Katrín Gunnarsdóttir",
+  "asked_title": "utanríkisráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260305T110123.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260305T110258.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260305T110543.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260305T110650.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "11.06.2026",
+  "topic": "óundirbúinn fyrirspurnatími",
+  "asker": "Stefán Vagn Stefánsson",
+  "asker_party": "Framsókn",
+  "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260611T104647.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260611T104930.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260611T105206.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260611T105337.html"
+  ]
+ },
+ {
   "lthing": 158,
   "date": "14.09.2026",
   "topic": "gildi umsóknar Íslands að ESB",
@@ -141,6 +237,22 @@
    "https://www.althingi.is/altext/raeda/158/rad20260917T135508.html",
    "https://www.althingi.is/altext/raeda/158/rad20260917T135654.html",
    "https://www.althingi.is/altext/raeda/158/rad20260917T135825.html"
+  ]
+ },
+ {
+  "lthing": 158,
+  "date": "21.09.2026",
+  "topic": "hallarekstur ríkissjóðs og aðhald í ríkisfjármálum",
+  "asker": "Guðrún Hafsteinsdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/158/rad20260921T133309.html",
+   "https://www.althingi.is/altext/raeda/158/rad20260921T133517.html",
+   "https://www.althingi.is/altext/raeda/158/rad20260921T133714.html",
+   "https://www.althingi.is/altext/raeda/158/rad20260921T133845.html"
   ]
  },
  {
@@ -333,6 +445,22 @@
    "https://www.althingi.is/altext/raeda/158/rad20261005T135216.html",
    "https://www.althingi.is/altext/raeda/158/rad20261005T135442.html",
    "https://www.althingi.is/altext/raeda/158/rad20261005T135608.html"
+  ]
+ },
+ {
+  "lthing": 158,
+  "date": "05.10.2026",
+  "topic": "arðgreiðslustefna Landsvirkjunar",
+  "asker": "Bergþór Ólason",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/158/rad20261005T135703.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261005T135927.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261005T140109.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261005T140206.html"
   ]
  },
  {
@@ -594,81 +722,17 @@
  {
   "lthing": 158,
   "date": "19.10.2026",
-  "topic": "nýr námsmatskvarði í grunnskóla",
-  "asker": "Ingibjörg Isaksen",
-  "asker_party": "Framsókn",
-  "asked": "Inga Sæland",
-  "asked_title": "mennta- og barnamálaráðherra",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261019T134945.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261019T135223.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261019T135442.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261019T135603.html"
-  ]
- },
- {
-  "lthing": 158,
-  "date": "19.10.2026",
-  "topic": "aðgerðir stjórnvalda til að bæta námsárangur íslenskra grunnskólabarna",
-  "asker": "Jón Pétur Zimsen",
+  "topic": "ástæða afsagnar forstjóra Landsvirkjunar",
+  "asker": "Guðlaugur Þór Þórðarson",
   "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Kristrún Frostadóttir",
-  "asked_title": "forsætisráðherra",
-  "asked_party": "Samfylkingin",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
   "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261019T135737.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261019T135953.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261019T140215.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261019T140345.html"
-  ]
- },
- {
-  "lthing": 158,
-  "date": "19.10.2026",
-  "topic": "breytingar á námsmatskvarða",
-  "asker": "Snorri Másson",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Inga Sæland",
-  "asked_title": "mennta- og barnamálaráðherra",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261019T140512.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261019T140726.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261019T140929.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261019T141058.html"
-  ]
- },
- {
-  "lthing": 158,
-  "date": "19.10.2026",
-  "topic": "nýr námsmatskvarði í grunnskóla",
-  "asker": "Ingibjörg Isaksen",
-  "asker_party": "Framsókn",
-  "asked": "Inga Sæland",
-  "asked_title": "mennta- og barnamálaráðherra",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261019T134945.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261019T135223.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261019T135442.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261019T135603.html"
-  ]
- },
- {
-  "lthing": 158,
-  "date": "19.10.2026",
-  "topic": "breytingar á námsmatskvarða",
-  "asker": "Snorri Másson",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Inga Sæland",
-  "asked_title": "mennta- og barnamálaráðherra",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261019T140512.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261019T140726.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261019T140929.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261019T141058.html"
+   "https://www.althingi.is/altext/raeda/158/rad20261019T134346.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261019T134556.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261019T134735.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261019T134845.html"
   ]
  },
  {
@@ -701,38 +765,6 @@
    "https://www.althingi.is/altext/raeda/158/rad20261019T135953.html",
    "https://www.althingi.is/altext/raeda/158/rad20261019T140215.html",
    "https://www.althingi.is/altext/raeda/158/rad20261019T140345.html"
-  ]
- },
- {
-  "lthing": 158,
-  "date": "19.10.2026",
-  "topic": "breytingar á námsmatskvarða",
-  "asker": "Snorri Másson",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Inga Sæland",
-  "asked_title": "mennta- og barnamálaráðherra",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261019T140512.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261019T140726.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261019T140929.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261019T141058.html"
-  ]
- },
- {
-  "lthing": 158,
-  "date": "19.10.2026",
-  "topic": "nýr námsmatskvarði í grunnskóla",
-  "asker": "Ingibjörg Isaksen",
-  "asker_party": "Framsókn",
-  "asked": "Inga Sæland",
-  "asked_title": "mennta- og barnamálaráðherra",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261019T134945.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261019T135223.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261019T135442.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261019T135603.html"
   ]
  },
  {
@@ -897,6 +929,22 @@
  },
  {
   "lthing": 158,
+  "date": "02.11.2026",
+  "topic": "tekjur af náttúru- og innviðagjaldi á Suðurlandi",
+  "asker": "Sigurður Ingi Jóhannsson",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/158/rad20261102T140618.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261102T140841.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261102T141102.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261102T141229.html"
+  ]
+ },
+ {
+  "lthing": 158,
   "date": "05.11.2026",
   "topic": "ráðgjöf vegna gerðar Sundabrautar og nýrra Hvalfjarðarganga",
   "asker": "Ólafur Adolfsson",
@@ -978,6 +1026,22 @@
  {
   "lthing": 158,
   "date": "09.11.2026",
+  "topic": "fundir fjármálaráðherra með stjórn Landsvirkjunar og fundargerðir",
+  "asker": "Sigríður Á. Andersen",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/158/rad20261109T134233.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261109T134456.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261109T134731.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261109T134925.html"
+  ]
+ },
+ {
+  "lthing": 158,
+  "date": "09.11.2026",
   "topic": "skipunartími forstjóra Landsvirkjunar",
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
@@ -989,6 +1053,22 @@
    "https://www.althingi.is/altext/raeda/158/rad20261109T135248.html",
    "https://www.althingi.is/altext/raeda/158/rad20261109T135454.html",
    "https://www.althingi.is/altext/raeda/158/rad20261109T135613.html"
+  ]
+ },
+ {
+  "lthing": 158,
+  "date": "09.11.2026",
+  "topic": "Gögn og fundargerðir af fundum Landsvirkjunar",
+  "asker": "Guðlaugur Þór Þórðarson",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/158/rad20261109T135747.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261109T135954.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261109T140135.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261109T140315.html"
   ]
  },
  {
@@ -1089,198 +1169,6 @@
  },
  {
   "lthing": 158,
-  "date": "11.11.2026",
-  "topic": "innleiðing nýs námsmatskvarða",
-  "asker": "Ingibjörg Isaksen",
-  "asker_party": "Framsókn",
-  "asked": "Inga Sæland",
-  "asked_title": "mennta- og barnamálaráðherra",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261111T134827.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T135049.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T135322.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T135447.html"
-  ]
- },
- {
-  "lthing": 158,
-  "date": "11.11.2026",
-  "topic": "frumvarp um almennar íbúðir",
-  "asker": "Árni Helgason",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Ragnar Þór Ingólfsson",
-  "asked_title": "félags- og húsnæðismálaráðherra",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261111T135616.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T135842.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T140111.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T140246.html"
-  ]
- },
- {
-  "lthing": 158,
-  "date": "11.11.2026",
-  "topic": "stofnun brottfararstöðvar",
-  "asker": "Snorri Másson",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
-  "asked_title": "dómsmálaráðherra",
-  "asked_party": "Viðreisn",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261111T140424.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T140645.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T140900.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T141033.html"
-  ]
- },
- {
-  "lthing": 158,
-  "date": "11.11.2026",
-  "topic": "samskipti fjármála- og efnahagsráðherra og Landsvirkjunar",
-  "asker": "Stefán Vagn Stefánsson",
-  "asker_party": "Framsókn",
-  "asked": "Inga Sæland",
-  "asked_title": "mennta- og barnamálaráðherra",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261111T141202.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T141411.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T141624.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T141755.html"
-  ]
- },
- {
-  "lthing": 158,
-  "date": "11.11.2026",
-  "topic": "frumvarp um almennar íbúðir",
-  "asker": "Árni Helgason",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Ragnar Þór Ingólfsson",
-  "asked_title": "félags- og húsnæðismálaráðherra",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261111T135616.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T135842.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T140111.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T140246.html"
-  ]
- },
- {
-  "lthing": 158,
-  "date": "11.11.2026",
-  "topic": "stofnun brottfararstöðvar",
-  "asker": "Snorri Másson",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
-  "asked_title": "dómsmálaráðherra",
-  "asked_party": "Viðreisn",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261111T140424.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T140645.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T140900.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T141033.html"
-  ]
- },
- {
-  "lthing": 158,
-  "date": "11.11.2026",
-  "topic": "innleiðing nýs námsmatskvarða",
-  "asker": "Ingibjörg Isaksen",
-  "asker_party": "Framsókn",
-  "asked": "Inga Sæland",
-  "asked_title": "mennta- og barnamálaráðherra",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261111T134827.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T135049.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T135322.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T135447.html"
-  ]
- },
- {
-  "lthing": 158,
-  "date": "11.11.2026",
-  "topic": "frumvarp um almennar íbúðir",
-  "asker": "Árni Helgason",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Ragnar Þór Ingólfsson",
-  "asked_title": "félags- og húsnæðismálaráðherra",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261111T135616.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T135842.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T140111.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T140246.html"
-  ]
- },
- {
-  "lthing": 158,
-  "date": "11.11.2026",
-  "topic": "stofnun brottfararstöðvar",
-  "asker": "Snorri Másson",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
-  "asked_title": "dómsmálaráðherra",
-  "asked_party": "Viðreisn",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261111T140424.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T140645.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T140900.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T141033.html"
-  ]
- },
- {
-  "lthing": 158,
-  "date": "11.11.2026",
-  "topic": "samskipti fjármála- og efnahagsráðherra og Landsvirkjunar",
-  "asker": "Stefán Vagn Stefánsson",
-  "asker_party": "Framsókn",
-  "asked": "Inga Sæland",
-  "asked_title": "mennta- og barnamálaráðherra",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261111T141202.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T141411.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T141624.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T141755.html"
-  ]
- },
- {
-  "lthing": 158,
-  "date": "11.11.2026",
-  "topic": "frumvarp um almennar íbúðir",
-  "asker": "Árni Helgason",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Ragnar Þór Ingólfsson",
-  "asked_title": "félags- og húsnæðismálaráðherra",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261111T135616.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T135842.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T140111.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T140246.html"
-  ]
- },
- {
-  "lthing": 158,
-  "date": "11.11.2026",
-  "topic": "stofnun brottfararstöðvar",
-  "asker": "Snorri Másson",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Þorbjörg Sigríður Gunnlaugsdóttir",
-  "asked_title": "dómsmálaráðherra",
-  "asked_party": "Viðreisn",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261111T140424.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T140645.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T140900.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261111T141033.html"
-  ]
- },
- {
-  "lthing": 158,
   "date": "16.11.2026",
   "topic": "óundirbúinn fyrirspurnatími",
   "asker": "Guðrún Hafsteinsdóttir",
@@ -1314,33 +1202,17 @@
  {
   "lthing": 158,
   "date": "16.11.2026",
-  "topic": "einkunnakerfi í 10. bekk",
-  "asker": "Jón Pétur Zimsen",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Inga Sæland",
-  "asked_title": "mennta- og barnamálaráðherra",
-  "asked_party": "Flokkur fólksins",
+  "topic": "skipan í stjórnir ríkisfyrirtækja",
+  "asker": "Sigurður Ingi Jóhannsson",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
   "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261116T135926.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261116T140143.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261116T140359.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261116T140525.html"
-  ]
- },
- {
-  "lthing": 158,
-  "date": "16.11.2026",
-  "topic": "endurskoðun stjórnar efnahagsmála",
-  "asker": "Sigmundur Davíð Gunnlaugsson",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Kristrún Frostadóttir",
-  "asked_title": "forsætisráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261116T134315.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261116T134530.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261116T134759.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261116T134924.html"
+   "https://www.althingi.is/altext/raeda/158/rad20261116T135109.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261116T135402.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261116T135600.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261116T135735.html"
   ]
  },
  {
@@ -1362,65 +1234,17 @@
  {
   "lthing": 158,
   "date": "16.11.2026",
-  "topic": "einkunnakerfi í 10. bekk",
-  "asker": "Jón Pétur Zimsen",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Inga Sæland",
-  "asked_title": "mennta- og barnamálaráðherra",
-  "asked_party": "Flokkur fólksins",
+  "topic": "óundirbúinn fyrirspurnatími",
+  "asker": "Stefán Vagn Stefánsson",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
   "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261116T135926.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261116T140143.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261116T140359.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261116T140525.html"
-  ]
- },
- {
-  "lthing": 158,
-  "date": "16.11.2026",
-  "topic": "endurskoðun stjórnar efnahagsmála",
-  "asker": "Sigmundur Davíð Gunnlaugsson",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Kristrún Frostadóttir",
-  "asked_title": "forsætisráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261116T134315.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261116T134530.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261116T134759.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261116T134924.html"
-  ]
- },
- {
-  "lthing": 158,
-  "date": "16.11.2026",
-  "topic": "einkunnakerfi í 10. bekk",
-  "asker": "Jón Pétur Zimsen",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Inga Sæland",
-  "asked_title": "mennta- og barnamálaráðherra",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261116T135926.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261116T140143.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261116T140359.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261116T140525.html"
-  ]
- },
- {
-  "lthing": 158,
-  "date": "16.11.2026",
-  "topic": "einkunnakerfi í 10. bekk",
-  "asker": "Jón Pétur Zimsen",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Inga Sæland",
-  "asked_title": "mennta- og barnamálaráðherra",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/158/rad20261116T135926.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261116T140143.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261116T140359.html",
-   "https://www.althingi.is/altext/raeda/158/rad20261116T140525.html"
+   "https://www.althingi.is/altext/raeda/158/rad20261116T140650.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261116T140911.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261116T141046.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261116T141228.html"
   ]
  },
  {
@@ -1501,6 +1325,23 @@
    "https://www.althingi.is/altext/raeda/158/rad20261118T140644.html",
    "https://www.althingi.is/altext/raeda/158/rad20261118T140901.html",
    "https://www.althingi.is/altext/raeda/158/rad20261118T141029.html"
+  ]
+ },
+ {
+  "lthing": 158,
+  "date": "18.11.2026",
+  "topic": "dagskrá þingfundar",
+  "asker": "Bryndís Haraldsdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/158/rad20261118T141130.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261118T141248.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261118T141435.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261118T141548.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261118T141640.html"
   ]
  },
  {
@@ -1713,6 +1554,38 @@
  },
  {
   "lthing": 157,
+  "date": "15.09.2025",
+  "topic": "stöðugleikareglan og sérstakar ráðstafanir í tekjuöflun",
+  "asker": "Nanna Margrét Gunnlaugsdóttir",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20250915T152342.html",
+   "https://www.althingi.is/altext/raeda/157/rad20250915T152539.html",
+   "https://www.althingi.is/altext/raeda/157/rad20250915T152640.html",
+   "https://www.althingi.is/altext/raeda/157/rad20250915T152747.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "15.09.2025",
+  "topic": "fjárlög og afkomuhorfur þessa árs",
+  "asker": "Stefán Vagn Stefánsson",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20250915T152919.html",
+   "https://www.althingi.is/altext/raeda/157/rad20250915T153145.html",
+   "https://www.althingi.is/altext/raeda/157/rad20250915T153229.html",
+   "https://www.althingi.is/altext/raeda/157/rad20250915T153355.html"
+  ]
+ },
+ {
+  "lthing": 157,
   "date": "18.09.2025",
   "topic": "svæðisskipulag höfuðborgarsvæðisins",
   "asker": "Guðrún Hafsteinsdóttir",
@@ -1794,6 +1667,54 @@
  {
   "lthing": 157,
   "date": "22.09.2025",
+  "topic": "framlög til endurhæfingar og þjónustusamningur við Heilsustofnun NLFÍ",
+  "asker": "Guðrún Hafsteinsdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20250922T150205.html",
+   "https://www.althingi.is/altext/raeda/157/rad20250922T150423.html",
+   "https://www.althingi.is/altext/raeda/157/rad20250922T150641.html",
+   "https://www.althingi.is/altext/raeda/157/rad20250922T150802.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "22.09.2025",
+  "topic": "samningar við sérfræðinga á Sjúkrahúsinu á Akureyri",
+  "asker": "Jens Garðar Helgason",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20250922T150928.html",
+   "https://www.althingi.is/altext/raeda/157/rad20250922T151049.html",
+   "https://www.althingi.is/altext/raeda/157/rad20250922T151301.html",
+   "https://www.althingi.is/altext/raeda/157/rad20250922T151407.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "22.09.2025",
+  "topic": "leit að olíu og gasi við Ísland",
+  "asker": "Nanna Margrét Gunnlaugsdóttir",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20250922T151507.html",
+   "https://www.althingi.is/altext/raeda/157/rad20250922T151705.html",
+   "https://www.althingi.is/altext/raeda/157/rad20250922T151823.html",
+   "https://www.althingi.is/altext/raeda/157/rad20250922T151927.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "22.09.2025",
   "topic": "afstaða félags- og húsnæðismálaráðherra til inngöngu í Evrópusambandið",
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
@@ -1821,6 +1742,22 @@
    "https://www.althingi.is/altext/raeda/157/rad20250925T103400.html",
    "https://www.althingi.is/altext/raeda/157/rad20250925T103552.html",
    "https://www.althingi.is/altext/raeda/157/rad20250925T103743.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "25.09.2025",
+  "topic": "skipulagsbreytingar á framhaldsskólastigi",
+  "asker": "Jón Pétur Zimsen",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Guðmundur Ingi Kristinsson",
+  "asked_title": "mennta- og barnamálaráðherra",
+  "asked_party": "utan þingflokka",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20250925T103941.html",
+   "https://www.althingi.is/altext/raeda/157/rad20250925T104157.html",
+   "https://www.althingi.is/altext/raeda/157/rad20250925T104415.html",
+   "https://www.althingi.is/altext/raeda/157/rad20250925T104544.html"
   ]
  },
  {
@@ -1921,6 +1858,118 @@
  },
  {
   "lthing": 157,
+  "date": "06.10.2025",
+  "topic": "uppsögn ferliverkasamninga lækna á Sjúkrahúsinu á Akureyri",
+  "asker": "Ingibjörg Isaksen",
+  "asker_party": "Framsókn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251006T152419.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251006T152709.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251006T152927.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251006T153055.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "06.10.2025",
+  "topic": "breytingar á lögum um Sjúkratryggingar Íslands",
+  "asker": "Ólafur Adolfsson",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251006T153212.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251006T153345.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251006T153608.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251006T153731.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "09.10.2025",
+  "topic": "aðgerðir stjórnvalda varðandi verðbólgu og vexti",
+  "asker": "Guðrún Hafsteinsdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251009T103100.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251009T103317.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251009T103522.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251009T103654.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "09.10.2025",
+  "topic": "álögur á ferðaþjónustuna",
+  "asker": "Sigmundur Davíð Gunnlaugsson",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251009T103817.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251009T104036.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251009T104220.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251009T104339.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "09.10.2025",
+  "topic": "óverðtryggð húsnæðislán",
+  "asker": "Sigurður Ingi Jóhannsson",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251009T104510.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251009T104743.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251009T104942.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251009T105112.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "09.10.2025",
+  "topic": "sala Íslandspósts",
+  "asker": "Bryndís Haraldsdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251009T105237.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251009T105419.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251009T105616.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251009T105746.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "09.10.2025",
+  "topic": "stöðugleikareglan og skattahækkanir",
+  "asker": "Nanna Margrét Gunnlaugsdóttir",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251009T105902.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251009T110109.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251009T110251.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251009T110355.html"
+  ]
+ },
+ {
+  "lthing": 157,
   "date": "14.10.2025",
   "topic": "vextir og verðbólga",
   "asker": "Guðrún Hafsteinsdóttir",
@@ -2002,6 +2051,22 @@
  {
   "lthing": 157,
   "date": "16.10.2025",
+  "topic": "aðgerðir stjórnvalda vegna biðlista barna eftir greiningu og meðferð",
+  "asker": "Guðrún Hafsteinsdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251016T103153.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251016T103356.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251016T103610.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251016T103741.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "16.10.2025",
   "topic": "starfsemi Vélfags",
   "asker": "Sigmundur Davíð Gunnlaugsson",
   "asker_party": "Miðflokkurinn",
@@ -2013,6 +2078,22 @@
    "https://www.althingi.is/altext/raeda/157/rad20251016T104111.html",
    "https://www.althingi.is/altext/raeda/157/rad20251016T104330.html",
    "https://www.althingi.is/altext/raeda/157/rad20251016T104457.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "16.10.2025",
+  "topic": "biðtími kvenna eftir geislameðferð krabbameina",
+  "asker": "Ingibjörg Isaksen",
+  "asker_party": "Framsókn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251016T104619.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251016T104827.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251016T105035.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251016T105210.html"
   ]
  },
  {
@@ -2045,6 +2126,86 @@
    "https://www.althingi.is/altext/raeda/157/rad20251016T110325.html",
    "https://www.althingi.is/altext/raeda/157/rad20251016T110453.html",
    "https://www.althingi.is/altext/raeda/157/rad20251016T110626.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "20.10.2025",
+  "topic": "samningsfrelsi og heimildir ríkissáttasemjara",
+  "asker": "Guðrún Hafsteinsdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251020T150538.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251020T150747.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251020T150946.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251020T151106.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "20.10.2025",
+  "topic": "kostnaður vegna falls flugfélagsins Play",
+  "asker": "Sigurður Ingi Jóhannsson",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251020T151211.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251020T151431.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251020T151634.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251020T151808.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "20.10.2025",
+  "topic": "vörugjald á bifreiðar",
+  "asker": "Sigríður Á. Andersen",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251020T151932.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251020T152149.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251020T152342.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251020T152504.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "20.10.2025",
+  "topic": "meðferðarúrræði fyrir börn og unglinga",
+  "asker": "Ingibjörg Isaksen",
+  "asker_party": "Framsókn",
+  "asked": "Guðmundur Ingi Kristinsson",
+  "asked_title": "mennta- og barnamálaráðherra",
+  "asked_party": "utan þingflokka",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251020T152626.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251020T152841.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251020T153053.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251020T153215.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "20.10.2025",
+  "topic": "aðgerðir vegna fíkni- og geðvanda barna",
+  "asker": "Jón Pétur Zimsen",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Guðmundur Ingi Kristinsson",
+  "asked_title": "mennta- og barnamálaráðherra",
+  "asked_party": "utan þingflokka",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251020T153346.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251020T153609.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251020T153816.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251020T153939.html"
   ]
  },
  {
@@ -2306,6 +2467,22 @@
  {
   "lthing": 157,
   "date": "10.11.2025",
+  "topic": "endurskoðun laga um virðisaukaskatt",
+  "asker": "Ingibjörg Isaksen",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251110T154535.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251110T154802.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251110T155019.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251110T155136.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "10.11.2025",
   "topic": "framlög í Hafnabótasjóð",
   "asker": "Jens Garðar Helgason",
   "asker_party": "Sjálfstæðisflokkurinn",
@@ -2333,6 +2510,22 @@
    "https://www.althingi.is/altext/raeda/157/rad20251110T160014.html",
    "https://www.althingi.is/altext/raeda/157/rad20251110T160220.html",
    "https://www.althingi.is/altext/raeda/157/rad20251110T160335.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "10.11.2025",
+  "topic": "mat á aðgerðum á Reykjanesi",
+  "asker": "Jóhann Friðrik Friðriksson",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251110T160444.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251110T160702.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251110T160919.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251110T161030.html"
   ]
  },
  {
@@ -2497,6 +2690,70 @@
  },
  {
   "lthing": 157,
+  "date": "20.11.2025",
+  "topic": "fyrirkomulag almannavarna",
+  "asker": "Guðrún Hafsteinsdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251120T103148.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251120T103345.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251120T103604.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251120T103743.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "20.11.2025",
+  "topic": "aðgerðir í efnahagsmálum",
+  "asker": "Sigmundur Davíð Gunnlaugsson",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251120T103909.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251120T104055.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251120T104159.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251120T104303.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "20.11.2025",
+  "topic": "tollar ESB og hagsmunagæsla Íslands",
+  "asker": "Sigurður Ingi Jóhannsson",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251120T104431.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251120T104650.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251120T104909.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251120T105039.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "20.11.2025",
+  "topic": "fjármögnun þjónustu við börn og ungmenni",
+  "asker": "Rósa Guðbjartsdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Guðmundur Ingi Kristinsson",
+  "asked_title": "mennta- og barnamálaráðherra",
+  "asked_party": "utan þingflokka",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251120T105215.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251120T105440.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251120T105648.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251120T105826.html"
+  ]
+ },
+ {
+  "lthing": 157,
   "date": "24.11.2025",
   "topic": "verndartollar ESB á kísiljárn",
   "asker": "Guðrún Hafsteinsdóttir",
@@ -2545,6 +2802,38 @@
  },
  {
   "lthing": 157,
+  "date": "24.11.2025",
+  "topic": "umfjöllun ráðherra um niðurstöður Íslensku æskulýðsrannsóknarinnar",
+  "asker": "Jens Garðar Helgason",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Guðmundur Ingi Kristinsson",
+  "asked_title": "mennta- og barnamálaráðherra",
+  "asked_party": "utan þingflokka",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251124T152548.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251124T152732.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251124T152931.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251124T153047.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "24.11.2025",
+  "topic": "staðan á Sjúkrahúsinu á Akureyri",
+  "asker": "Ingibjörg Isaksen",
+  "asker_party": "Framsókn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251124T153211.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251124T153434.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251124T153646.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251124T153803.html"
+  ]
+ },
+ {
+  "lthing": 157,
   "date": "02.12.2025",
   "topic": "reglugerð um línuívilnun",
   "asker": "Ólafur Adolfsson",
@@ -2562,6 +2851,38 @@
  {
   "lthing": 157,
   "date": "02.12.2025",
+  "topic": "markmið um hallalaus fjárlög 2027",
+  "asker": "Ingibjörg Isaksen",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251202T134814.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251202T135031.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251202T135247.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251202T135427.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "02.12.2025",
+  "topic": "áhrif skattkerfisbreytinga",
+  "asker": "Vilhjálmur Árnason",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251202T135548.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251202T135745.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251202T135938.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251202T140055.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "02.12.2025",
   "topic": "málefni útlendinga",
   "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
@@ -2573,6 +2894,22 @@
    "https://www.althingi.is/altext/raeda/157/rad20251202T140420.html",
    "https://www.althingi.is/altext/raeda/157/rad20251202T140639.html",
    "https://www.althingi.is/altext/raeda/157/rad20251202T140809.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "02.12.2025",
+  "topic": "hækkun skatta",
+  "asker": "Nanna Margrét Gunnlaugsdóttir",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251202T140939.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251202T141006.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251202T141221.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251202T141347.html"
   ]
  },
  {
@@ -2685,6 +3022,22 @@
    "https://www.althingi.is/altext/raeda/157/rad20251209T131058.html",
    "https://www.althingi.is/altext/raeda/157/rad20251209T131309.html",
    "https://www.althingi.is/altext/raeda/157/rad20251209T131428.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "09.12.2025",
+  "topic": "breyting á ýmsum lögum um skatta, tolla og gjöld",
+  "asker": "Sigríður Á. Andersen",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251209T131559.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251209T131813.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251209T131933.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251209T132051.html"
   ]
  },
  {
@@ -2832,6 +3185,22 @@
  {
   "lthing": 157,
   "date": "15.12.2025",
+  "topic": "tekjur og gjöld ríkissjóðs",
+  "asker": "Sigríður Á. Andersen",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251215T104905.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251215T105127.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251215T105241.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251215T105412.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "15.12.2025",
   "topic": "forgangsröðun ríkisstjórnarinnar",
   "asker": "Jón Pétur Zimsen",
   "asker_party": "Sjálfstæðisflokkurinn",
@@ -2843,6 +3212,38 @@
    "https://www.althingi.is/altext/raeda/157/rad20251215T105757.html",
    "https://www.althingi.is/altext/raeda/157/rad20251215T110018.html",
    "https://www.althingi.is/altext/raeda/157/rad20251215T110152.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "15.12.2025",
+  "topic": "tekjuforsendur fjárlaga",
+  "asker": "Stefán Vagn Stefánsson",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20251215T110325.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251215T110538.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251215T110748.html",
+   "https://www.althingi.is/altext/raeda/157/rad20251215T110910.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "14.01.2026",
+  "topic": "staða efnahagsmála",
+  "asker": "Sigmundur Davíð Gunnlaugsson",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260114T151608.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260114T151832.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260114T152029.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260114T152149.html"
   ]
  },
  {
@@ -2859,6 +3260,22 @@
    "https://www.althingi.is/altext/raeda/157/rad20260114T152519.html",
    "https://www.althingi.is/altext/raeda/157/rad20260114T152731.html",
    "https://www.althingi.is/altext/raeda/157/rad20260114T152908.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "14.01.2026",
+  "topic": "aðgerðir í efnahagsmálum",
+  "asker": "Jens Garðar Helgason",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260114T153045.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260114T153250.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260114T153500.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260114T153616.html"
   ]
  },
  {
@@ -2959,6 +3376,22 @@
  },
  {
   "lthing": 157,
+  "date": "19.01.2026",
+  "topic": "aðgerðir stjórnvalda vegna verðbólgu",
+  "asker": "Stefán Vagn Stefánsson",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260119T153150.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260119T153411.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260119T153608.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260119T153740.html"
+  ]
+ },
+ {
+  "lthing": 157,
   "date": "22.01.2026",
   "topic": "ábyrgð ráðherra á málaflokkum ráðuneyta",
   "asker": "Guðrún Hafsteinsdóttir",
@@ -3003,6 +3436,22 @@
    "https://www.althingi.is/altext/raeda/157/rad20260122T105113.html",
    "https://www.althingi.is/altext/raeda/157/rad20260122T105322.html",
    "https://www.althingi.is/altext/raeda/157/rad20260122T105449.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "22.01.2026",
+  "topic": "staða Sjúkrahússins á Akureyri",
+  "asker": "Ingibjörg Isaksen",
+  "asker_party": "Framsókn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260122T105552.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260122T105829.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260122T110056.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260122T110234.html"
   ]
  },
  {
@@ -3104,17 +3553,76 @@
  {
   "lthing": 157,
   "date": "29.01.2026",
-  "topic": "virkjunarkostir rammaáætlunar",
-  "asker": "Jens Garðar Helgason",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Jóhann Páll Jóhannsson",
-  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
-  "asked_party": "Samfylkingin",
+  "topic": "aðgerðir ríkisstjórnarinnar í efnahagsmálum",
+  "asker": "Sigmundur Davíð Gunnlaugsson",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
   "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111205.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111353.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111631.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111808.html"
+   "https://www.althingi.is/altext/raeda/157/rad20260129T104143.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260129T104409.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260129T104607.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260129T104716.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "29.01.2026",
+  "topic": "óundirbúinn fyrirspurnatími",
+  "asker": "Sigurður Ingi Jóhannsson",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260129T104906.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260129T105120.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260129T105352.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "29.01.2026",
+  "topic": "óundirbúinn fyrirspurnatími",
+  "asker": "Ólafur Adolfsson",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260129T105728.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260129T105929.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260129T110200.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260129T110320.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "29.01.2026",
+  "topic": "hækkun á kolefnisgjaldi",
+  "asker": "Sigríður Á. Andersen",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260129T110439.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260129T110706.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "29.01.2026",
+  "topic": "óundirbúinn fyrirspurnatími",
+  "asker": "Sigríður Á. Andersen",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260129T110858.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260129T111044.html"
   ]
  },
  {
@@ -3135,130 +3643,50 @@
  },
  {
   "lthing": 157,
-  "date": "29.01.2026",
-  "topic": "virkjunarkostir rammaáætlunar",
-  "asker": "Jens Garðar Helgason",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Jóhann Páll Jóhannsson",
-  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
-  "asked_party": "Samfylkingin",
+  "date": "02.02.2026",
+  "topic": "hækkun skatta og gjalda",
+  "asker": "Sigmundur Davíð Gunnlaugsson",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
   "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111205.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111353.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111631.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111808.html"
+   "https://www.althingi.is/altext/raeda/157/rad20260202T150429.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260202T150700.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260202T150853.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260202T151013.html"
   ]
  },
  {
   "lthing": 157,
-  "date": "29.01.2026",
-  "topic": "virkjunarkostir rammaáætlunar",
-  "asker": "Jens Garðar Helgason",
+  "date": "02.02.2026",
+  "topic": "áhrif kílómetragjalds",
+  "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Jóhann Páll Jóhannsson",
-  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
-  "asked_party": "Samfylkingin",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
   "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111205.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111353.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111631.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111808.html"
+   "https://www.althingi.is/altext/raeda/157/rad20260202T151210.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260202T151409.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260202T151555.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260202T151724.html"
   ]
  },
  {
   "lthing": 157,
-  "date": "29.01.2026",
-  "topic": "virkjunarkostir rammaáætlunar",
-  "asker": "Jens Garðar Helgason",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Jóhann Páll Jóhannsson",
-  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
-  "asked_party": "Samfylkingin",
+  "date": "02.02.2026",
+  "topic": "hækkun verðbólgu og vaxta",
+  "asker": "Ingibjörg Isaksen",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
   "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111205.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111353.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111631.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111808.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "29.01.2026",
-  "topic": "virkjunarkostir rammaáætlunar",
-  "asker": "Jens Garðar Helgason",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Jóhann Páll Jóhannsson",
-  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111205.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111353.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111631.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111808.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "29.01.2026",
-  "topic": "virkjunarkostir rammaáætlunar",
-  "asker": "Jens Garðar Helgason",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Jóhann Páll Jóhannsson",
-  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111205.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111353.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111631.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111808.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "29.01.2026",
-  "topic": "virkjunarkostir rammaáætlunar",
-  "asker": "Jens Garðar Helgason",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Jóhann Páll Jóhannsson",
-  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111205.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111353.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111631.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111808.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "29.01.2026",
-  "topic": "virkjunarkostir rammaáætlunar",
-  "asker": "Jens Garðar Helgason",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Jóhann Páll Jóhannsson",
-  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111205.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111353.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111631.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111808.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "29.01.2026",
-  "topic": "virkjunarkostir rammaáætlunar",
-  "asker": "Jens Garðar Helgason",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Jóhann Páll Jóhannsson",
-  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111205.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111353.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111631.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260129T111808.html"
+   "https://www.althingi.is/altext/raeda/157/rad20260202T151843.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260202T152113.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260202T152248.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260202T152416.html"
   ]
  },
  {
@@ -3291,22 +3719,6 @@
    "https://www.althingi.is/altext/raeda/157/rad20260202T153532.html",
    "https://www.althingi.is/altext/raeda/157/rad20260202T153715.html",
    "https://www.althingi.is/altext/raeda/157/rad20260202T153841.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "02.02.2026",
-  "topic": "umræða um strandveiðar",
-  "asker": "Bergþór Ólason",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Sigurjón Þórðarson",
-  "asked_title": "",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260202T154013.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260202T154123.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260202T154301.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260202T154414.html"
   ]
  },
  {
@@ -3440,6 +3852,22 @@
  {
   "lthing": 157,
   "date": "09.02.2026",
+  "topic": "greinarskrif um breytingar á lögum um almannatryggingar",
+  "asker": "Bergþór Ólason",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260209T152758.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260209T153013.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260209T153214.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260209T153324.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "09.02.2026",
   "topic": "aðgerðir stjórnvalda vegna aukins atvinnuleysis",
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
@@ -3488,6 +3916,22 @@
  {
   "lthing": 157,
   "date": "16.02.2026",
+  "topic": "staða Landspítalans",
+  "asker": "Sigríður Á. Andersen",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260216T151959.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260216T152215.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260216T152430.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260216T152554.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "16.02.2026",
   "topic": "hagræðingartillögur ríkisstjórnarinnar",
   "asker": "Stefán Vagn Stefánsson",
   "asker_party": "Framsókn",
@@ -3499,6 +3943,22 @@
    "https://www.althingi.is/altext/raeda/157/rad20260216T152948.html",
    "https://www.althingi.is/altext/raeda/157/rad20260216T153215.html",
    "https://www.althingi.is/altext/raeda/157/rad20260216T153327.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "16.02.2026",
+  "topic": "aðgerðir vegna stöðu á bráðamóttöku Landspítalans",
+  "asker": "Rósa Guðbjartsdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260216T153450.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260216T153658.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260216T153928.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260216T154051.html"
   ]
  },
  {
@@ -3632,177 +4092,34 @@
  {
   "lthing": 157,
   "date": "02.03.2026",
-  "topic": "aðgerðir stjórnvalda í efnahagsmálum",
-  "asker": "Stefán Vagn Stefánsson",
-  "asker_party": "Framsókn",
-  "asked": "Kristrún Frostadóttir",
-  "asked_title": "forsætisráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260302T155835.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260302T160043.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260302T160303.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260302T160431.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "02.03.2026",
-  "topic": "þjóðaratkvæðagreiðsla um ESB",
-  "asker": "Jens Garðar Helgason",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Þorgerður Katrín Gunnarsdóttir",
-  "asked_title": "utanríkisráðherra",
-  "asked_party": "Viðreisn",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260302T160549.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260302T160757.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260302T161008.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260302T161129.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "02.03.2026",
-  "topic": "þjóðaratkvæðagreiðsla um ESB",
-  "asker": "Jens Garðar Helgason",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Þorgerður Katrín Gunnarsdóttir",
-  "asked_title": "utanríkisráðherra",
-  "asked_party": "Viðreisn",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260302T160549.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260302T160757.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260302T161008.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260302T161129.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "02.03.2026",
-  "topic": "aðgerðir stjórnvalda í efnahagsmálum",
-  "asker": "Stefán Vagn Stefánsson",
-  "asker_party": "Framsókn",
-  "asked": "Kristrún Frostadóttir",
-  "asked_title": "forsætisráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260302T155835.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260302T160043.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260302T160303.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260302T160431.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "02.03.2026",
-  "topic": "þjóðaratkvæðagreiðsla um ESB",
-  "asker": "Jens Garðar Helgason",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Þorgerður Katrín Gunnarsdóttir",
-  "asked_title": "utanríkisráðherra",
-  "asked_party": "Viðreisn",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260302T160549.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260302T160757.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260302T161008.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260302T161129.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "02.03.2026",
-  "topic": "þjóðaratkvæðagreiðsla um ESB",
-  "asker": "Jens Garðar Helgason",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Þorgerður Katrín Gunnarsdóttir",
-  "asked_title": "utanríkisráðherra",
-  "asked_party": "Viðreisn",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260302T160549.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260302T160757.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260302T161008.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260302T161129.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "05.03.2026",
-  "topic": "flug til Ísafjarðar",
-  "asker": "Ólafur Adolfsson",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Eyjólfur Ármannsson",
-  "asked_title": "innviðaráðherra",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260305T103146.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260305T103328.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260305T103452.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260305T103628.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "05.03.2026",
-  "topic": "samgöngusáttmáli höfuðborgarsvæðisins",
-  "asker": "Ingibjörg Davíðsdóttir",
+  "topic": "innflytjendur og atvinnuleysi",
+  "asker": "Snorri Másson",
   "asker_party": "Miðflokkurinn",
-  "asked": "Eyjólfur Ármannsson",
-  "asked_title": "innviðaráðherra",
-  "asked_party": "Flokkur fólksins",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
   "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260305T103811.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260305T104031.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260305T104259.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260305T104430.html"
+   "https://www.althingi.is/altext/raeda/157/rad20260302T161302.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260302T161535.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260302T161800.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260302T161923.html"
   ]
  },
  {
   "lthing": 157,
-  "date": "05.03.2026",
-  "topic": "réttaráhrif tengingar bóta við launavísitölu",
-  "asker": "Sigurður Örn Hilmarsson",
+  "date": "02.03.2026",
+  "topic": "fundur með ráðherrum vegna styrkingar utanríkisþjónustunnar",
+  "asker": "Diljá Mist Einarsdóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Inga Sæland",
-  "asked_title": "mennta- og barnamálaráðherra",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260305T104615.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260305T104822.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260305T105024.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260305T105136.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "05.03.2026",
-  "topic": "birgðastaða eldsneytis á Íslandi",
-  "asker": "Halla Hrund Logadóttir",
-  "asker_party": "Framsókn",
-  "asked": "Jóhann Páll Jóhannsson",
-  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260305T105303.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260305T105549.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260305T105815.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260305T105952.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "05.03.2026",
-  "topic": "borgaraþjónusta við Íslendinga erlendis",
-  "asker": "Jóhann Friðrik Friðriksson",
-  "asker_party": "Framsókn",
   "asked": "Þorgerður Katrín Gunnarsdóttir",
   "asked_title": "utanríkisráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260305T110123.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260305T110258.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260305T110543.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260305T110650.html"
+   "https://www.althingi.is/altext/raeda/157/rad20260302T162115.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260302T162251.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260302T162422.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260302T162552.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260302T162653.html"
   ]
  },
  {
@@ -3951,6 +4268,102 @@
  },
  {
   "lthing": 157,
+  "date": "16.03.2026",
+  "topic": "staða framkvæmdastjóra Sjúkrahússins á Akureyri",
+  "asker": "Ingibjörg Isaksen",
+  "asker_party": "Framsókn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260316T153500.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260316T153732.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260316T153951.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260316T154139.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "19.03.2026",
+  "topic": "staða ríkisfjármála og horfur í efnahagsmálum",
+  "asker": "Guðrún Hafsteinsdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260319T103219.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260319T103440.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260319T103653.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260319T103818.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "19.03.2026",
+  "topic": "aðgerðir ríkisstjórnarinnar í efnahagsmálum",
+  "asker": "Sigmundur Davíð Gunnlaugsson",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260319T103943.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260319T104143.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260319T104406.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260319T104525.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "19.03.2026",
+  "topic": "sviðsmyndir hagvaxtar í fjármálaáætlun",
+  "asker": "Stefán Vagn Stefánsson",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260319T104705.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260319T104917.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260319T105114.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260319T105243.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "19.03.2026",
+  "topic": "viðbrögð við verðbólgu og vaxtahækkunum",
+  "asker": "Jens Garðar Helgason",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260319T105411.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260319T105618.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260319T105801.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260319T105916.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "19.03.2026",
+  "topic": "stefna ríkisstjórnarinnar í ríkisfjármálum",
+  "asker": "Þórarinn Ingi Pétursson",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260319T110110.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260319T110304.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260319T110508.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260319T110626.html"
+  ]
+ },
+ {
+  "lthing": 157,
   "date": "23.03.2026",
   "topic": "aðgerðir stjórnvalda varðandi verðbólgumarkmið og kjarasamninga",
   "asker": "Guðrún Hafsteinsdóttir",
@@ -4032,6 +4445,22 @@
  {
   "lthing": 157,
   "date": "26.03.2026",
+  "topic": "aðgerðir vegna þróunar efnahagsmála",
+  "asker": "Sigmundur Davíð Gunnlaugsson",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260326T130321.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260326T130513.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260326T130656.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260326T130820.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "26.03.2026",
   "topic": "áhrif atvinnustefnu ríkisstjórnarinnar",
   "asker": "Ólafur Adolfsson",
   "asker_party": "Sjálfstæðisflokkurinn",
@@ -4043,6 +4472,54 @@
    "https://www.althingi.is/altext/raeda/157/rad20260326T131146.html",
    "https://www.althingi.is/altext/raeda/157/rad20260326T131400.html",
    "https://www.althingi.is/altext/raeda/157/rad20260326T131505.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "26.03.2026",
+  "topic": "aðgerðir til lækkunar verðbólgu",
+  "asker": "Stefán Vagn Stefánsson",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260326T131704.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260326T131926.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260326T132109.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260326T132226.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "26.03.2026",
+  "topic": "aðhald í ríkisfjármálum",
+  "asker": "Jens Garðar Helgason",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260326T132343.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260326T132510.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260326T132644.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260326T132753.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "26.03.2026",
+  "topic": "fylgigögn með fjármálaáætlun",
+  "asker": "Bergþór Ólason",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260326T132921.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260326T133144.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260326T133255.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260326T133319.html"
   ]
  },
  {
@@ -4208,6 +4685,38 @@
  {
   "lthing": 157,
   "date": "20.04.2026",
+  "topic": "verðbólgusía við hagstjórn opinberra fjármála",
+  "asker": "Stefán Vagn Stefánsson",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260420T151237.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260420T151449.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260420T151710.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260420T151831.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "20.04.2026",
+  "topic": "viðbrögð við álitsgerð fjármálaráðs um fjármálaáætlun",
+  "asker": "Guðlaugur Þór Þórðarson",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260420T152010.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260420T152223.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260420T152446.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260420T152614.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "20.04.2026",
   "topic": "undirbúningur og fjármögnun Sundabrautar",
   "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
@@ -4240,6 +4749,22 @@
  {
   "lthing": 157,
   "date": "22.04.2026",
+  "topic": "lokun Foreldrahúss",
+  "asker": "Jens Garðar Helgason",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260422T150216.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260422T150447.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260422T150706.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260422T150837.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "22.04.2026",
   "topic": "þjóðaratkvæðagreiðsla um aðildarviðræður við ESB",
   "asker": "Nanna Margrét Gunnlaugsdóttir",
   "asker_party": "Miðflokkurinn",
@@ -4251,6 +4776,38 @@
    "https://www.althingi.is/altext/raeda/157/rad20260422T151040.html",
    "https://www.althingi.is/altext/raeda/157/rad20260422T151234.html",
    "https://www.althingi.is/altext/raeda/157/rad20260422T151349.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "22.04.2026",
+  "topic": "upplýsingagjöf vegna greiðslna fyrir veitta heilbrigðisþjónustu",
+  "asker": "Ingibjörg Isaksen",
+  "asker_party": "Framsókn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260422T151502.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260422T151717.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260422T151908.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260422T152032.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "22.04.2026",
+  "topic": "viðhorf ráðherra til sykurskatts",
+  "asker": "Rósa Guðbjartsdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260422T152157.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260422T152407.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260422T152637.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260422T152815.html"
   ]
  },
  {
@@ -4272,6 +4829,38 @@
  {
   "lthing": 157,
   "date": "27.04.2026",
+  "topic": "kostnaður við þjóðaratkvæðagreiðslu um framhald aðildarviðræðna við ESB",
+  "asker": "Sigríður Á. Andersen",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260427T150537.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260427T150752.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260427T150941.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260427T151105.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "27.04.2026",
+  "topic": "lækkun á virðisaukaskatti á eldsneyti",
+  "asker": "Stefán Vagn Stefánsson",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260427T151224.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260427T151428.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260427T151631.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260427T151750.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "27.04.2026",
   "topic": "rammasamningur Íslands og ESB um styrki vegna aðildarviðræðna",
   "asker": "Guðlaugur Þór Þórðarson",
   "asker_party": "Sjálfstæðisflokkurinn",
@@ -4283,6 +4872,22 @@
    "https://www.althingi.is/altext/raeda/157/rad20260427T152143.html",
    "https://www.althingi.is/altext/raeda/157/rad20260427T152437.html",
    "https://www.althingi.is/altext/raeda/157/rad20260427T152606.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "27.04.2026",
+  "topic": "fjármögnun samgönguframkvæmda",
+  "asker": "Jón Pétur Zimsen",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260427T152825.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260427T153034.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260427T153157.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260427T153334.html"
   ]
  },
  {
@@ -4363,6 +4968,22 @@
    "https://www.althingi.is/altext/raeda/157/rad20260430T105924.html",
    "https://www.althingi.is/altext/raeda/157/rad20260430T110144.html",
    "https://www.althingi.is/altext/raeda/157/rad20260430T110322.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "30.04.2026",
+  "topic": "fjárheimildir til heilbrigðismála vegna fjölgunar og öldrunar þjóðarinnar",
+  "asker": "Halla Hrund Logadóttir",
+  "asker_party": "Framsókn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260430T110455.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260430T110718.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260430T110929.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260430T111057.html"
   ]
  },
  {
@@ -4496,6 +5117,22 @@
  {
   "lthing": 157,
   "date": "22.05.2026",
+  "topic": "horfur og aðgerðir í efnahagsmálum",
+  "asker": "Stefán Vagn Stefánsson",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260522T104752.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260522T105017.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260522T105244.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260522T105412.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "22.05.2026",
   "topic": "Heilbrigðiseftirlit Reykjavíkur og Reykjavíkurflugvöllur",
   "asker": "Njáll Trausti Friðbertsson",
   "asker_party": "Sjálfstæðisflokkurinn",
@@ -4571,6 +5208,22 @@
    "https://www.althingi.is/altext/raeda/157/rad20260526T134630.html",
    "https://www.althingi.is/altext/raeda/157/rad20260526T134855.html",
    "https://www.althingi.is/altext/raeda/157/rad20260526T135009.html"
+  ]
+ },
+ {
+  "lthing": 157,
+  "date": "26.05.2026",
+  "topic": "afstaða heilbrigðisráðherra til Evrópusambandsaðildar",
+  "asker": "Snorri Másson",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/157/rad20260526T135150.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260526T135411.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260526T135628.html",
+   "https://www.althingi.is/altext/raeda/157/rad20260526T135752.html"
   ]
  },
  {
@@ -4667,166 +5320,6 @@
    "https://www.althingi.is/altext/raeda/157/rad20260528T110423.html",
    "https://www.althingi.is/altext/raeda/157/rad20260528T110611.html",
    "https://www.althingi.is/altext/raeda/157/rad20260528T110738.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "28.05.2026",
-  "topic": "möguleg áhrif erlendra aðila á þjóðaratkvæðagreiðslu",
-  "asker": "Sigmundur Davíð Gunnlaugsson",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Kristrún Frostadóttir",
-  "asked_title": "forsætisráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260528T103932.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T104148.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T104357.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T104530.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "28.05.2026",
-  "topic": "afstaða ráðherra til samningsmarkmiða Íslands í aðildarviðræðum við ESB",
-  "asker": "Sigríður Á. Andersen",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Hanna Katrín Friðriksson",
-  "asked_title": "atvinnuvegaráðherra",
-  "asked_party": "Viðreisn",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260528T104709.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T104930.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T105207.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T105326.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "28.05.2026",
-  "topic": "aðkoma þjóðarinnar að samningi um aðild Íslands að ESB",
-  "asker": "Stefán Vagn Stefánsson",
-  "asker_party": "Framsókn",
-  "asked": "Kristrún Frostadóttir",
-  "asked_title": "forsætisráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260528T105501.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T105734.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T105939.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T110102.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "28.05.2026",
-  "topic": "samningsmarkmið í viðræðum við Evrópusambandið",
-  "asker": "Bryndís Haraldsdóttir",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Kristrún Frostadóttir",
-  "asked_title": "forsætisráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260528T110217.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T110423.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T110611.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T110738.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "28.05.2026",
-  "topic": "afstaða ráðherra til samningsmarkmiða Íslands í aðildarviðræðum við ESB",
-  "asker": "Sigríður Á. Andersen",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Hanna Katrín Friðriksson",
-  "asked_title": "atvinnuvegaráðherra",
-  "asked_party": "Viðreisn",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260528T104709.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T104930.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T105207.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T105326.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "28.05.2026",
-  "topic": "möguleg áhrif erlendra aðila á þjóðaratkvæðagreiðslu",
-  "asker": "Sigmundur Davíð Gunnlaugsson",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Kristrún Frostadóttir",
-  "asked_title": "forsætisráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260528T103932.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T104148.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T104357.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T104530.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "28.05.2026",
-  "topic": "afstaða ráðherra til samningsmarkmiða Íslands í aðildarviðræðum við ESB",
-  "asker": "Sigríður Á. Andersen",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Hanna Katrín Friðriksson",
-  "asked_title": "atvinnuvegaráðherra",
-  "asked_party": "Viðreisn",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260528T104709.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T104930.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T105207.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T105326.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "28.05.2026",
-  "topic": "aðkoma þjóðarinnar að samningi um aðild Íslands að ESB",
-  "asker": "Stefán Vagn Stefánsson",
-  "asker_party": "Framsókn",
-  "asked": "Kristrún Frostadóttir",
-  "asked_title": "forsætisráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260528T105501.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T105734.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T105939.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T110102.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "28.05.2026",
-  "topic": "samningsmarkmið í viðræðum við Evrópusambandið",
-  "asker": "Bryndís Haraldsdóttir",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Kristrún Frostadóttir",
-  "asked_title": "forsætisráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260528T110217.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T110423.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T110611.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T110738.html"
-  ]
- },
- {
-  "lthing": 157,
-  "date": "28.05.2026",
-  "topic": "afstaða ráðherra til samningsmarkmiða Íslands í aðildarviðræðum við ESB",
-  "asker": "Sigríður Á. Andersen",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Hanna Katrín Friðriksson",
-  "asked_title": "atvinnuvegaráðherra",
-  "asked_party": "Viðreisn",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260528T104709.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T104930.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T105207.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260528T105326.html"
   ]
  },
  {
@@ -5087,22 +5580,6 @@
  },
  {
   "lthing": 157,
-  "date": "11.06.2026",
-  "topic": "óundirbúinn fyrirspurnatími",
-  "asker": "Stefán Vagn Stefánsson",
-  "asker_party": "Framsókn",
-  "asked": "Kristrún Frostadóttir",
-  "asked_title": "forsætisráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/157/rad20260611T104647.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260611T104930.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260611T105206.html",
-   "https://www.althingi.is/altext/raeda/157/rad20260611T105337.html"
-  ]
- },
- {
-  "lthing": 157,
   "date": "15.06.2026",
   "topic": "þingfundir í ágúst",
   "asker": "Guðrún Hafsteinsdóttir",
@@ -5264,17 +5741,47 @@
  {
   "lthing": 156,
   "date": "13.02.2025",
-  "topic": "afstaða ráðherra gagnvart fjórða orkupakkanum",
-  "asker": "Karl Gauti Hjaltason",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Eyjólfur Ármannsson",
-  "asked_title": "samgöngu- og sveitarstjórnarráðherra",
-  "asked_party": "Flokkur fólksins",
+  "topic": "Óundirbúinn fyrirspurnatími",
+  "asker": "Hildur Sverrisdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
   "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250213T105105.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250213T105247.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250213T105521.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250213T105602.html"
+   "https://www.althingi.is/altext/raeda/156/rad20250213T103335.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250213T103455.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250213T103702.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250213T103808.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "13.02.2025",
+  "topic": "ofgreiðsla til stjórnmálasamtaka",
+  "asker": "Bergþór Ólason",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250213T103940.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250213T104119.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250213T104245.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250213T104336.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "13.02.2025",
+  "topic": "afleiðingar mats á ofgreiðslu til stjórnmálasamtaka",
+  "asker": "Guðlaugur Þór Þórðarson",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250213T104828.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250213T105001.html"
   ]
  },
  {
@@ -5296,65 +5803,17 @@
  {
   "lthing": 156,
   "date": "13.02.2025",
-  "topic": "afstaða ráðherra gagnvart fjórða orkupakkanum",
-  "asker": "Karl Gauti Hjaltason",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Eyjólfur Ármannsson",
-  "asked_title": "samgöngu- og sveitarstjórnarráðherra",
-  "asked_party": "Flokkur fólksins",
+  "topic": "aðgerðir stjórnvalda vegna læknisþjónustu á landsbyggðinni",
+  "asker": "Halla Hrund Logadóttir",
+  "asker_party": "Framsókn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
   "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250213T105105.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250213T105247.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250213T105521.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250213T105602.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "13.02.2025",
-  "topic": "afstaða ráðherra gagnvart fjórða orkupakkanum",
-  "asker": "Karl Gauti Hjaltason",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Eyjólfur Ármannsson",
-  "asked_title": "samgöngu- og sveitarstjórnarráðherra",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250213T105105.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250213T105247.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250213T105521.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250213T105602.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "13.02.2025",
-  "topic": "afstaða ráðherra gagnvart fjórða orkupakkanum",
-  "asker": "Karl Gauti Hjaltason",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Eyjólfur Ármannsson",
-  "asked_title": "samgöngu- og sveitarstjórnarráðherra",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250213T105105.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250213T105247.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250213T105521.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250213T105602.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "13.02.2025",
-  "topic": "afstaða ráðherra gagnvart fjórða orkupakkanum",
-  "asker": "Karl Gauti Hjaltason",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Eyjólfur Ármannsson",
-  "asked_title": "samgöngu- og sveitarstjórnarráðherra",
-  "asked_party": "Flokkur fólksins",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250213T105105.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250213T105247.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250213T105521.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250213T105602.html"
+   "https://www.althingi.is/altext/raeda/156/rad20250213T105737.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250213T105930.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250213T110144.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250213T110256.html"
   ]
  },
  {
@@ -5376,6 +5835,22 @@
  {
   "lthing": 156,
   "date": "17.02.2025",
+  "topic": "aðgerðir ráðherra vegna dóms Hæstaréttar gegn ÁTVR",
+  "asker": "Sigríður Á. Andersen",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250217T151039.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250217T151253.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250217T151356.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250217T151504.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "17.02.2025",
   "topic": "lokun austur-vestur flugbrautar Reykjavíkurflugvallar",
   "asker": "Njáll Trausti Friðbertsson",
   "asker_party": "Sjálfstæðisflokkurinn",
@@ -5387,6 +5862,38 @@
    "https://www.althingi.is/altext/raeda/156/rad20250217T151829.html",
    "https://www.althingi.is/altext/raeda/156/rad20250217T152041.html",
    "https://www.althingi.is/altext/raeda/156/rad20250217T152203.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "17.02.2025",
+  "topic": "skipan valnefnda vegna vals í stjórnir stærri fyrirtækja",
+  "asker": "Ingibjörg Isaksen",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250217T152324.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250217T152512.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250217T152707.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250217T152814.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "17.02.2025",
+  "topic": "valnefndir og eigendastefna",
+  "asker": "Bergþór Ólason",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250217T152940.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250217T153134.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250217T153343.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250217T153440.html"
   ]
  },
  {
@@ -5504,49 +6011,31 @@
  {
   "lthing": 156,
   "date": "03.03.2025",
-  "topic": "Ummæli utanríkismálafulltrúa Evrópusambandsins og hagsmunir Íslands í varnarmálum",
-  "asker": "Sigríður Á. Andersen",
+  "topic": "ákvörðun fjármála- og efnahagsráðherra um endurgreiðslu styrks",
+  "asker": "Bergþór Ólason",
   "asker_party": "Miðflokkurinn",
-  "asked": "Þorgerður Katrín Gunnarsdóttir",
-  "asked_title": "utanríkisráðherra",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
   "asked_party": "Viðreisn",
   "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250303T153325.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250303T153542.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250303T153811.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250303T153931.html"
+   "https://www.althingi.is/altext/raeda/156/rad20250303T151758.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250303T151958.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250303T152200.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250303T152315.html"
   ]
  },
  {
   "lthing": 156,
   "date": "03.03.2025",
-  "topic": "Ummæli utanríkismálafulltrúa Evrópusambandsins og hagsmunir Íslands í varnarmálum",
-  "asker": "Sigríður Á. Andersen",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Þorgerður Katrín Gunnarsdóttir",
-  "asked_title": "utanríkisráðherra",
-  "asked_party": "Viðreisn",
+  "topic": "aðkoma einkaaðila að heilbrigðiskerfinu",
+  "asker": "Diljá Mist Einarsdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
   "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250303T153325.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250303T153542.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250303T153811.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250303T153931.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "03.03.2025",
-  "topic": "Ummæli utanríkismálafulltrúa Evrópusambandsins og hagsmunir Íslands í varnarmálum",
-  "asker": "Sigríður Á. Andersen",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Þorgerður Katrín Gunnarsdóttir",
-  "asked_title": "utanríkisráðherra",
-  "asked_party": "Viðreisn",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250303T153325.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250303T153542.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250303T153811.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250303T153931.html"
+   "https://www.althingi.is/altext/raeda/156/rad20250303T152427.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250303T152556.html"
   ]
  },
  {
@@ -5659,6 +6148,22 @@
    "https://www.althingi.is/altext/raeda/156/rad20250311T133647.html",
    "https://www.althingi.is/altext/raeda/156/rad20250311T133901.html",
    "https://www.althingi.is/altext/raeda/156/rad20250311T134025.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "11.03.2025",
+  "topic": "breyting á lögum um réttindi og skyldur starfsmanna ríkisins",
+  "asker": "Hildur Sverrisdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250311T134155.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250311T134355.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250311T134535.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250311T134648.html"
   ]
  },
  {
@@ -5855,6 +6360,70 @@
  },
  {
   "lthing": 156,
+  "date": "20.03.2025",
+  "topic": "aðkoma fjármála- og efnahagsráðuneytis að samningi um meðferðarheimili í Garðabæ",
+  "asker": "Sigríður Á. Andersen",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250320T105811.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250320T110021.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250320T110137.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250320T110304.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "27.03.2025",
+  "topic": "hækkun veiðigjalda",
+  "asker": "Hildur Sverrisdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250327T103155.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250327T103414.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250327T103620.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250327T103742.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "27.03.2025",
+  "topic": "Skipan ráðherra í valnefndir vegna vals í stjórnir fyrirtækja",
+  "asker": "Bergþór Ólason",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250327T103906.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250327T104050.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250327T104201.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250327T104325.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "27.03.2025",
+  "topic": "áhrif af hækkun veiðigjalda",
+  "asker": "Ingibjörg Isaksen",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250327T104404.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250327T104617.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250327T104822.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250327T104952.html"
+  ]
+ },
+ {
+  "lthing": 156,
   "date": "27.03.2025",
   "topic": "mat á áhrifum hærri veiðigjalda á nýsköpun í sjávarútvegi",
   "asker": "Njáll Trausti Friðbertsson",
@@ -5871,6 +6440,86 @@
  },
  {
   "lthing": 156,
+  "date": "27.03.2025",
+  "topic": "breyting á lögum um veiðigjald",
+  "asker": "Þórarinn Ingi Pétursson",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250327T105909.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250327T110110.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250327T110208.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250327T110336.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "03.04.2025",
+  "topic": "samsköttun hjóna og sambýlisfólks",
+  "asker": "Guðrún Hafsteinsdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250403T103306.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250403T103451.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250403T103558.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250403T103722.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "03.04.2025",
+  "topic": "tollur á íslenskar útflutningsvörur til Bandaríkjanna",
+  "asker": "Hildur Sverrisdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250403T103806.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250403T103926.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250403T104021.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250403T104139.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "03.04.2025",
+  "topic": "afgreiðsla og áhrif breytinga á lögum um veiðigjald",
+  "asker": "Bergþór Ólason",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250403T104307.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250403T104520.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250403T104722.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250403T104841.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "03.04.2025",
+  "topic": "markmið ríkisstjórnarinnar um fjölgun hjúkrunarrýma",
+  "asker": "Ingibjörg Isaksen",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250403T104947.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250403T105129.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250403T105252.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250403T105404.html"
+  ]
+ },
+ {
+  "lthing": 156,
   "date": "03.04.2025",
   "topic": "Óundirbúinn fyrirspurnatími",
   "asker": "Sigríður Á. Andersen",
@@ -5883,6 +6532,22 @@
    "https://www.althingi.is/altext/raeda/156/rad20250403T105713.html",
    "https://www.althingi.is/altext/raeda/156/rad20250403T105912.html",
    "https://www.althingi.is/altext/raeda/156/rad20250403T110031.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "07.04.2025",
+  "topic": "afnám samsköttunar hjóna og sambýlisfólks",
+  "asker": "Guðrún Hafsteinsdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250407T150600.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250407T150721.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250407T150827.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250407T151006.html"
   ]
  },
  {
@@ -6031,49 +6696,6 @@
  },
  {
   "lthing": 156,
-  "date": "10.04.2025",
-  "topic": "Óundirbúinn fyrirspurnatími",
-  "asker": "Hanna Katrín Friðriksson",
-  "asker_party": "Viðreisn",
-  "asked": "Þórunn Sveinbjarnardóttir",
-  "asked_title": "",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250410T110332.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250410T110649.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250410T110811.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "10.04.2025",
-  "topic": "Óundirbúinn fyrirspurnatími",
-  "asker": "Ingibjörg Davíðsdóttir",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Þórunn Sveinbjarnardóttir",
-  "asked_title": "",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250410T110520.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250410T110811.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "10.04.2025",
-  "topic": "Óundirbúinn fyrirspurnatími",
-  "asker": "Hanna Katrín Friðriksson",
-  "asker_party": "Viðreisn",
-  "asked": "Þórunn Sveinbjarnardóttir",
-  "asked_title": "",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250410T110649.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250410T110811.html"
-  ]
- },
- {
-  "lthing": 156,
   "date": "08.05.2025",
   "topic": "afstaða ráðherra til gagnastuldar frá embætti sérstaks saksóknara",
   "asker": "Ingibjörg Isaksen",
@@ -6171,6 +6793,38 @@
  {
   "lthing": 156,
   "date": "12.05.2025",
+  "topic": "fjarvera ráðherra á þingfundi",
+  "asker": "Jens Garðar Helgason",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250512T155045.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250512T155137.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250512T155300.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250512T155342.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "12.05.2025",
+  "topic": "niðurstaða óbyggðanefndar varðandi þjóðlendur í Vestmannaeyjum",
+  "asker": "Halla Hrund Logadóttir",
+  "asker_party": "Framsókn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250512T155442.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250512T155705.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250512T155828.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250512T155918.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "12.05.2025",
   "topic": "útvistun sakamáls til einkaaðila",
   "asker": "Þórdís Kolbrún Reykfjörð Gylfadóttir",
   "asker_party": "Sjálfstæðisflokkurinn",
@@ -6182,6 +6836,22 @@
    "https://www.althingi.is/altext/raeda/156/rad20250512T160155.html",
    "https://www.althingi.is/altext/raeda/156/rad20250512T160411.html",
    "https://www.althingi.is/altext/raeda/156/rad20250512T160516.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "12.05.2025",
+  "topic": "staða PCC á Bakka",
+  "asker": "Þorgrímur Sigmundsson",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250512T160645.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250512T160854.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250512T160959.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250512T161110.html"
   ]
  },
  {
@@ -6331,6 +7001,22 @@
  {
   "lthing": 156,
   "date": "22.05.2025",
+  "topic": "endurkrafa vegna styrkja til Flokks fólksins",
+  "asker": "Guðrún Hafsteinsdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250522T103439.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250522T103645.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250522T103745.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250522T103909.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "22.05.2025",
   "topic": "íslensk hrossarækt",
   "asker": "Þorgrímur Sigmundsson",
   "asker_party": "Miðflokkurinn",
@@ -6358,6 +7044,38 @@
    "https://www.althingi.is/altext/raeda/156/rad20250522T104741.html",
    "https://www.althingi.is/altext/raeda/156/rad20250522T104946.html",
    "https://www.althingi.is/altext/raeda/156/rad20250522T105053.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "22.05.2025",
+  "topic": "markaðssetning á nikótínvörum",
+  "asker": "Halla Hrund Logadóttir",
+  "asker_party": "Framsókn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250522T105209.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250522T105457.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250522T105705.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250522T105808.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "22.05.2025",
+  "topic": "vaxtaákvarðanir Seðlabankans",
+  "asker": "Snorri Másson",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250522T105924.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250522T110125.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250522T110252.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250522T110413.html"
   ]
  },
  {
@@ -6614,6 +7332,38 @@
    "https://www.althingi.is/altext/raeda/156/rad20250610T134227.html",
    "https://www.althingi.is/altext/raeda/156/rad20250610T134445.html",
    "https://www.althingi.is/altext/raeda/156/rad20250610T134555.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "10.06.2025",
+  "topic": "breyting á lögum um almannatryggingar",
+  "asker": "Bergþór Ólason",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250610T134719.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250610T134943.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250610T135057.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250610T135220.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "10.06.2025",
+  "topic": "aukin verkefni til lyfjabúða",
+  "asker": "Ólafur Adolfsson",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250610T135318.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250610T135504.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250610T135719.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250610T135844.html"
   ]
  },
  {
@@ -6985,6 +7735,38 @@
  {
   "lthing": 156,
   "date": "26.06.2025",
+  "topic": "úrræði í geðheilbrigðisþjónustu",
+  "asker": "Ingibjörg Isaksen",
+  "asker_party": "Framsókn",
+  "asked": "Alma D. Möller",
+  "asked_title": "heilbrigðisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250626T101600.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250626T101834.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250626T102052.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250626T102224.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "26.06.2025",
+  "topic": "víxlverkun örorkulífeyrisgreiðslna",
+  "asker": "Bergþór Ólason",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250626T102350.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250626T102553.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250626T102710.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250626T102806.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "26.06.2025",
   "topic": "framlög Íslands til varnarmála",
   "asker": "Jóhann Friðrik Friðriksson",
   "asker_party": "Framsókn",
@@ -7012,262 +7794,6 @@
    "https://www.althingi.is/altext/raeda/156/rad20250701T133406.html",
    "https://www.althingi.is/altext/raeda/156/rad20250701T133634.html",
    "https://www.althingi.is/altext/raeda/156/rad20250701T133756.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "01.07.2025",
-  "topic": "útboð á vegum ríkisfyrirtækja vegna aksturs",
-  "asker": "Sigurður Ingi Jóhannsson",
-  "asker_party": "Framsókn",
-  "asked": "Jóhann Páll Jóhannsson",
-  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250701T133925.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T134202.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T134258.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T134427.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "01.07.2025",
-  "topic": "útreikningur veiðigjalds",
-  "asker": "Bergþór Ólason",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Hanna Katrín Friðriksson",
-  "asked_title": "atvinnuvegaráðherra",
-  "asked_party": "Viðreisn",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250701T134646.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T134752.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T135015.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T135111.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "01.07.2025",
-  "topic": "breytingar á fiskveiðistjórn og rammaáætlun",
-  "asker": "Guðlaugur Þór Þórðarson",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Jóhann Páll Jóhannsson",
-  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250701T135319.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T135539.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T135828.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T140016.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "01.07.2025",
-  "topic": "breyting á lögum um veiðigjald",
-  "asker": "Þorgrímur Sigmundsson",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Hanna Katrín Friðriksson",
-  "asked_title": "atvinnuvegaráðherra",
-  "asked_party": "Viðreisn",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250701T140254.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T140447.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T140654.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T140804.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "01.07.2025",
-  "topic": "útboð á vegum ríkisfyrirtækja vegna aksturs",
-  "asker": "Sigurður Ingi Jóhannsson",
-  "asker_party": "Framsókn",
-  "asked": "Jóhann Páll Jóhannsson",
-  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250701T133925.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T134202.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T134258.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T134427.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "01.07.2025",
-  "topic": "útreikningur veiðigjalds",
-  "asker": "Bergþór Ólason",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Hanna Katrín Friðriksson",
-  "asked_title": "atvinnuvegaráðherra",
-  "asked_party": "Viðreisn",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250701T134646.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T134752.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T135015.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T135111.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "01.07.2025",
-  "topic": "breytingar á fiskveiðistjórn og rammaáætlun",
-  "asker": "Guðlaugur Þór Þórðarson",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Jóhann Páll Jóhannsson",
-  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250701T135319.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T135539.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T135828.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T140016.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "01.07.2025",
-  "topic": "breyting á lögum um veiðigjald",
-  "asker": "Þorgrímur Sigmundsson",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Hanna Katrín Friðriksson",
-  "asked_title": "atvinnuvegaráðherra",
-  "asked_party": "Viðreisn",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250701T140254.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T140447.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T140654.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T140804.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "01.07.2025",
-  "topic": "útboð á vegum ríkisfyrirtækja vegna aksturs",
-  "asker": "Sigurður Ingi Jóhannsson",
-  "asker_party": "Framsókn",
-  "asked": "Jóhann Páll Jóhannsson",
-  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250701T133925.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T134202.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T134258.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T134427.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "01.07.2025",
-  "topic": "útreikningur veiðigjalds",
-  "asker": "Bergþór Ólason",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Hanna Katrín Friðriksson",
-  "asked_title": "atvinnuvegaráðherra",
-  "asked_party": "Viðreisn",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250701T134646.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T134752.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T135015.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T135111.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "01.07.2025",
-  "topic": "breytingar á fiskveiðistjórn og rammaáætlun",
-  "asker": "Guðlaugur Þór Þórðarson",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Jóhann Páll Jóhannsson",
-  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250701T135319.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T135539.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T135828.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T140016.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "01.07.2025",
-  "topic": "breyting á lögum um veiðigjald",
-  "asker": "Þorgrímur Sigmundsson",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Hanna Katrín Friðriksson",
-  "asked_title": "atvinnuvegaráðherra",
-  "asked_party": "Viðreisn",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250701T140254.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T140447.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T140654.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T140804.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "01.07.2025",
-  "topic": "útboð á vegum ríkisfyrirtækja vegna aksturs",
-  "asker": "Sigurður Ingi Jóhannsson",
-  "asker_party": "Framsókn",
-  "asked": "Jóhann Páll Jóhannsson",
-  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250701T133925.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T134202.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T134258.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T134427.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "01.07.2025",
-  "topic": "útreikningur veiðigjalds",
-  "asker": "Bergþór Ólason",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Hanna Katrín Friðriksson",
-  "asked_title": "atvinnuvegaráðherra",
-  "asked_party": "Viðreisn",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250701T134646.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T134752.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T135015.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T135111.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "01.07.2025",
-  "topic": "breytingar á fiskveiðistjórn og rammaáætlun",
-  "asker": "Guðlaugur Þór Þórðarson",
-  "asker_party": "Sjálfstæðisflokkurinn",
-  "asked": "Jóhann Páll Jóhannsson",
-  "asked_title": "umhverfis-, orku- og loftslagsráðherra",
-  "asked_party": "Samfylkingin",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250701T135319.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T135539.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T135828.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T140016.html"
-  ]
- },
- {
-  "lthing": 156,
-  "date": "01.07.2025",
-  "topic": "breyting á lögum um veiðigjald",
-  "asker": "Þorgrímur Sigmundsson",
-  "asker_party": "Miðflokkurinn",
-  "asked": "Hanna Katrín Friðriksson",
-  "asked_title": "atvinnuvegaráðherra",
-  "asked_party": "Viðreisn",
-  "speeches": [
-   "https://www.althingi.is/altext/raeda/156/rad20250701T140254.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T140447.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T140654.html",
-   "https://www.althingi.is/altext/raeda/156/rad20250701T140804.html"
   ]
  },
  {
@@ -7369,6 +7895,22 @@
  {
   "lthing": 156,
   "date": "04.07.2025",
+  "topic": "sala Íslandsbanka",
+  "asker": "Hildur Sverrisdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250704T131625.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250704T131821.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250704T131915.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250704T132036.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "04.07.2025",
   "topic": "fjárveitingar til umferðaröryggismála",
   "asker": "Ingibjörg Isaksen",
   "asker_party": "Framsókn",
@@ -7380,6 +7922,22 @@
    "https://www.althingi.is/altext/raeda/156/rad20250704T132325.html",
    "https://www.althingi.is/altext/raeda/156/rad20250704T132522.html",
    "https://www.althingi.is/altext/raeda/156/rad20250704T132659.html"
+  ]
+ },
+ {
+  "lthing": 156,
+  "date": "04.07.2025",
+  "topic": "endurskoðun reglna um smásölu áfengis",
+  "asker": "Sigríður Á. Andersen",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Daði Már Kristófersson",
+  "asked_title": "fjármála- og efnahagsráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/156/rad20250704T132812.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250704T133029.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250704T133139.html",
+   "https://www.althingi.is/altext/raeda/156/rad20250704T133253.html"
   ]
  }
 ]

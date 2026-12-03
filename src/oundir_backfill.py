@@ -32,12 +32,15 @@ def main(lthings: list[int]) -> None:
     session = fetch.make_session()
     for t in lthings:
         pf = ROOT / "data" / f"parties-{t}.json"
+        if t == 158:
+            pf = ROOT / "data" / "parties.json"
         base = json.loads(pf.read_text(encoding="utf-8")) if pf.exists() else {}
         speeches = fetch.parse_speech_list(
             Path(f"/tmp/rl{t}.xml").read_text(encoding="utf-8"), days=3000)
         parties = Lazy(session, t, base)
         oundir.refresh(ROOT, speeches, parties, t)
-        pf.write_text(json.dumps(dict(parties), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+        if t != 158:
+            pf.write_text(json.dumps(dict(parties), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
         print(f"{t}. þing: {len(speeches)} ræður")
 
 
