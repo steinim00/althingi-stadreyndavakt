@@ -238,6 +238,37 @@ def card(f: dict) -> str:
     )
 
 
+def _oundir(items: list) -> str:
+    def key(i):
+        return _parse(i["date"])
+    rows = []
+    for i in sorted(items, key=key, reverse=True):
+        side = "stjorn" if i["asker_party"] in GOVERNMENT else "stjornarandstada"
+        links = " · ".join(f'<a href="{E(u, quote=True)}" rel="noopener" target="_blank">Ræða {n}</a>'
+                           for n, u in enumerate(i["speeches"], 1))
+        rows.append(
+            f'<article class="card uq" data-side="{side}" data-p="{E(i["asker_party"], quote=True)}">\n'
+            f'  {_party_logo(i["asker_party"])}<h3>{E(i["topic"][:1].upper() + i["topic"][1:])}</h3>\n'
+            f'  <p class="who">{E(_pretty(i["date"]))}</p>\n'
+            f'  <p class="asked"><b>{E(i["asker"])}</b> ({E(i["asker_party"] or "?")}) spurði '
+            f'<b>{E(i["asked"])}</b> ({E(i["asked_party"])})</p>\n'
+            f'  <p class="more">{links}</p>\n</article>')
+    filt = (
+        '<div class="filters" role="group" aria-label="Sía eftir spyrli">\n'
+        '  <button type="button" data-side="all" aria-pressed="true">Allir</button>\n'
+        '  <button type="button" data-side="stjornarandstada" aria-pressed="false">Frá stjórnarandstöðu</button>\n'
+        '  <button type="button" data-side="stjorn" aria-pressed="false">Frá stjórnarliði</button>\n</div>\n')
+    js = ("<script>(function(){var b=document.querySelectorAll('[data-side].filters button, .filters [data-side]'),"
+          "r=document.querySelectorAll('.uq'),h=location.hash.replace('#s=','');"
+          "function s(v){b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.side===v)});"
+          "r.forEach(function(c){c.hidden=v!=='all'&&c.dataset.side!==v});"
+          "try{history.replaceState(null,'',v==='all'?location.pathname:'#s='+v)}catch(e){}}"
+          "b.forEach(function(x){x.onclick=function(){s(x.dataset.side)}});"
+          "s(['stjorn','stjornarandstada'].indexOf(h)>=0?h:'all')})();</script>")
+    return ('<h1 class="page-h">Óundirbúnar fyrirspurnir</h1>\n' + filt +
+            '<div class="results">\n' + "\n\n".join(rows) + "\n</div>\n" + js)
+
+
 def render(root: Path) -> None:
     data = root / "data"
     findings = json.loads((data / "findings.json").read_text(encoding="utf-8"))
@@ -303,13 +334,18 @@ def render(root: Path) -> None:
     )
     wrong = _wrong_sorted([f for f in findings if f["status"] == "wrong"])
     wrong_block = (_head("wrong", "Líklega rangt") + '\n<div class="results">\n' + "\n\n".join(card(f) for f in wrong) + "\n</div>") if wrong else ""
+    uq_p = data / "oundirbunar.json"
+    uq = json.loads(uq_p.read_text(encoding="utf-8")) if uq_p.exists() else []
     pages = {
         "index.html": ("", "Staðreyndavakt Alþingis",
                        f'<h1 class="sr-only">Staðreyndavakt Alþingis</h1>\n{_hero(findings, _agenda(ag), root)}\n{tiles}\n{wrong_block}'),
         "nidurstodur.html": ("nidurstodur", "Niðurstöður",
                              '<h1 class="page-h">Niðurstöður</h1>\n' + filters + '\n<div class="results">\n' + "\n\n".join(cards) + "\n</div>"),
     }
-    nav_items = (("index.html#dagskra", "Dagskrá", None), ("nidurstodur.html", "Niðurstöður", "nidurstodur"))
+    if uq:
+        pages["oundirbunar.html"] = ("oundirbunar", "Óundirbúnar fyrirspurnir", _oundir(uq))
+    nav_items = (("index.html#dagskra", "Dagskrá", None), ("nidurstodur.html", "Niðurstöður", "nidurstodur"),
+                 *((("oundirbunar.html", "Óundirbúnar", "oundirbunar"),) if uq else ()))
     (root / "docs").mkdir(exist_ok=True)
     for old in ("flokkar.html", "adferd.html"):  # síður sem hafa verið fjarlægðar
         (root / "docs" / old).unlink(missing_ok=True)

@@ -1,0 +1,1323 @@
+<!DOCTYPE html>
+<html lang="is">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Óundirbúnar fyrirspurnir · Staðreyndavakt Alþingis</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+
+<meta name="description" content="Tölur og fullyrðingar úr ræðum þingmanna á Alþingi, bornar saman við opinber gögn. Allir flokkar fá sama mælikvarða. Uppfærist daglega.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="is_IS">
+<meta property="og:title" content="Staðreyndavakt Alþingis">
+<meta property="og:description" content="Tölur og fullyrðingar úr ræðum þingmanna, bornar saman við opinber gögn. Allir flokkar fá sama mælikvarða.">
+<meta name="twitter:card" content="summary">
+<link rel="preload" href="fonts/SourceSans3-400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face { font-family: "Fraunces"; font-weight: 600; font-style: normal; font-display: swap; src: url("fonts/Fraunces-600.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-weight: 400; font-style: normal; font-display: swap; src: url("fonts/SourceSans3-400.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-weight: 600; font-style: normal; font-display: swap; src: url("fonts/SourceSans3-600.woff2") format("woff2"); }
+@font-face { font-family: "Source Sans 3"; font-weight: 700; font-style: normal; font-display: swap; src: url("fonts/SourceSans3-700.woff2") format("woff2"); }
+/* Layout: one narrow reading column; summary strip first, then findings grouped by certainty. */
+:root {
+  --bg: #e6dbb9;          /* eldra dagblaðapappír (bakgrunnur) */
+  --surface: #f2ebd3;     /* blað/spjöld */
+  --ink: #1e1910;         /* prentsverta */
+  --muted: #5e5440;
+  --line: #c4b68f;
+  --accent: #3a2f1c;
+  --wrong: #8f2a1c;
+  --wrong-bg: #ebcfb4;
+  --open: #735410;
+  --open-bg: #e8dba5;
+  --ok: #3c5a35;
+  --ok-bg: #d3d8b2;
+  --art-band: #8f2a1c;
+  --art-bg: #e0d3aa;
+  --art-a: #c9b988;
+  --art-b: #c48f66;
+  --font-display: "Fraunces", Georgia, "Times New Roman", serif;
+  --font-body: "Source Sans 3", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 17px;
+  line-height: 1.55;
+}
+.wrap { max-width: none; margin: 0; padding: 22px clamp(16px, 3vw, 48px) 72px; }
+header h1 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(30px, 6vw, 42px);
+  line-height: 1.1;
+  margin: 0 0 10px;
+  text-wrap: balance;
+}
+header p { margin: 0; color: var(--muted); max-width: 62ch; }
+.meta { margin-top: 14px; font-size: 14px; color: var(--muted); }
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+  margin: 28px 0 8px;
+}
+.tile {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-left-width: 4px;
+  border-radius: 6px;
+  padding: 12px 14px;
+}
+.tile b { display: block; font-size: 30px; line-height: 1.1; font-variant-numeric: tabular-nums; }
+.tile span { font-size: 14px; color: var(--muted); }
+.tile.wrong { border-left-color: var(--wrong); }
+.card { border-left-width: 4px; }
+.card[data-s="wrong"] { border-left-color: var(--wrong); }
+.card[data-s="open"] { border-left-color: var(--open); }
+.card[data-s="ok"] { border-left-color: var(--ok); }
+.cite-l strong { color: var(--ink); font-weight: 700; }
+.tile.open { border-left-color: var(--open); }
+.tile.ok { border-left-color: var(--ok); }
+.tile.new { border-left-color: var(--muted); }
+button.tile { font: inherit; color: inherit; text-align: left; cursor: pointer; }
+button.tile:hover { border-color: var(--accent); }
+button.tile[aria-pressed="true"] { outline: 3px solid var(--accent); outline-offset: 1px; }
+button.tile:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.cite { margin: 12px 0; padding: 10px 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); }
+.cite-h { margin: 0 0 6px; font-size: 13px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--muted); }
+.cite blockquote { margin: 0 0 6px; border-left: 3px solid var(--accent); padding-left: 12px; color: var(--ink); }
+.cite-l { margin: 0; font-size: 14px; color: var(--muted); }
+.cite.src ul { margin: 0; padding-left: 20px; }
+
+h2 {
+  font-family: var(--font-display);
+  font-size: 24px;
+  margin: 44px 0 6px;
+  text-wrap: balance;
+}
+.lede { color: var(--muted); margin: 0 0 16px; max-width: 62ch; }
+
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 0; }
+.filters button {
+  font: inherit;
+  font-size: 15px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 6px 14px;
+  cursor: pointer;
+}
+.filters button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.uq[hidden] { display: none !important; }
+.filters button:focus-visible, a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 16px 18px;
+  margin: 0 0 14px;
+}
+.card h3 { font-size: 22px; font-weight: 700; margin: 6px 0 2px; line-height: 1.25; }
+.card .topic { margin: 0 0 4px; font-size: 16px; font-weight: 600; color: var(--ink); }
+.who { font-size: 15px; color: var(--muted); margin: 0 0 8px; }
+.card p { margin: 0 0 10px; }
+.card p:last-child { margin-bottom: 0; }
+.pill {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+  padding: 2px 9px;
+  border-radius: 999px;
+  margin-bottom: 8px;
+}
+.pill.wrong { background: var(--wrong-bg); color: var(--wrong); }
+.pill.open { background: var(--open-bg); color: var(--open); }
+.pill.ok { background: var(--ok-bg); color: var(--ok); }
+.pill.new { background: var(--line); color: var(--muted); }
+.claim { border-left: 3px solid var(--line); padding-left: 12px; color: var(--ink); }
+.facts { font-size: 15px; color: var(--muted); }
+.facts strong { color: var(--ink); }
+
+.tablewrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
+table { border-collapse: collapse; width: 100%; font-size: 15px; }
+th, td { text-align: left; padding: 9px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+tr:last-child td { border-bottom: 0; }
+th { font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: .04em; }
+td.bad { color: var(--wrong); text-decoration: line-through; text-decoration-thickness: 1px; }
+
+.limits { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 18px; }
+.limits ul { margin: 8px 0 0; padding-left: 20px; }
+.limits li { margin-bottom: 6px; }
+
+.sources { font-size: 15px; padding-left: 20px; }
+.sources li { margin-bottom: 4px; }
+a { color: var(--accent); }
+footer { margin-top: 44px; font-size: 14px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 16px; }
+
+.tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 14px 0 0; }
+.tools input[type="search"], .tools select {
+  font: inherit; font-size: 15px; color: var(--ink); background: var(--surface);
+  border: 1px solid var(--line); border-radius: 6px; padding: 7px 10px; min-width: 0;
+}
+.tools input[type="search"] { flex: 1 1 220px; }
+.tools select { flex: 0 1 190px; }
+.tools input:focus-visible, .tools select:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.tools label { font-size: 14px; color: var(--muted); }
+.status { margin: 14px 0 0; font-size: 14px; color: var(--muted); min-height: 1.5em; }
+.status button { font: inherit; color: var(--accent); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
+.empty { background: var(--surface); border: 1px dashed var(--line); border-radius: 8px; padding: 20px; margin-top: 16px; color: var(--muted); text-align: center; }
+.sec-head h2 { margin-top: 32px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Flokkayfirlit: stöplar með áferð svo staða ráðist ekki af lit einum (rautt/grænt). */
+.byparty { margin-top: 36px; }
+.byparty h2 { margin-top: 0; }
+.legend { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0 0 14px; padding: 0; list-style: none; font-size: 14px; color: var(--muted); }
+.legend li { display: flex; align-items: center; gap: 7px; }
+.sw { display: inline-block; width: 22px; height: 10px; border-radius: 3px; }
+.seg-wrong { background: var(--wrong); }
+.seg-open { background: repeating-linear-gradient(135deg, var(--open) 0 3px, var(--open-bg) 3px 6px); box-shadow: inset 0 0 0 1px var(--open); }
+.seg-ok { background: radial-gradient(circle, var(--ok) 1.4px, transparent 1.6px) 0 0 / 6px 6px, var(--ok-bg); box-shadow: inset 0 0 0 1px var(--ok); }
+.prow { padding: 10px 0; border-top: 1px solid var(--line); }
+.prow:first-of-type { border-top: 0; }
+.pbtn { text-decoration: none; font: inherit; font-weight: 600; color: var(--ink); background: none; border: 0; padding: 0; cursor: pointer; text-align: left; }
+.pbtn:hover { color: var(--accent); text-decoration: underline; }
+.pbtn:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.pbar { display: flex; gap: 2px; height: 12px; margin: 6px 0 4px; }
+.pbar i { display: block; border-radius: 2px; min-width: 6px; }
+.pbar i:first-child { border-top-left-radius: 4px; border-bottom-left-radius: 4px; }
+.pbar i:last-child { border-top-right-radius: 4px; border-bottom-right-radius: 4px; }
+.pcount { margin: 0; font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.pcount b { color: var(--ink); font-weight: 700; }
+
+/* Aðferð og skýringar */
+.method dl { margin: 0 0 16px; }
+.method dt { font-weight: 700; margin-top: 12px; }
+.method dd { margin: 2px 0 0; color: var(--muted); max-width: 62ch; }
+.method ol { padding-left: 20px; margin: 0; max-width: 62ch; }
+.method li { margin-bottom: 6px; }
+.permalink { font-size: 13px; color: var(--muted); margin-left: 8px; text-decoration: none; }
+.permalink:hover { color: var(--accent); text-decoration: underline; }
+.card:target { outline: 3px solid var(--accent); outline-offset: 2px; }
+.card { scroll-margin-top: 16px; }
+.how { margin: 10px 0 0; font-size: 15px; }
+
+
+.skip { position: absolute; left: 12px; top: -48px; background: var(--accent); color: var(--bg); padding: 8px 14px; border-radius: 6px; z-index: 10; }
+.skip:focus { top: 12px; }
+.hint { margin: 10px 0 0; font-size: 14px; color: var(--muted); }
+@media print {
+  :root { --bg: #fff; --surface: #fff; --ink: #000; --muted: #333; --line: #bbb; }
+  .duo, .results { display: block; }
+  .art-arches { display: none !important; }
+  .filters, .tools, .status, .empty, .skip, .permalink, .how, .hint, .pbtn:after { display: none !important; }
+  .hidden { display: block !important; }
+  body { font-size: 12pt; }
+  .wrap { max-width: none; padding: 0; }
+  .card, .agenda, .cite { break-inside: avoid; }
+  a { color: inherit; text-decoration: underline; }
+}
+
+/* Forsíðuborð: líklega rangt til vinstri, dagskrá þingsins til hægri */
+.hero { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px; margin-top: 28px; align-items: stretch; }
+@media (max-width: 860px) { .hero { grid-template-columns: 1fr; } }
+.hero-main, .hero .agenda { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin: 0; }
+.hero .agenda { border-left-width: 1px; display: flex; flex-direction: column; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.chip { font: inherit; font-size: 13px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: var(--accent); background: var(--surface); border: 1px solid var(--line); border-radius: 4px; padding: 7px 12px; cursor: pointer; }
+.chip[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.chip:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.hero-sub { margin: 0 0 12px; font-size: 14px; color: var(--muted); }
+.hero-item { padding: 12px 0; border-top: 1px solid var(--line); }
+.hero-item:first-of-type { border-top: 0; padding-top: 0; }
+.hero-date { margin: 0 0 4px; font-size: 14px; font-weight: 600; color: var(--accent); }
+.hero-item h3 { font-family: var(--font-display); font-weight: 600; font-size: 22px; line-height: 1.25; margin: 0 0 6px; text-wrap: balance; }
+.hero-quote { margin: 0 0 6px; color: var(--muted); }
+.hero-more { margin: 0; font-weight: 600; }
+.hero-none { margin: 8px 0 12px; font-size: 18px; max-width: 46ch; }
+.hero-foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 16px; margin: 14px 0 0; padding-top: 12px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); }
+.hero-foot a { font-weight: 600; }
+
+/* Skraut: bogamynstur teiknað sem SVG (engar utanaðkomandi myndir) */
+.art-arches path { fill: none; stroke-width: 1.5; }
+.arc-a { stroke: var(--art-a); }
+.arc-b { stroke: var(--art-b); }
+
+/* Yfirbragð: efsta stika, stórar tölur, tveggja dálka uppsetning */
+.brand { display: flex; align-items: center; gap: 12px; color: var(--accent); text-decoration: none; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; font-size: 15px; }
+header { padding-top: 8px; }
+.intro { font-size: 20px; line-height: 1.5; color: var(--ink); max-width: 56ch; margin: 18px 0 0; }
+.meta { margin-top: 8px; }
+.how { margin-top: 6px; }
+
+.hero-main, .hero .agenda, .tile, .card, .byparty, .limits { box-shadow: 0 1px 2px rgba(60, 40, 10, .12), 0 10px 26px -12px rgba(60, 40, 10, .35); }
+.hero-main, .hero .agenda { padding: 22px 26px; }
+
+.hero-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 16px 0 0; padding-top: 16px; border-top: 1px solid var(--line); }
+.hero-stats div { text-align: center; }
+.hero-stats b { display: block; font-family: var(--font-display); font-weight: 600; font-size: 40px; line-height: 1.05; font-variant-numeric: tabular-nums; }
+.hero-stats span { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.hero-stats .w b { color: var(--wrong); } .hero-stats .o b { color: var(--open); } .hero-stats .k b { color: var(--ok); }
+
+.summary { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; margin: 24px 0 0; }
+@media (max-width: 760px) { .summary { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.tile { text-align: center; padding: 20px 14px 18px; border-radius: 12px; border-left-width: 1px; border-top: 4px solid var(--muted); }
+.tile.wrong { border-top-color: var(--wrong); border-left-color: var(--line); }
+.tile.open { border-top-color: var(--open); border-left-color: var(--line); }
+.tile.ok { border-top-color: var(--ok); border-left-color: var(--line); }
+.tile.new { border-top-color: var(--muted); border-left-color: var(--line); }
+.tile .tile-l { display: block; font-size: 13px; font-weight: 600; letter-spacing: .09em; text-transform: uppercase; color: var(--ink); }
+.tile b { font-family: var(--font-display); font-weight: 600; font-size: 56px; line-height: 1.1; margin: 8px 0 6px; }
+.tile .tile-c { font-size: 13px; }
+
+.duo { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 20px; margin-top: 40px; align-items: start; }
+@media (max-width: 900px) { .duo { grid-template-columns: 1fr; } }
+.duo .byparty { margin: 0; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px 24px; }
+.duo .limits { border-radius: 12px; padding: 20px 24px; font-size: 15px; }
+
+.results { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: start; }
+@media (max-width: 900px) { .results { grid-template-columns: 1fr; } }
+.results .sec-head { grid-column: 1 / -1; }
+.results .card { margin: 0; }
+.card:target { scroll-margin-top: 84px; }
+
+/* Minimalismi: færri kassar, meira loft, hlekkir í stað langs texta */
+a.tile { display: block; color: var(--ink); text-decoration: none; }
+a.tile:hover { border-color: var(--accent); }
+.page-h { font-family: var(--font-display); font-weight: 600; font-size: clamp(28px, 5vw, 38px); margin: 24px 0 18px; }
+.more { margin: 14px 0 0; font-weight: 600; }
+.more a { text-decoration: none; }
+.more a:hover { text-decoration: underline; }
+.note { margin: 14px 0 0; font-size: 14px; color: var(--muted); }
+.byparty { max-width: 720px; box-shadow: none; background: none; border: 0; padding: 0; margin: 0; }
+.method { max-width: 62ch; }
+.limits { max-width: 62ch; margin-top: 28px; box-shadow: none; background: none; border: 0; padding: 0; }
+.limits h2 { margin: 0 0 6px; font-size: 22px; }
+.meta { text-align: center; margin: 28px 0 0; }
+.hero-main, .hero .agenda { box-shadow: none; }
+.summary { margin-top: 28px; }
+.tile { box-shadow: none; }
+.hero-item h3 { font-size: 24px; }
+
+.chip-logo { display: inline-flex; align-items: center; gap: 10px; padding: 6px 12px; min-height: 40px; }
+.plogo { display: block; height: 26px; width: auto; max-width: 64px; object-fit: contain; }
+.pbadge { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; height: 26px; padding: 0 6px; border: 1.5px solid currentColor; border-radius: 5px; font-size: 14px; font-weight: 700; letter-spacing: .02em; text-transform: none; }
+
+/* Mynstrið nær yfir alla síðuna: fast bakgrunnsmynstur, efni á hvítum flötum ofan á */
+.art-arches { position: fixed; inset: 0; top: 0; width: 100%; height: 100%; z-index: -2; opacity: .4; pointer-events: none; }
+.page-h, .sec-head h2, .meta, .status, footer { background: var(--bg); padding: 4px 14px; border-radius: 12px; display: inline-block; }
+footer { display: block; border-radius: 12px; margin-top: 44px; border-top: 0; }
+.meta { display: block; width: fit-content; margin: 28px auto 0; }
+.sec-head { margin: 8px 0 -4px; }
+.sec-head h2 { margin: 24px 0 0; }
+.wrap { padding-top: 32px; }
+
+
+/* Staðfest rangt er áberandi umfram líklega rangt */
+.pill.confirmed { background: var(--wrong); color: var(--surface); font-size: 13px; padding: 4px 12px; letter-spacing: .06em; }
+.card[data-confirmed] { border: 2px solid var(--wrong); border-left-width: 8px; background: linear-gradient(var(--wrong-bg), var(--surface) 110px); }
+.tile.confirmed { border-top: 6px solid var(--wrong); background: var(--wrong); }
+.tile.confirmed .tile-l, .tile.confirmed b { color: var(--surface); }
+.tile.confirmed:hover { border-color: var(--wrong); filter: brightness(1.05); }
+.summary { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+.hero-stats { grid-template-columns: repeat(4, 1fr); }
+.hero-stats .c b { color: var(--wrong); }
+.hero-stats .c span { color: var(--wrong); }
+.hero-stats .w b { opacity: .75; }
+
+/* Styttri spjöld: engir innri kassar, hlekkir í einni línu */
+.card { padding: 14px 18px; }
+.card h3 { font-size: 18px; margin: 4px 0 0; }
+.card .who { margin: 0 0 6px; }
+.card .topic { margin: 0 0 6px; font-size: 16px; }
+.q { margin: 0 0 6px; padding-left: 12px; border-left: 3px solid var(--accent); color: var(--ink); }
+.links { margin: 0 0 8px; font-size: 14px; color: var(--muted); }
+.facts { margin: 0; font-size: 15px; }
+.facts details { display: inline; }
+.facts summary { display: inline; cursor: pointer; color: var(--accent); font-weight: 600; }
+.facts details[open] summary { display: block; margin-top: 4px; }
+
+/* Flokksbókstafir: aðeins stafirnir í lit flokksins, engin box */
+.chip-logo, .chip-logo[aria-selected="true"] { background: #241d12; border: 2px solid transparent; opacity: .6; }
+.chip-logo[aria-selected="true"] { opacity: 1; border-color: var(--accent); }
+.pbadge { min-width: 0; height: auto; padding: 0; border: 0; background: none; font-size: 19px; font-weight: 700; letter-spacing: .01em; }
+
+.wrap { padding-top: 24px; }
+[id] { scroll-margin-top: 16px; }
+
+
+/* Dagskrá þingfundar */
+.agenda { display: flex; flex-direction: column; }
+.ag-head { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+.ag-date { flex: none; width: 64px; height: 68px; border-radius: 12px; background: var(--accent); color: var(--bg); display: flex; flex-direction: column; align-items: center; justify-content: center; line-height: 1; }
+.ag-date b { font-family: var(--font-display); font-weight: 600; font-size: 30px; }
+.ag-date span { margin-top: 5px; font-size: 12px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; }
+.agenda h2 { margin: 0; font-size: 22px; line-height: 1.2; }
+.ag-sub { margin: 3px 0 0; font-size: 14px; color: var(--muted); }
+.ag-list { list-style: none; margin: 0; padding: 0; counter-reset: none; }
+.ag-list li { display: flex; gap: 12px; padding: 11px 0; border-top: 1px solid var(--line); }
+.ag-n { flex: none; width: 24px; height: 24px; border-radius: 50%; border: 1.5px solid var(--line); color: var(--muted); font-size: 13px; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-top: 1px; font-variant-numeric: tabular-nums; }
+.ag-list a { font-weight: 600; text-decoration: none; }
+.ag-list a:hover { text-decoration: underline; }
+.ag-topic { font-weight: 400; color: var(--muted); }
+.ag-m { display: block; font-size: 13px; color: var(--muted); margin-top: 2px; }
+.agenda .more { margin-top: auto; padding-top: 14px; }
+
+/* Öll box með 90° horn */
+*, *::before, *::after { border-radius: 0 !important; }
+.summary { grid-template-columns: repeat(auto-fit, minmax(150px, 260px)); }
+.hero-stats { grid-template-columns: repeat(2, 1fr); }
+
+/* Dagblaðshaus yfir allan skjáinn */
+@font-face { font-family: "Chomsky"; font-display: swap; src: url("fonts/Chomsky.woff2") format("woff2"); }
+@font-face { font-family: "OldStd"; font-display: swap; src: url("fonts/OldStandardTT-400.woff2") format("woff2"); }
+@font-face { font-family: "OldStd"; font-style: italic; font-display: swap; src: url("fonts/OldStandardTT-400i.woff2") format("woff2"); }
+.np { width: 100%; background: var(--bg); color: var(--ink); border-bottom: 1px solid var(--ink); font-family: "OldStd", Georgia, serif; }
+.np-in { padding: 0 clamp(16px, 3vw, 48px); }
+.np-strip { display: flex; justify-content: space-between; gap: 12px; font-size: 12.5px; font-variant: small-caps; letter-spacing: .07em; border-top: 3px double var(--ink); border-bottom: 1px solid var(--ink); padding: 2px 2px; }
+.np-mast { display: grid; grid-template-columns: minmax(150px, 230px) 1fr minmax(150px, 230px); gap: 24px; align-items: center; padding: 6px 0 4px; }
+.np-title { display: block; font-family: "Chomsky", "OldStd", serif; font-size: clamp(40px, 5.2vw, 76px); line-height: 1.02; text-align: center; color: var(--ink); text-decoration: none; letter-spacing: .005em; }
+.np-note { font-size: 12px; line-height: 1.3; text-align: center; border: 1px solid var(--ink); outline: 1px solid var(--ink); outline-offset: 2px; padding: 3px 8px; background: var(--surface); margin: 3px; }
+.np-note b { display: block; font-weight: 400; font-variant: small-caps; letter-spacing: .1em; border-bottom: 1px solid var(--ink); margin-bottom: 2px; padding-bottom: 1px; }
+.np-nav { display: flex; justify-content: center; align-items: center; gap: 22px; font-variant: small-caps; letter-spacing: .2em; font-size: 14.5px; padding: 3px 0 4px; border-top: 3px double var(--ink); }
+.np-nav a { color: var(--ink); text-decoration: none; padding: 2px 0; border-bottom: 2px solid transparent; }
+.np-nav a:hover, .np-nav a[aria-current="page"] { border-bottom-color: var(--ink); }
+.np-nav i { width: 7px; height: 7px; background: var(--ink); transform: rotate(45deg); }
+.np a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.wrap { padding-top: 20px; padding-left: clamp(16px, 3vw, 48px); padding-right: clamp(16px, 3vw, 48px); }
+@media (max-width: 800px) { .np-title { font-size: 31px; } .np-mast { grid-template-columns: 1fr; padding: 4px 0 2px; } .np-note { display: none; } .np-strip span:last-child { display: none; }  }
+@media print { .np-note { display: none; } }
+
+@media (min-width: 1500px) { .results { grid-template-columns: repeat(3, minmax(0, 1fr)); } .three { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 861px) { .hero { grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); } }
+
+/* Veðrað og notað: eins og gamall Moggi */
+body { background-color: var(--bg);
+  background-image:
+    radial-gradient(ellipse 260px 190px at 12% 18%, rgba(120, 80, 20, .08), transparent 70%),
+    radial-gradient(ellipse 320px 210px at 86% 31%, rgba(120, 80, 20, .07), transparent 70%),
+    radial-gradient(ellipse 200px 260px at 27% 63%, rgba(110, 70, 15, .06), transparent 70%),
+    radial-gradient(ellipse 340px 220px at 74% 84%, rgba(120, 80, 20, .08), transparent 70%),
+    linear-gradient(to bottom, transparent calc(50% - 1px), rgba(50, 30, 5, .12) 50%, rgba(255, 250, 235, .4) calc(50% + 1px), transparent calc(50% + 3px)),
+    linear-gradient(to right, transparent calc(50% - 1px), rgba(50, 30, 5, .09) 50%, rgba(255, 250, 235, .3) calc(50% + 1px), transparent calc(50% + 3px));
+  background-size: 100% 1500px, 100% 1500px, 100% 1500px, 100% 1500px, 100% 1500px, 100% 100%;
+  background-repeat: repeat-y, repeat-y, repeat-y, repeat-y, repeat-y, no-repeat; }
+body::before { content: ""; position: fixed; inset: 0; z-index: 900; pointer-events: none;
+  box-shadow: inset 0 0 120px 10px rgba(70, 40, 5, .16); }
+body::after { content: ""; position: fixed; inset: 0; z-index: 901; pointer-events: none; opacity: .28; mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='320'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .38 0 0 0 0 .29 0 0 0 0 .14 0 0 0 .7 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.hero-main, .hero .agenda, .tile, .card, .limits { background-image: linear-gradient(135deg, rgba(255, 250, 230, .22), rgba(120, 85, 30, .08)); border-color: #a89870; }
+h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7px rgba(30, 20, 5, .55), .4px .3px 0 rgba(30, 20, 5, .25); }
+.np { background: rgba(242, 235, 211, .8); }
+.np-note { background: rgba(248, 242, 224, .85); }
+.art-arches { opacity: .26; }
+@media print { body::before, body::after { display: none; } body { background: #fff; } }
+
+/* Pappírsrifur á köntum spjalda */
+:root { --torn-a: polygon(0.0% 3.2px, 1.4% 3.9px, 2.9% 6.5px, 4.3% 3.3px, 5.7% 3.6px, 7.1% 4.1px, 8.6% 1.3px, 10.0% 3.6px, 11.4% 4.4px, 12.9% 5.6px, 14.3% 0.7px, 15.7% 2.1px, 17.1% 0.6px, 18.6% 5.7px, 20.0% 4.9px, 21.4% 0.3px, 22.9% 6.9px, 24.3% 6.8px, 25.7% 4.6px, 27.1% 4.3px, 28.6% 1.1px, 30.0% 0.1px, 31.4% 3.7px, 32.9% 0.4px, 34.3% 1.3px, 35.7% 1.7px, 37.1% 0.2px, 38.6% 3.2px, 40.0% 3.1px, 41.4% 5.9px, 42.9% 3.6px, 44.3% 4.5px, 45.7% 3.5px, 47.1% 4.6px, 48.6% 3.2px, 50.0% 1.9px, 51.4% 7.0px, 52.9% 7.0px, 54.3% 5.9px, 55.7% 5.0px, 57.1% 2.2px, 58.6% 1.6px, 60.0% 2.0px, 61.4% 0.5px, 62.9% 5.4px, 64.3% 2.8px, 65.7% 5.9px, 67.1% 2.7px, 68.6% 6.7px, 70.0% 5.9px, 71.4% 0.0px, 72.9% 1.5px, 74.3% 6.4px, 75.7% 3.3px, 77.1% 6.9px, 78.6% 2.8px, 80.0% 0.5px, 81.4% 4.4px, 82.9% 5.4px, 84.3% 1.9px, 85.7% 0.6px, 87.1% 2.3px, 88.6% 6.7px, 90.0% 5.3px, 91.4% 0.8px, 92.9% 1.7px, 94.3% 0.7px, 95.7% 0.4px, 97.1% 5.6px, 98.6% 1.2px, 100.0% 3.9px, calc(100% - 3.1px) 2.2%, calc(100% - 1.3px) 4.4%, calc(100% - 5.1px) 6.7%, calc(100% - 0.9px) 8.9%, calc(100% - 4.5px) 11.1%, calc(100% - 0.8px) 13.3%, calc(100% - 2.9px) 15.6%, calc(100% - 1.5px) 17.8%, calc(100% - 1.9px) 20.0%, calc(100% - 6.8px) 22.2%, calc(100% - 5.6px) 24.4%, calc(100% - 2.1px) 26.7%, calc(100% - 6.2px) 28.9%, calc(100% - 1.5px) 31.1%, calc(100% - 2.8px) 33.3%, calc(100% - 6.0px) 35.6%, calc(100% - 4.5px) 37.8%, calc(100% - 0.7px) 40.0%, calc(100% - 6.9px) 42.2%, calc(100% - 1.5px) 44.4%, calc(100% - 1.8px) 46.7%, calc(100% - 5.4px) 48.9%, calc(100% - 2.3px) 51.1%, calc(100% - 2.1px) 53.3%, calc(100% - 0.5px) 55.6%, calc(100% - 0.6px) 57.8%, calc(100% - 4.1px) 60.0%, calc(100% - 1.7px) 62.2%, calc(100% - 4.2px) 64.4%, calc(100% - 2.6px) 66.7%, calc(100% - 3.2px) 68.9%, calc(100% - 6.7px) 71.1%, calc(100% - 3.4px) 73.3%, calc(100% - 4.0px) 75.6%, calc(100% - 6.1px) 77.8%, calc(100% - 1.3px) 80.0%, calc(100% - 1.1px) 82.2%, calc(100% - 6.4px) 84.4%, calc(100% - 5.7px) 86.7%, calc(100% - 1.7px) 88.9%, calc(100% - 1.3px) 91.1%, calc(100% - 5.2px) 93.3%, calc(100% - 6.6px) 95.6%, calc(100% - 1.4px) 97.8%, calc(100% - 6.7px) 100.0%, 100.0% calc(100% - 6.2px), 98.6% calc(100% - 4.2px), 97.1% calc(100% - 3.0px), 95.7% calc(100% - 0.7px), 94.3% calc(100% - 0.3px), 92.9% calc(100% - 6.7px), 91.4% calc(100% - 1.7px), 90.0% calc(100% - 4.9px), 88.6% calc(100% - 1.8px), 87.1% calc(100% - 5.8px), 85.7% calc(100% - 4.2px), 84.3% calc(100% - 2.1px), 82.9% calc(100% - 1.2px), 81.4% calc(100% - 5.0px), 80.0% calc(100% - 0.5px), 78.6% calc(100% - 1.6px), 77.1% calc(100% - 3.9px), 75.7% calc(100% - 6.0px), 74.3% calc(100% - 4.3px), 72.9% calc(100% - 2.0px), 71.4% calc(100% - 6.4px), 70.0% calc(100% - 1.4px), 68.6% calc(100% - 0.1px), 67.1% calc(100% - 1.9px), 65.7% calc(100% - 3.1px), 64.3% calc(100% - 0.4px), 62.9% calc(100% - 1.2px), 61.4% calc(100% - 2.6px), 60.0% calc(100% - 4.0px), 58.6% calc(100% - 0.9px), 57.1% calc(100% - 2.5px), 55.7% calc(100% - 6.2px), 54.3% calc(100% - 6.9px), 52.9% calc(100% - 4.6px), 51.4% calc(100% - 4.8px), 50.0% calc(100% - 4.1px), 48.6% calc(100% - 1.0px), 47.1% calc(100% - 0.2px), 45.7% calc(100% - 0.1px), 44.3% calc(100% - 6.4px), 42.9% calc(100% - 4.9px), 41.4% calc(100% - 6.7px), 40.0% calc(100% - 0.1px), 38.6% calc(100% - 4.5px), 37.1% calc(100% - 3.4px), 35.7% calc(100% - 5.1px), 34.3% calc(100% - 2.2px), 32.9% calc(100% - 7.0px), 31.4% calc(100% - 0.5px), 30.0% calc(100% - 3.8px), 28.6% calc(100% - 5.2px), 27.1% calc(100% - 6.3px), 25.7% calc(100% - 5.2px), 24.3% calc(100% - 4.9px), 22.9% calc(100% - 5.6px), 21.4% calc(100% - 6.4px), 20.0% calc(100% - 2.5px), 18.6% calc(100% - 4.8px), 17.1% calc(100% - 6.3px), 15.7% calc(100% - 6.1px), 14.3% calc(100% - 2.9px), 12.9% calc(100% - 5.5px), 11.4% calc(100% - 6.0px), 10.0% calc(100% - 4.0px), 8.6% calc(100% - 4.4px), 7.1% calc(100% - 2.7px), 5.7% calc(100% - 4.1px), 4.3% calc(100% - 4.3px), 2.9% calc(100% - 0.6px), 1.4% calc(100% - 4.5px), 0.0% calc(100% - 7.0px), 6.2px 97.8%, 5.1px 95.6%, 2.7px 93.3%, 5.1px 91.1%, 4.1px 88.9%, 3.1px 86.7%, 5.9px 84.4%, 0.6px 82.2%, 5.3px 80.0%, 0.2px 77.8%, 4.2px 75.6%, 3.4px 73.3%, 1.6px 71.1%, 4.9px 68.9%, 3.5px 66.7%, 4.3px 64.4%, 6.4px 62.2%, 1.8px 60.0%, 0.1px 57.8%, 2.1px 55.6%, 4.7px 53.3%, 1.4px 51.1%, 1.2px 48.9%, 6.3px 46.7%, 4.6px 44.4%, 3.1px 42.2%, 6.2px 40.0%, 2.3px 37.8%, 4.7px 35.6%, 1.4px 33.3%, 3.0px 31.1%, 5.6px 28.9%, 6.4px 26.7%, 6.2px 24.4%, 2.7px 22.2%, 4.1px 20.0%, 2.2px 17.8%, 1.0px 15.6%, 3.5px 13.3%, 5.9px 11.1%, 5.9px 8.9%, 5.0px 6.7%, 6.7px 4.4%, 1.9px 2.2%); --torn-b: polygon(0.0% 4.2px, 1.1% 4.3px, 2.2% 4.0px, 3.3% 0.4px, 4.4% 2.7px, 5.6% 1.9px, 6.7% 2.4px, 7.8% 0.6px, 8.9% 0.9px, 10.0% 2.0px, 11.1% 1.0px, 12.2% 2.0px, 13.3% 0.1px, 14.4% 0.4px, 15.6% 3.2px, 16.7% 1.9px, 17.8% 2.3px, 18.9% 3.3px, 20.0% 1.6px, 21.1% 0.3px, 22.2% 3.5px, 23.3% 2.7px, 24.4% 3.0px, 25.6% 2.8px, 26.7% 4.4px, 27.8% 1.6px, 28.9% 3.4px, 30.0% 1.7px, 31.1% 2.6px, 32.2% 3.0px, 33.3% 1.4px, 34.4% 0.4px, 35.6% 2.1px, 36.7% 3.2px, 37.8% 2.7px, 38.9% 2.0px, 40.0% 2.9px, 41.1% 0.8px, 42.2% 0.8px, 43.3% 1.5px, 44.4% 3.7px, 45.6% 0.9px, 46.7% 0.5px, 47.8% 0.4px, 48.9% 0.2px, 50.0% 1.2px, 51.1% 2.6px, 52.2% 3.7px, 53.3% 1.5px, 54.4% 1.7px, 55.6% 1.3px, 56.7% 1.4px, 57.8% 3.5px, 58.9% 2.5px, 60.0% 1.2px, 61.1% 0.5px, 62.2% 3.5px, 63.3% 3.2px, 64.4% 3.7px, 65.6% 1.1px, 66.7% 2.5px, 67.8% 4.1px, 68.9% 2.7px, 70.0% 4.3px, 71.1% 0.8px, 72.2% 4.4px, 73.3% 0.3px, 74.4% 1.9px, 75.6% 0.1px, 76.7% 3.6px, 77.8% 3.1px, 78.9% 4.4px, 80.0% 3.6px, 81.1% 4.3px, 82.2% 2.4px, 83.3% 4.4px, 84.4% 3.4px, 85.6% 1.6px, 86.7% 4.4px, 87.8% 1.7px, 88.9% 0.9px, 90.0% 0.3px, 91.1% 2.1px, 92.2% 0.9px, 93.3% 4.2px, 94.4% 4.3px, 95.6% 1.0px, 96.7% 0.5px, 97.8% 2.4px, 98.9% 0.8px, 100.0% 2.4px, calc(100% - 3.7px) 1.7%, calc(100% - 1.1px) 3.3%, calc(100% - 1.9px) 5.0%, calc(100% - 4.1px) 6.7%, calc(100% - 2.0px) 8.3%, calc(100% - 1.5px) 10.0%, calc(100% - 4.0px) 11.7%, calc(100% - 3.7px) 13.3%, calc(100% - 4.0px) 15.0%, calc(100% - 3.1px) 16.7%, calc(100% - 1.9px) 18.3%, calc(100% - 3.1px) 20.0%, calc(100% - 3.7px) 21.7%, calc(100% - 2.9px) 23.3%, calc(100% - 1.1px) 25.0%, calc(100% - 1.3px) 26.7%, calc(100% - 1.8px) 28.3%, calc(100% - 3.5px) 30.0%, calc(100% - 2.5px) 31.7%, calc(100% - 2.5px) 33.3%, calc(100% - 3.7px) 35.0%, calc(100% - 0.5px) 36.7%, calc(100% - 2.8px) 38.3%, calc(100% - 1.5px) 40.0%, calc(100% - 2.5px) 41.7%, calc(100% - 3.8px) 43.3%, calc(100% - 1.1px) 45.0%, calc(100% - 4.3px) 46.7%, calc(100% - 0.4px) 48.3%, calc(100% - 2.5px) 50.0%, calc(100% - 2.4px) 51.7%, calc(100% - 1.1px) 53.3%, calc(100% - 2.5px) 55.0%, calc(100% - 2.1px) 56.7%, calc(100% - 2.0px) 58.3%, calc(100% - 3.2px) 60.0%, calc(100% - 0.0px) 61.7%, calc(100% - 1.7px) 63.3%, calc(100% - 3.5px) 65.0%, calc(100% - 0.6px) 66.7%, calc(100% - 3.9px) 68.3%, calc(100% - 0.9px) 70.0%, calc(100% - 3.1px) 71.7%, calc(100% - 0.8px) 73.3%, calc(100% - 2.0px) 75.0%, calc(100% - 1.9px) 76.7%, calc(100% - 0.4px) 78.3%, calc(100% - 3.1px) 80.0%, calc(100% - 2.2px) 81.7%, calc(100% - 3.1px) 83.3%, calc(100% - 2.4px) 85.0%, calc(100% - 2.5px) 86.7%, calc(100% - 2.4px) 88.3%, calc(100% - 1.3px) 90.0%, calc(100% - 4.0px) 91.7%, calc(100% - 0.4px) 93.3%, calc(100% - 3.9px) 95.0%, calc(100% - 3.9px) 96.7%, calc(100% - 2.2px) 98.3%, calc(100% - 3.5px) 100.0%, 100.0% calc(100% - 3.0px), 98.9% calc(100% - 2.7px), 97.8% calc(100% - 1.3px), 96.7% calc(100% - 1.4px), 95.6% calc(100% - 1.6px), 94.4% calc(100% - 1.4px), 93.3% calc(100% - 4.3px), 92.2% calc(100% - 1.5px), 91.1% calc(100% - 1.7px), 90.0% calc(100% - 1.9px), 88.9% calc(100% - 3.7px), 87.8% calc(100% - 2.1px), 86.7% calc(100% - 2.5px), 85.6% calc(100% - 1.1px), 84.4% calc(100% - 1.3px), 83.3% calc(100% - 0.4px), 82.2% calc(100% - 1.0px), 81.1% calc(100% - 1.2px), 80.0% calc(100% - 3.8px), 78.9% calc(100% - 2.3px), 77.8% calc(100% - 0.5px), 76.7% calc(100% - 2.1px), 75.6% calc(100% - 0.5px), 74.4% calc(100% - 2.5px), 73.3% calc(100% - 2.0px), 72.2% calc(100% - 3.9px), 71.1% calc(100% - 1.2px), 70.0% calc(100% - 3.8px), 68.9% calc(100% - 1.1px), 67.8% calc(100% - 4.4px), 66.7% calc(100% - 2.9px), 65.6% calc(100% - 0.2px), 64.4% calc(100% - 3.6px), 63.3% calc(100% - 1.2px), 62.2% calc(100% - 1.6px), 61.1% calc(100% - 0.7px), 60.0% calc(100% - 3.8px), 58.9% calc(100% - 0.4px), 57.8% calc(100% - 3.3px), 56.7% calc(100% - 1.8px), 55.6% calc(100% - 3.1px), 54.4% calc(100% - 1.3px), 53.3% calc(100% - 0.4px), 52.2% calc(100% - 4.1px), 51.1% calc(100% - 2.9px), 50.0% calc(100% - 0.8px), 48.9% calc(100% - 4.4px), 47.8% calc(100% - 4.1px), 46.7% calc(100% - 0.8px), 45.6% calc(100% - 0.1px), 44.4% calc(100% - 2.7px), 43.3% calc(100% - 0.6px), 42.2% calc(100% - 3.3px), 41.1% calc(100% - 2.1px), 40.0% calc(100% - 3.2px), 38.9% calc(100% - 2.6px), 37.8% calc(100% - 3.5px), 36.7% calc(100% - 3.7px), 35.6% calc(100% - 2.7px), 34.4% calc(100% - 2.7px), 33.3% calc(100% - 1.5px), 32.2% calc(100% - 0.6px), 31.1% calc(100% - 0.4px), 30.0% calc(100% - 3.9px), 28.9% calc(100% - 0.9px), 27.8% calc(100% - 1.9px), 26.7% calc(100% - 1.4px), 25.6% calc(100% - 2.8px), 24.4% calc(100% - 2.4px), 23.3% calc(100% - 3.9px), 22.2% calc(100% - 2.0px), 21.1% calc(100% - 1.6px), 20.0% calc(100% - 2.9px), 18.9% calc(100% - 3.4px), 17.8% calc(100% - 4.2px), 16.7% calc(100% - 1.4px), 15.6% calc(100% - 4.0px), 14.4% calc(100% - 4.4px), 13.3% calc(100% - 4.4px), 12.2% calc(100% - 0.6px), 11.1% calc(100% - 1.7px), 10.0% calc(100% - 3.5px), 8.9% calc(100% - 3.7px), 7.8% calc(100% - 0.2px), 6.7% calc(100% - 1.8px), 5.6% calc(100% - 3.3px), 4.4% calc(100% - 3.4px), 3.3% calc(100% - 2.4px), 2.2% calc(100% - 0.9px), 1.1% calc(100% - 1.8px), 0.0% calc(100% - 0.3px), 1.4px 98.3%, 1.9px 96.7%, 3.7px 95.0%, 2.7px 93.3%, 1.9px 91.7%, 1.1px 90.0%, 1.4px 88.3%, 3.0px 86.7%, 2.0px 85.0%, 0.8px 83.3%, 3.7px 81.7%, 2.6px 80.0%, 4.4px 78.3%, 2.4px 76.7%, 2.8px 75.0%, 1.9px 73.3%, 2.7px 71.7%, 4.1px 70.0%, 4.4px 68.3%, 3.0px 66.7%, 1.9px 65.0%, 0.3px 63.3%, 3.8px 61.7%, 1.8px 60.0%, 1.7px 58.3%, 0.3px 56.7%, 0.2px 55.0%, 1.8px 53.3%, 4.4px 51.7%, 3.3px 50.0%, 3.2px 48.3%, 3.0px 46.7%, 1.2px 45.0%, 0.8px 43.3%, 2.7px 41.7%, 0.3px 40.0%, 2.6px 38.3%, 2.3px 36.7%, 2.4px 35.0%, 0.5px 33.3%, 0.3px 31.7%, 2.1px 30.0%, 0.7px 28.3%, 2.9px 26.7%, 1.4px 25.0%, 2.8px 23.3%, 3.4px 21.7%, 2.7px 20.0%, 2.4px 18.3%, 0.9px 16.7%, 1.6px 15.0%, 4.4px 13.3%, 1.2px 11.7%, 1.3px 10.0%, 2.2px 8.3%, 2.5px 6.7%, 3.6px 5.0%, 1.3px 3.3%, 4.3px 1.7%); }
+.card, .hero-main, .hero .agenda { position: relative; isolation: isolate; border: 0 !important; background: none !important; box-shadow: none !important; background-image: none !important;
+  filter: drop-shadow(1px 2px 2px rgba(60, 40, 10, .26)); --card-bg: var(--surface); }
+.card::before, .hero-main::before, .hero .agenda::before { content: ""; position: absolute; inset: -3px; z-index: -2; background: #cdbd8f; clip-path: var(--torn-a); }
+.card::after, .hero-main::after, .hero .agenda::after { content: ""; position: absolute; inset: 0; z-index: -1; clip-path: var(--torn-b);
+  background: var(--card-bg-top, linear-gradient(135deg, rgba(255, 250, 230, .22), rgba(120, 85, 30, .08))), var(--card-bg); }
+.card[data-s="wrong"] { --card-bg: linear-gradient(to right, var(--wrong) 0 4px, transparent 4px), var(--surface); }
+.card[data-s="open"] { --card-bg: linear-gradient(to right, var(--open) 0 4px, transparent 4px), var(--surface); }
+.card[data-s="ok"] { --card-bg: linear-gradient(to right, var(--ok) 0 4px, transparent 4px), var(--surface); }
+.card[data-s="new"] { --card-bg: linear-gradient(to right, var(--line) 0 4px, transparent 4px), var(--surface); }
+.card[data-confirmed] { --card-bg: linear-gradient(to right, var(--wrong) 0 9px, transparent 9px), linear-gradient(var(--wrong-bg), var(--surface) 120px), var(--surface); }
+.card, .hero-main, .hero .agenda { padding-left: 24px; padding-right: 22px; }
+@media print { .card::before, .card::after, .hero-main::before, .hero-main::after, .hero .agenda::before, .hero .agenda::after { display: none; } .card, .hero-main, .hero .agenda { filter: none; border: 1px solid #999 !important; } }
+
+/* Merki flokks í hægra horni spjalds */
+.plogo { position: absolute; top: 14px; right: 18px; height: 46px; width: auto; max-width: 52px; object-fit: contain; z-index: 1; filter: drop-shadow(0 1px 1px rgba(60, 40, 10, .25)); }
+.card { position: relative; }
+.card .pill, .card h3, .card .who { max-width: calc(100% - 70px); }
+.hero-item { padding-right: 70px; min-height: 60px; }
+.hero-item .plogo { top: 22px; right: 26px; height: 58px; max-width: 64px; }
+@media (max-width: 560px) { .plogo { height: 36px; max-width: 42px; top: 12px; right: 14px; } .hero-item { padding-right: 0; } .hero-item .plogo { position: static; float: right; height: 42px; margin: 0 0 8px 12px; } }
+@media print { .plogo { filter: none; } }
+.hidden { display: none; }
+@media (prefers-reduced-motion: no-preference) { .filters button { transition: background .15s; } }
+</style>
+</head>
+<body>
+<a class="skip" href="#efni">Fara í efni</a>
+<svg class="art-arches" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="arch" width="64" height="40" patternUnits="userSpaceOnUse"><path class="arc-a" d="M0 40A32 32 0 0 1 64 40"/><path class="arc-b" d="M-32 40A32 32 0 0 1 32 40M32 40A32 32 0 0 1 96 40"/></pattern></defs><rect width="100%" height="100%" fill="url(#arch)"/></svg>
+<header class="np"><div class="np-in">
+  <div class="np-strip"><span>158. löggjafarþing · 44. fundur</span><span id="np-date">Reykjavík, 3. desember</span><span>Verð: 2,00 kr.</span></div>
+  <div class="np-mast">
+    <div class="np-note"><b>Næsti þingfundur</b>mánudagur 30. nóvember kl. 13:30</div>
+    <a class="np-title" href="index.html">Staðreyndavakt Alþingis</a>
+    <div class="np-note"><b>Allir flokkar</b>fá sömu mælistiku. Heimildir fylgja.</div>
+  </div>
+  <nav class="np-nav" aria-label="Flýtileiðir"><a href="index.html#dagskra">Dagskrá</a><i></i><a href="nidurstodur.html">Niðurstöður</a><i></i><a href="oundirbunar.html" aria-current="page">Óundirbúnar</a></nav>
+</div></header>
+<main class="wrap" id="efni" tabindex="-1">
+<h1 class="page-h">Óundirbúnar fyrirspurnir</h1>
+<div class="filters" role="group" aria-label="Sía eftir spyrli">
+  <button type="button" data-side="all" aria-pressed="true">Allir</button>
+  <button type="button" data-side="stjornarandstada" aria-pressed="false">Frá stjórnarandstöðu</button>
+  <button type="button" data-side="stjorn" aria-pressed="false">Frá stjórnarliði</button>
+</div>
+<div class="results">
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Ráðning pólitísks ráðgjafa vegna þjóðaratkvæðagreiðslu</h3>
+  <p class="who">30. nóvember</p>
+  <p class="asked"><b>Ólafur Adolfsson</b> (Sjálfstæðisflokkurinn) spurði <b>Þorgerður Katrín Gunnarsdóttir</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261130T133255.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261130T133456.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261130T133715.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261130T133847.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Niðurskurður fjárheimilda til byggðamála</h3>
+  <p class="who">30. nóvember</p>
+  <p class="asked"><b>Stefán Vagn Stefánsson</b> (Framsókn) spurði <b>Eyjólfur Ármannsson</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261130T134029.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261130T134256.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261130T134459.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261130T134618.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Fyrirsjáanleiki í ferðaþjónustu vegna gjaldtöku</h3>
+  <p class="who">30. nóvember</p>
+  <p class="asked"><b>Bergþór Ólason</b> (Miðflokkurinn) spurði <b>Hanna Katrín Friðriksson</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261130T134753.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261130T135034.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261130T135242.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261130T135409.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Athugasemdir utanríkisráðuneytis við frumvarp um náttúru- og innviðagjald</h3>
+  <p class="who">30. nóvember</p>
+  <p class="asked"><b>Ingveldur Anna Sigurðardóttir</b> (Sjálfstæðisflokkurinn) spurði <b>Þorgerður Katrín Gunnarsdóttir</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261130T135526.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261130T135701.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261130T135926.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261130T140047.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Fjármögnun Fljótaganga</h3>
+  <p class="who">30. nóvember</p>
+  <p class="asked"><b>Stefán Vagn Stefánsson</b> (Framsókn) spurði <b>Eyjólfur Ármannsson</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261130T140229.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261130T140459.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261130T140724.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261130T140846.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Hagræðing í ríkisrekstri og stjórn efnahagsmála</h3>
+  <p class="who">23. nóvember</p>
+  <p class="asked"><b>Guðrún Hafsteinsdóttir</b> (Sjálfstæðisflokkurinn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261123T133124.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261123T133349.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261123T133613.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261123T133747.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Leiðir til lækkunar verðbólgu og ofkæling í hagkerfinu</h3>
+  <p class="who">23. nóvember</p>
+  <p class="asked"><b>Sigmundur Davíð Gunnlaugsson</b> (Miðflokkurinn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261123T133914.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261123T134146.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261123T134401.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261123T134516.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Ráðning verktaka til pólitískrar ráðgjafar</h3>
+  <p class="who">23. nóvember</p>
+  <p class="asked"><b>Ólafur Adolfsson</b> (Sjálfstæðisflokkurinn) spurði <b>Þorgerður Katrín Gunnarsdóttir</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261123T134643.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261123T134853.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261123T135034.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261123T135151.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Afstaða ráðherra til viðskipta fyrrverandi formanns atvinnuveganefndar</h3>
+  <p class="who">23. nóvember</p>
+  <p class="asked"><b>Bergþór Ólason</b> (Miðflokkurinn) spurði <b>Hanna Katrín Friðriksson</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261123T135313.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261123T135541.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261123T135728.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261123T135858.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Stefna í vernd og nýtingu þjóðlenda</h3>
+  <p class="who">23. nóvember</p>
+  <p class="asked"><b>Halla Hrund Logadóttir</b> (Framsókn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261123T135945.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261123T140207.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261123T140421.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261123T140551.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Ný spá Seðlabankans um hagþróun</h3>
+  <p class="who">18. nóvember</p>
+  <p class="asked"><b>Guðrún Hafsteinsdóttir</b> (Sjálfstæðisflokkurinn) spurði <b>Þorgerður Katrín Gunnarsdóttir</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261118T133159.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261118T133419.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261118T133645.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261118T133832.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Horfur og aðgerðir í efnahagsmálum</h3>
+  <p class="who">18. nóvember</p>
+  <p class="asked"><b>Sigmundur Davíð Gunnlaugsson</b> (Miðflokkurinn) spurði <b>Þorgerður Katrín Gunnarsdóttir</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261118T134022.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261118T134247.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261118T134501.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261118T134625.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Hagstjórn ríkisstjórnarinnar</h3>
+  <p class="who">18. nóvember</p>
+  <p class="asked"><b>Stefán Vagn Stefánsson</b> (Framsókn) spurði <b>Þorgerður Katrín Gunnarsdóttir</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261118T134815.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261118T135055.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261118T135302.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261118T135448.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Viðbrögð við efnahagsspá</h3>
+  <p class="who">18. nóvember</p>
+  <p class="asked"><b>Jens Garðar Helgason</b> (Sjálfstæðisflokkurinn) spurði <b>Þorgerður Katrín Gunnarsdóttir</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261118T135613.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261118T135837.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261118T140111.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261118T140241.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Stofnun brottfararstöðvar</h3>
+  <p class="who">18. nóvember</p>
+  <p class="asked"><b>Snorri Másson</b> (Miðflokkurinn) spurði <b>Þorbjörg Sigríður Gunnlaugsdóttir</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261118T140418.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261118T140644.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261118T140901.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261118T141029.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Óundirbúinn fyrirspurnatími</h3>
+  <p class="who">16. nóvember</p>
+  <p class="asked"><b>Guðrún Hafsteinsdóttir</b> (Sjálfstæðisflokkurinn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261116T133637.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T133849.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T134028.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T134158.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Endurskoðun stjórnar efnahagsmála</h3>
+  <p class="who">16. nóvember</p>
+  <p class="asked"><b>Sigmundur Davíð Gunnlaugsson</b> (Miðflokkurinn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261116T134315.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T134530.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T134759.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T134924.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Einkunnakerfi í 10. bekk</h3>
+  <p class="who">16. nóvember</p>
+  <p class="asked"><b>Jón Pétur Zimsen</b> (Sjálfstæðisflokkurinn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261116T135926.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T140143.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T140359.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T140525.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Endurskoðun stjórnar efnahagsmála</h3>
+  <p class="who">16. nóvember</p>
+  <p class="asked"><b>Sigmundur Davíð Gunnlaugsson</b> (Miðflokkurinn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261116T134315.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T134530.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T134759.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T134924.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Einkunnakerfi í 10. bekk</h3>
+  <p class="who">16. nóvember</p>
+  <p class="asked"><b>Jón Pétur Zimsen</b> (Sjálfstæðisflokkurinn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261116T135926.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T140143.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T140359.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T140525.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Einkunnakerfi í 10. bekk</h3>
+  <p class="who">16. nóvember</p>
+  <p class="asked"><b>Jón Pétur Zimsen</b> (Sjálfstæðisflokkurinn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261116T135926.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T140143.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T140359.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T140525.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Endurskoðun stjórnar efnahagsmála</h3>
+  <p class="who">16. nóvember</p>
+  <p class="asked"><b>Sigmundur Davíð Gunnlaugsson</b> (Miðflokkurinn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261116T134315.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T134530.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T134759.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T134924.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Einkunnakerfi í 10. bekk</h3>
+  <p class="who">16. nóvember</p>
+  <p class="asked"><b>Jón Pétur Zimsen</b> (Sjálfstæðisflokkurinn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261116T135926.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T140143.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T140359.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T140525.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Einkunnakerfi í 10. bekk</h3>
+  <p class="who">16. nóvember</p>
+  <p class="asked"><b>Jón Pétur Zimsen</b> (Sjálfstæðisflokkurinn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261116T135926.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T140143.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T140359.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261116T140525.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Óundirbúinn fyrirspurnatími</h3>
+  <p class="who">11. nóvember</p>
+  <p class="asked"><b>Ólafur Adolfsson</b> (Sjálfstæðisflokkurinn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261111T134246.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T134441.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T134536.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T134635.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Innleiðing nýs námsmatskvarða</h3>
+  <p class="who">11. nóvember</p>
+  <p class="asked"><b>Ingibjörg Isaksen</b> (Framsókn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261111T134827.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T135049.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T135322.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T135447.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Frumvarp um almennar íbúðir</h3>
+  <p class="who">11. nóvember</p>
+  <p class="asked"><b>Árni Helgason</b> (Sjálfstæðisflokkurinn) spurði <b>Ragnar Þór Ingólfsson</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261111T135616.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T135842.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T140111.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T140246.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Stofnun brottfararstöðvar</h3>
+  <p class="who">11. nóvember</p>
+  <p class="asked"><b>Snorri Másson</b> (Miðflokkurinn) spurði <b>Þorbjörg Sigríður Gunnlaugsdóttir</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261111T140424.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T140645.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T140900.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T141033.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Samskipti fjármála- og efnahagsráðherra og Landsvirkjunar</h3>
+  <p class="who">11. nóvember</p>
+  <p class="asked"><b>Stefán Vagn Stefánsson</b> (Framsókn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261111T141202.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T141411.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T141624.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T141755.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Innleiðing nýs námsmatskvarða</h3>
+  <p class="who">11. nóvember</p>
+  <p class="asked"><b>Ingibjörg Isaksen</b> (Framsókn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261111T134827.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T135049.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T135322.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T135447.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Frumvarp um almennar íbúðir</h3>
+  <p class="who">11. nóvember</p>
+  <p class="asked"><b>Árni Helgason</b> (Sjálfstæðisflokkurinn) spurði <b>Ragnar Þór Ingólfsson</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261111T135616.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T135842.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T140111.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T140246.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Stofnun brottfararstöðvar</h3>
+  <p class="who">11. nóvember</p>
+  <p class="asked"><b>Snorri Másson</b> (Miðflokkurinn) spurði <b>Þorbjörg Sigríður Gunnlaugsdóttir</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261111T140424.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T140645.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T140900.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T141033.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Samskipti fjármála- og efnahagsráðherra og Landsvirkjunar</h3>
+  <p class="who">11. nóvember</p>
+  <p class="asked"><b>Stefán Vagn Stefánsson</b> (Framsókn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261111T141202.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T141411.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T141624.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T141755.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Frumvarp um almennar íbúðir</h3>
+  <p class="who">11. nóvember</p>
+  <p class="asked"><b>Árni Helgason</b> (Sjálfstæðisflokkurinn) spurði <b>Ragnar Þór Ingólfsson</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261111T135616.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T135842.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T140111.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T140246.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Stofnun brottfararstöðvar</h3>
+  <p class="who">11. nóvember</p>
+  <p class="asked"><b>Snorri Másson</b> (Miðflokkurinn) spurði <b>Þorbjörg Sigríður Gunnlaugsdóttir</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261111T140424.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T140645.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T140900.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T141033.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Innleiðing nýs námsmatskvarða</h3>
+  <p class="who">11. nóvember</p>
+  <p class="asked"><b>Ingibjörg Isaksen</b> (Framsókn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261111T134827.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T135049.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T135322.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T135447.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Frumvarp um almennar íbúðir</h3>
+  <p class="who">11. nóvember</p>
+  <p class="asked"><b>Árni Helgason</b> (Sjálfstæðisflokkurinn) spurði <b>Ragnar Þór Ingólfsson</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261111T135616.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T135842.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T140111.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T140246.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Stofnun brottfararstöðvar</h3>
+  <p class="who">11. nóvember</p>
+  <p class="asked"><b>Snorri Másson</b> (Miðflokkurinn) spurði <b>Þorbjörg Sigríður Gunnlaugsdóttir</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261111T140424.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T140645.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T140900.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T141033.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Samskipti fjármála- og efnahagsráðherra og Landsvirkjunar</h3>
+  <p class="who">11. nóvember</p>
+  <p class="asked"><b>Stefán Vagn Stefánsson</b> (Framsókn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261111T141202.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T141411.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T141624.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T141755.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Frumvarp um almennar íbúðir</h3>
+  <p class="who">11. nóvember</p>
+  <p class="asked"><b>Árni Helgason</b> (Sjálfstæðisflokkurinn) spurði <b>Ragnar Þór Ingólfsson</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261111T135616.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T135842.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T140111.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T140246.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Stofnun brottfararstöðvar</h3>
+  <p class="who">11. nóvember</p>
+  <p class="asked"><b>Snorri Másson</b> (Miðflokkurinn) spurði <b>Þorbjörg Sigríður Gunnlaugsdóttir</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261111T140424.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T140645.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T140900.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261111T141033.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Vitneskja forsætisráðherra um afsögn forstjóra Landsvirkjunar</h3>
+  <p class="who">9. nóvember</p>
+  <p class="asked"><b>Guðrún Hafsteinsdóttir</b> (Sjálfstæðisflokkurinn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261109T133419.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261109T133645.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261109T133919.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261109T134053.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Skipunartími forstjóra Landsvirkjunar</h3>
+  <p class="who">9. nóvember</p>
+  <p class="asked"><b>Stefán Vagn Stefánsson</b> (Framsókn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261109T135056.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261109T135248.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261109T135454.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261109T135613.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Hækkun kostnaðarmats vegna Sundabrautar og Hvalfjarðarganga</h3>
+  <p class="who">9. nóvember</p>
+  <p class="asked"><b>Bergþór Ólason</b> (Miðflokkurinn) spurði <b>Eyjólfur Ármannsson</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261109T140411.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261109T140638.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261109T140832.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261109T140945.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Ráðgjöf vegna gerðar Sundabrautar og nýrra Hvalfjarðarganga</h3>
+  <p class="who">5. nóvember</p>
+  <p class="asked"><b>Ólafur Adolfsson</b> (Sjálfstæðisflokkurinn) spurði <b>Eyjólfur Ármannsson</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261105T140045.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261105T140243.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261105T140421.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261105T140548.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Stofnun og rekstur Ganga og brúar ohf.</h3>
+  <p class="who">5. nóvember</p>
+  <p class="asked"><b>Stefán Vagn Stefánsson</b> (Framsókn) spurði <b>Eyjólfur Ármannsson</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261105T140728.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261105T141009.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261105T141127.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261105T141307.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Frumvarp um leigubremsu</h3>
+  <p class="who">5. nóvember</p>
+  <p class="asked"><b>Sigurður Örn Hilmarsson</b> (Sjálfstæðisflokkurinn) spurði <b>Ragnar Þór Ingólfsson</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261105T141425.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261105T141643.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261105T141901.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261105T142022.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Bókun 35 og málshöfðun ESA</h3>
+  <p class="who">5. nóvember</p>
+  <p class="asked"><b>Ingibjörg Davíðsdóttir</b> (Miðflokkurinn) spurði <b>Eyjólfur Ármannsson</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261105T142153.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261105T142415.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261105T142644.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261105T142814.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Áhrif skattahækkana á ferðamannastaði á Suðurlandi</h3>
+  <p class="who">2. nóvember</p>
+  <p class="asked"><b>Guðrún Hafsteinsdóttir</b> (Sjálfstæðisflokkurinn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261102T133704.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261102T133932.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261102T134149.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261102T134316.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Ummæli framkvæmdastjóra þingflokks Flokks fólksins um kjarnorkuvopn</h3>
+  <p class="who">2. nóvember</p>
+  <p class="asked"><b>Stefán Vagn Stefánsson</b> (Framsókn) spurði <b>Þorgerður Katrín Gunnarsdóttir</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261102T134447.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261102T134704.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261102T134900.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261102T135026.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Aðgerðir vegna skipulagðrar glæpastarfsemi</h3>
+  <p class="who">2. nóvember</p>
+  <p class="asked"><b>Snorri Másson</b> (Miðflokkurinn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261102T135144.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261102T135408.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261102T135622.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261102T135746.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Föst starfsstöð Landhelgisgæslunnar á Akureyri</h3>
+  <p class="who">2. nóvember</p>
+  <p class="asked"><b>Njáll Trausti Friðbertsson</b> (Sjálfstæðisflokkurinn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261102T135906.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261102T140126.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261102T140318.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261102T140443.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Innleiðing stafrænna lausna innan heilbrigðiskerfisins</h3>
+  <p class="who">22. október</p>
+  <p class="asked"><b>Guðrún Hafsteinsdóttir</b> (Sjálfstæðisflokkurinn) spurði <b>Alma D. Möller</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261022T133126.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261022T133402.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261022T133610.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261022T133739.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Heilsuefling eldra fólks</h3>
+  <p class="who">22. október</p>
+  <p class="asked"><b>Stefán Vagn Stefánsson</b> (Framsókn) spurði <b>Alma D. Möller</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261022T133906.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261022T134149.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261022T134358.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261022T134536.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Fyrirkomulag fæðingarorlofs</h3>
+  <p class="who">22. október</p>
+  <p class="asked"><b>Snorri Másson</b> (Miðflokkurinn) spurði <b>Ragnar Þór Ingólfsson</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261022T134703.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261022T134920.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261022T135125.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261022T135252.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Gildi umsóknar Íslands um aðild að Evrópusambandinu</h3>
+  <p class="who">22. október</p>
+  <p class="asked"><b>Jens Garðar Helgason</b> (Sjálfstæðisflokkurinn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261022T135356.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261022T135549.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261022T135654.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261022T135809.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Losun og binding kolefnis</h3>
+  <p class="who">22. október</p>
+  <p class="asked"><b>Þórarinn Ingi Pétursson</b> (Framsókn) spurði <b>Jóhann Páll Jóhannsson</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261022T135951.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261022T140220.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261022T140450.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261022T140616.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Nýr námsmatskvarði í grunnskóla</h3>
+  <p class="who">19. október</p>
+  <p class="asked"><b>Ingibjörg Isaksen</b> (Framsókn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261019T134945.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T135223.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T135442.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T135603.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Aðgerðir stjórnvalda til að bæta námsárangur íslenskra grunnskólabarna</h3>
+  <p class="who">19. október</p>
+  <p class="asked"><b>Jón Pétur Zimsen</b> (Sjálfstæðisflokkurinn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261019T135737.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T135953.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T140215.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T140345.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Breytingar á námsmatskvarða</h3>
+  <p class="who">19. október</p>
+  <p class="asked"><b>Snorri Másson</b> (Miðflokkurinn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261019T140512.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T140726.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T140929.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T141058.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Nýr námsmatskvarði í grunnskóla</h3>
+  <p class="who">19. október</p>
+  <p class="asked"><b>Ingibjörg Isaksen</b> (Framsókn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261019T134945.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T135223.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T135442.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T135603.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Breytingar á námsmatskvarða</h3>
+  <p class="who">19. október</p>
+  <p class="asked"><b>Snorri Másson</b> (Miðflokkurinn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261019T140512.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T140726.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T140929.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T141058.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Nýr námsmatskvarði í grunnskóla</h3>
+  <p class="who">19. október</p>
+  <p class="asked"><b>Ingibjörg Isaksen</b> (Framsókn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261019T134945.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T135223.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T135442.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T135603.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Aðgerðir stjórnvalda til að bæta námsárangur íslenskra grunnskólabarna</h3>
+  <p class="who">19. október</p>
+  <p class="asked"><b>Jón Pétur Zimsen</b> (Sjálfstæðisflokkurinn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261019T135737.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T135953.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T140215.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T140345.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Breytingar á námsmatskvarða</h3>
+  <p class="who">19. október</p>
+  <p class="asked"><b>Snorri Másson</b> (Miðflokkurinn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261019T140512.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T140726.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T140929.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T141058.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Nýr námsmatskvarði í grunnskóla</h3>
+  <p class="who">19. október</p>
+  <p class="asked"><b>Ingibjörg Isaksen</b> (Framsókn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261019T134945.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T135223.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T135442.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T135603.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Breytingar á námsmatskvarða</h3>
+  <p class="who">19. október</p>
+  <p class="asked"><b>Snorri Másson</b> (Miðflokkurinn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261019T140512.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T140726.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T140929.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261019T141058.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Greinargerð vegna málshöfðunar ESA</h3>
+  <p class="who">15. október</p>
+  <p class="asked"><b>Sigríður Á. Andersen</b> (Miðflokkurinn) spurði <b>Þorgerður Katrín Gunnarsdóttir</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261015T133412.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261015T133626.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261015T133746.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261015T133903.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Framkvæmd jafnlaunavottunar</h3>
+  <p class="who">15. október</p>
+  <p class="asked"><b>Diljá Mist Einarsdóttir</b> (Sjálfstæðisflokkurinn) spurði <b>Þorbjörg Sigríður Gunnlaugsdóttir</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261015T134015.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261015T134219.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261015T134447.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261015T134620.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Ráðgjöf fyrir utanríkisráðherra vegna þjóðaratkvæðagreiðslu</h3>
+  <p class="who">15. október</p>
+  <p class="asked"><b>Nanna Margrét Gunnlaugsdóttir</b> (Miðflokkurinn) spurði <b>Þorgerður Katrín Gunnarsdóttir</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261015T134714.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261015T134900.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261015T134952.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261015T135115.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Framlög til samgöngumála</h3>
+  <p class="who">15. október</p>
+  <p class="asked"><b>Þórarinn Ingi Pétursson</b> (Framsókn) spurði <b>Eyjólfur Ármannsson</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261015T135255.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261015T135428.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261015T135631.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261015T135750.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Afstaða innviðaráðherra til bókunar 35</h3>
+  <p class="who">15. október</p>
+  <p class="asked"><b>Sigurður Örn Hilmarsson</b> (Sjálfstæðisflokkurinn) spurði <b>Eyjólfur Ármannsson</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261015T135948.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261015T140156.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261015T140433.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261015T140546.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Frumvarp um leigubremsu</h3>
+  <p class="who">13. október</p>
+  <p class="asked"><b>Guðrún Hafsteinsdóttir</b> (Sjálfstæðisflokkurinn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261013T133745.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261013T134001.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261013T134218.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261013T134350.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Afstaða stjórnvalda til rannsókna á olíu- og gasvinnslu</h3>
+  <p class="who">13. október</p>
+  <p class="asked"><b>Sigmundur Davíð Gunnlaugsson</b> (Miðflokkurinn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261013T134524.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261013T134750.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261013T134946.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261013T135052.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Krónutölugjöld og verðbólgumarkmið</h3>
+  <p class="who">13. október</p>
+  <p class="asked"><b>Stefán Vagn Stefánsson</b> (Framsókn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261013T135210.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261013T135435.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261013T135653.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261013T135819.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Staða RÚV og stuðningur við einkarekna fjölmiðla</h3>
+  <p class="who">13. október</p>
+  <p class="asked"><b>Bryndís Haraldsdóttir</b> (Sjálfstæðisflokkurinn) spurði <b>Logi Einarsson</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261013T135947.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261013T140231.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261013T140500.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261013T140638.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Upptaka náttúru- og innviðagjalds</h3>
+  <p class="who">13. október</p>
+  <p class="asked"><b>Ingibjörg Isaksen</b> (Framsókn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261013T140810.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261013T140943.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261013T141203.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261013T141328.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Fyrirhuguð sameining lögregluembætta</h3>
+  <p class="who">8. október</p>
+  <p class="asked"><b>Stefán Vagn Stefánsson</b> (Framsókn) spurði <b>Þorbjörg Sigríður Gunnlaugsdóttir</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261008T135555.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261008T135812.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261008T140026.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261008T140148.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Frumvarp til laga um breytingu á húsaleigulögum</h3>
+  <p class="who">8. október</p>
+  <p class="asked"><b>Jens Garðar Helgason</b> (Sjálfstæðisflokkurinn) spurði <b>Þorgerður Katrín Gunnarsdóttir</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261008T140315.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261008T140524.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261008T140749.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261008T140937.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Gjaldtaka af erlendum ferðamönnum</h3>
+  <p class="who">8. október</p>
+  <p class="asked"><b>Sigurður Örn Hilmarsson</b> (Sjálfstæðisflokkurinn) spurði <b>Hanna Katrín Friðriksson</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261008T141049.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261008T141306.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261008T141522.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261008T141657.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Búvörusamningar og rekstrarskilyrði landbúnaðar</h3>
+  <p class="who">8. október</p>
+  <p class="asked"><b>Bergþór Ólason</b> (Miðflokkurinn) spurði <b>Hanna Katrín Friðriksson</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261008T141836.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261008T142105.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261008T142321.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261008T142452.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Áhrif af hækkunum á sköttum og gjöldum</h3>
+  <p class="who">8. október</p>
+  <p class="asked"><b>Þórarinn Ingi Pétursson</b> (Framsókn) spurði <b>Ragnar Þór Ingólfsson</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261008T142649.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261008T142911.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261008T143130.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261008T143309.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Hækkun kílómetragjalds</h3>
+  <p class="who">5. október</p>
+  <p class="asked"><b>Guðrún Hafsteinsdóttir</b> (Sjálfstæðisflokkurinn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261005T133514.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261005T133731.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261005T133947.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261005T134128.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Afsögn fyrrverandi mennta- og barnamálaráðherra</h3>
+  <p class="who">5. október</p>
+  <p class="asked"><b>Sigmundur Davíð Gunnlaugsson</b> (Miðflokkurinn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261005T134312.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261005T134540.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261005T134730.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261005T134838.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Aðgerðir einkaaðila</h3>
+  <p class="who">5. október</p>
+  <p class="asked"><b>Diljá Mist Einarsdóttir</b> (Sjálfstæðisflokkurinn) spurði <b>Alma D. Möller</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261005T135010.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261005T135216.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261005T135442.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261005T135608.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Niðurfelling vaxtabóta og staða tekjulágra</h3>
+  <p class="who">5. október</p>
+  <p class="asked"><b>Ingibjörg Isaksen</b> (Framsókn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20261005T140313.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261005T140526.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261005T140747.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20261005T140923.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Ástæða afsagnar mennta- og barnamálaráðherra</h3>
+  <p class="who">24. september</p>
+  <p class="asked"><b>Guðrún Hafsteinsdóttir</b> (Sjálfstæðisflokkurinn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20260924T133214.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260924T133508.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260924T133701.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260924T133902.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Gjaldskrárhækkanir</h3>
+  <p class="who">24. september</p>
+  <p class="asked"><b>Ólafur Adolfsson</b> (Sjálfstæðisflokkurinn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20260924T134022.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260924T134224.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260924T134442.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260924T134601.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Árangur í orkuskiptum</h3>
+  <p class="who">24. september</p>
+  <p class="asked"><b>Sigríður Á. Andersen</b> (Miðflokkurinn) spurði <b>Jóhann Páll Jóhannsson</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20260924T134711.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260924T134931.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260924T135142.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260924T135310.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Aðkoma ráðherra að afsögn mennta- og barnamálaráðherra</h3>
+  <p class="who">24. september</p>
+  <p class="asked"><b>Stefán Vagn Stefánsson</b> (Framsókn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20260924T135511.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260924T135737.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260924T140000.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260924T140120.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Aðdragandi afsagnar ráðherra</h3>
+  <p class="who">24. september</p>
+  <p class="asked"><b>Snorri Másson</b> (Miðflokkurinn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20260924T140233.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260924T140449.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260924T140510.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260924T140636.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Fjármögnun Fljótaganga</h3>
+  <p class="who">21. september</p>
+  <p class="asked"><b>Stefán Vagn Stefánsson</b> (Framsókn) spurði <b>Eyjólfur Ármannsson</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20260921T134002.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260921T134222.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260921T134422.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260921T134552.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Hlaðvörp og breyting á lögum um fjölmiðla</h3>
+  <p class="who">21. september</p>
+  <p class="asked"><b>Árni Helgason</b> (Sjálfstæðisflokkurinn) spurði <b>Logi Einarsson</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20260921T134652.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260921T134912.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260921T135121.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260921T135234.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Gjaldtaka í lagareldi</h3>
+  <p class="who">21. september</p>
+  <p class="asked"><b>Bergþór Ólason</b> (Miðflokkurinn) spurði <b>Hanna Katrín Friðriksson</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20260921T135359.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260921T135613.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260921T135849.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260921T140035.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Skortur á dýralæknum og starfsskilyrði þeirra</h3>
+  <p class="who">21. september</p>
+  <p class="asked"><b>Þórarinn Ingi Pétursson</b> (Framsókn) spurði <b>Hanna Katrín Friðriksson</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20260921T140200.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260921T140424.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260921T140558.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260921T140728.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Bann við hvalveiðum</h3>
+  <p class="who">17. september</p>
+  <p class="asked"><b>Ólafur Adolfsson</b> (Sjálfstæðisflokkurinn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20260917T133122.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260917T133317.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260917T133538.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260917T133642.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Þjónusta við börn með fjölþættan vanda</h3>
+  <p class="who">17. september</p>
+  <p class="asked"><b>Rósa Guðbjartsdóttir</b> (Sjálfstæðisflokkurinn) spurði <b>Inga Sæland</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20260917T133813.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260917T134055.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260917T134317.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260917T134417.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Málaflokkur útlendingamála</h3>
+  <p class="who">17. september</p>
+  <p class="asked"><b>Snorri Másson</b> (Miðflokkurinn) spurði <b>Þorbjörg Sigríður Gunnlaugsdóttir</b> (Viðreisn)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20260917T134547.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260917T134813.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260917T135024.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260917T135151.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Atvinnustarfsemi á haf- og strandsvæðum</h3>
+  <p class="who">17. september</p>
+  <p class="asked"><b>Halla Hrund Logadóttir</b> (Framsókn) spurði <b>Jóhann Páll Jóhannsson</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20260917T135325.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260917T135508.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260917T135654.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260917T135825.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Gildi umsóknar Íslands að ESB</h3>
+  <p class="who">14. september</p>
+  <p class="asked"><b>Sigmundur Davíð Gunnlaugsson</b> (Miðflokkurinn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20260914T133440.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260914T133654.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260914T133856.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260914T134008.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Framlög til samgangna</h3>
+  <p class="who">14. september</p>
+  <p class="asked"><b>Ólafur Adolfsson</b> (Sjálfstæðisflokkurinn) spurði <b>Eyjólfur Ármannsson</b> (Flokkur fólksins)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20260914T134137.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260914T134325.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260914T134520.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260914T134633.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Miðflokkurinn">
+  <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><h3>Bankaskattur og afleiðingar hans</h3>
+  <p class="who">14. september</p>
+  <p class="asked"><b>Sigríður Á. Andersen</b> (Miðflokkurinn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20260914T134807.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260914T135034.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260914T135300.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260914T135427.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Framsókn">
+  <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><h3>Afleiðingar krónutöluhækkunar gjalda á vísitölu neysluverðs</h3>
+  <p class="who">14. september</p>
+  <p class="asked"><b>Stefán Vagn Stefánsson</b> (Framsókn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20260914T135606.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260914T135658.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260914T135921.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260914T140048.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+
+<article class="card uq" data-side="stjornarandstada" data-p="Sjálfstæðisflokkurinn">
+  <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><h3>Skatta- og vaxtahækkanir og ráðgjöf fjármálaráðs</h3>
+  <p class="who">14. september</p>
+  <p class="asked"><b>Guðlaugur Þór Þórðarson</b> (Sjálfstæðisflokkurinn) spurði <b>Kristrún Frostadóttir</b> (Samfylkingin)</p>
+  <p class="more"><a href="https://www.althingi.is/altext/raeda/158/rad20260914T140232.html" rel="noopener" target="_blank">Ræða 1</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260914T140501.html" rel="noopener" target="_blank">Ræða 2</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260914T140718.html" rel="noopener" target="_blank">Ræða 3</a> · <a href="https://www.althingi.is/altext/raeda/158/rad20260914T140847.html" rel="noopener" target="_blank">Ræða 4</a></p>
+</article>
+</div>
+<script>(function(){var b=document.querySelectorAll('[data-side].filters button, .filters [data-side]'),r=document.querySelectorAll('.uq'),h=location.hash.replace('#s=','');function s(v){b.forEach(function(x){x.setAttribute('aria-pressed',x.dataset.side===v)});r.forEach(function(c){c.hidden=v!=='all'&&c.dataset.side!==v});try{history.replaceState(null,'',v==='all'?location.pathname:'#s='+v)}catch(e){}}b.forEach(function(x){x.onclick=function(){s(x.dataset.side)}});s(['stjorn','stjornarandstada'].indexOf(h)>=0?h:'all')})();</script>
+</main>
+<script>
+(function () {
+  if (!document.getElementById('q')) return;
+  var buttons = document.querySelectorAll('[data-f]');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card[data-s]'));
+  var heads = Array.prototype.slice.call(document.querySelectorAll('.sec-head'));
+  var q = document.getElementById('q');
+  var party = document.getElementById('party');
+  var status = document.getElementById('status');
+  var empty = document.getElementById('empty');
+  var pbtns = document.querySelectorAll('[data-p]');
+  var state = {f: 'all', q: '', p: ''};
+
+  function norm(t) { return (t || '').toLowerCase(); }
+
+  function readHash() {
+    var params = new URLSearchParams(location.hash.replace(/^#/, ''));
+    state.f = params.get('f') || 'all';
+    state.q = params.get('q') || '';
+    state.p = params.get('p') || '';
+    if (!document.querySelector('[data-f="' + state.f + '"]')) state.f = 'all';
+    q.value = state.q;
+    party.value = state.p;
+    if (party.value !== state.p) state.p = '';
+  }
+
+  function writeHash() {
+    var params = new URLSearchParams();
+    if (state.f !== 'all') params.set('f', state.f);
+    if (state.q) params.set('q', state.q);
+    if (state.p) params.set('p', state.p);
+    var h = params.toString();
+    // Ekki skrifa yfir akkeri (#adferd, #seed-1) nema sía sé virk.
+    if (!h && location.hash.indexOf('=') === -1) return;
+    history.replaceState(null, '', h ? '#' + h : location.pathname + location.search);
+  }
+
+  function apply() {
+    var needle = norm(state.q).trim();
+    var shown = 0;
+    buttons.forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-f') === state.f ? 'true' : 'false'); });
+    cards.forEach(function (c) {
+      var ok = (state.f === 'all' || c.getAttribute('data-s') === state.f)
+        && (!state.p || c.getAttribute('data-party') === state.p)
+        && (!needle || (c.getAttribute('data-search') || '').indexOf(needle) !== -1);
+      c.classList.toggle('hidden', !ok);
+      if (ok) shown++;
+    });
+    heads.forEach(function (h) {
+      var s = h.getAttribute('data-sec');
+      var any = cards.some(function (c) { return c.getAttribute('data-s') === s && !c.classList.contains('hidden'); });
+      h.classList.toggle('hidden', !any);
+    });
+    var filtered = state.f !== 'all' || state.p || needle;
+    status.textContent = filtered ? 'Sýni ' + shown + ' af ' + cards.length + ' fullyrðingum.' : '';
+    empty.classList.toggle('hidden', shown !== 0);
+    writeHash();
+  }
+
+  buttons.forEach(function (b) {
+    b.addEventListener('click', function () {
+      state.f = b.getAttribute('data-f');
+      if (b.classList.contains('tile')) { var fl = document.querySelector('.filters'); if (fl) fl.scrollIntoView({behavior: 'smooth', block: 'start'}); }
+      apply();
+    });
+  });
+  pbtns.forEach(function (b) {
+    b.addEventListener('click', function () {
+      state.p = b.getAttribute('data-p'); party.value = state.p;
+      var fl = document.querySelector('.filters'); if (fl) fl.scrollIntoView({behavior: 'smooth', block: 'start'});
+      apply();
+    });
+  });
+  q.addEventListener('input', function () { state.q = q.value; apply(); });
+  party.addEventListener('change', function () { state.p = party.value; apply(); });
+  document.getElementById('reset').addEventListener('click', function () {
+    state = {f: 'all', q: '', p: ''}; q.value = ''; party.value = ''; apply();
+  });
+  window.addEventListener('hashchange', function () {
+    if (location.hash.indexOf('=') !== -1 || location.hash === '') { readHash(); apply(); }
+  });
+  readHash();
+  apply();
+})();
+</script>
+<script>
+(function () {
+  var sec = document.getElementById('dagskra'), label = document.getElementById('ag-label');
+  if (!sec || !label) return;
+  // Dagsetning í Reykjavík (UTC) svo fyrirsögnin passi þótt síðan hafi ekki verið endurgerð í dag
+  var today = new Date().toISOString().slice(0, 10), d = sec.getAttribute('data-date');
+  label.textContent = d === today ? 'Dagskrá Alþingis í dag' : (d > today ? 'Næsti þingfundur' : 'Síðasti þingfundur');
+})();
+</script>
+<script>
+(function () {
+  var tabs = document.querySelectorAll('.chip[data-tab]');
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () {
+      tabs.forEach(function (x) {
+        var on = x === t;
+        x.setAttribute('aria-selected', on ? 'true' : 'false');
+        document.getElementById('hp-' + x.getAttribute('data-tab')).classList.toggle('hidden', !on);
+      });
+    });
+  });
+})();
+</script>
+<script>
+(function () {
+  var el = document.getElementById('np-date'); if (!el) return;
+  var d = new Date(), days = ['sunnudaginn','mánudaginn','þriðjudaginn','miðvikudaginn','fimmtudaginn','föstudaginn','laugardaginn'],
+      months = ['janúar','febrúar','mars','apríl','maí','júní','júlí','ágúst','september','október','nóvember','desember'];
+  el.textContent = 'Reykjavík, ' + days[d.getDay()] + ' ' + d.getDate() + '. ' + months[d.getMonth()];
+})();
+</script>
+</body>
+</html>

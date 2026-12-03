@@ -10,7 +10,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import agenda, check, extract, fetch
+from . import agenda, check, extract, fetch, oundir
 from .render import render
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -232,6 +232,7 @@ def main() -> int:
     save("candidates.json", candidates)
     save("parties.json", parties)
     save("findings.json", findings)
+    oundir.refresh(ROOT, speeches, parties)
 
     done = set(seen["urls"])
     per_day: dict = {}
