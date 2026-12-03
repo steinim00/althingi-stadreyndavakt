@@ -64,14 +64,6 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20260915T134757.html"
  },
  {
-  "key": "ca01ba8d08a3",
-  "speaker": "Arna Lára Jónsdóttir",
-  "party": "Samfylkingin",
-  "date": "15.09.2026",
-  "claim": "Fjárfesting í samgönguinnviðum er ekki nema 0,6% af landsframleiðslu sem er einna minnst hjá ríkjum í OECD.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20260915T134757.html"
- },
- {
   "key": "681ce2d92be4",
   "speaker": "Arna Lára Jónsdóttir",
   "party": "Samfylkingin",
@@ -118,14 +110,6 @@
   "date": "15.09.2026",
   "claim": "Ekki vitum við hvað á að gera við hin 25% en blákalt segja þau að enginn verði á biðlista.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20260915T140652.html"
- },
- {
-  "key": "3e1687d7caff",
-  "speaker": "Karl Gauti Hjaltason",
-  "party": "Miðflokkurinn",
-  "date": "16.09.2026",
-  "claim": "Á meðan á stríðinu stóð streymdu allt að 12 milljónir flóttamanna frá átakasvæðum til Evrópu og einhverjir hingað til lands.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20260916T133857.html"
  },
  {
   "key": "76516b385864",
@@ -320,14 +304,6 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261007T133518.html"
  },
  {
-  "key": "d460071f6ddb",
-  "speaker": "Viktor Pétur Finnsson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "07.10.2026",
-  "claim": "Kílómetragjaldið er hækkað um 16% sem lendir bara á venjulegu fólki.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261007T135154.html"
- },
- {
   "key": "c987d18bc207",
   "speaker": "Viktor Pétur Finnsson",
   "party": "Sjálfstæðisflokkurinn",
@@ -352,14 +328,6 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261014T134622.html"
  },
  {
-  "key": "fddce49be84a",
-  "speaker": "Nanna Margrét Gunnlaugsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "14.10.2026",
-  "claim": "Gert er ráð fyrir að fólki 67 ára og eldri fjölgi úr tæplega 60.000 í ár í tæplega 100.000 árið 2050 þannig að þjóðin er að eldast mjög hratt.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261014T134819.html"
- },
- {
   "key": "96d24bcb106f",
   "speaker": "Nanna Margrét Gunnlaugsdóttir",
   "party": "Miðflokkurinn",
@@ -368,36 +336,12 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261014T134819.html"
  },
  {
-  "key": "e62889c4b28a",
-  "speaker": "Karl Gauti Hjaltason",
-  "party": "Miðflokkurinn",
-  "date": "14.10.2026",
-  "claim": "Tilraunin gengur út á að hella 8 tonnum af natríumhýdroxíði, að öðru nafni vítissóda, í sjó fram í Hvalfirðinum.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261014T135033.html"
- },
- {
   "key": "1f3d4da0000b",
   "speaker": "Jón Pétur Zimsen",
   "party": "Sjálfstæðisflokkurinn",
   "date": "14.10.2026",
   "claim": "Árið 2009 áttaði Menntamálastofnun sig á því að hægt væri að nýta PISA-niðurstöður Íslands aukalega vegna sérstöðu landsins.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261014T135733.html"
- },
- {
-  "key": "5f7c79ff0d4c",
-  "speaker": "Berglind Harpa Svavarsdóttir",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "14.10.2026",
-  "claim": "Flestir þekkja orðið lykiltölur Analytica sem sýna að íbúar Austurlands, um 2,9% þjóðarinnar, standa undir um fjórðungi vöruútflutnings Íslands eða um 230 milljörðum kr.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261014T135954.html"
- },
- {
-  "key": "9693a354a29c",
-  "speaker": "Berglind Harpa Svavarsdóttir",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "14.10.2026",
-  "claim": "Áætluð afkoma ríkissjóðs af Austurlandi er áætluð jákvæð um 8,6 milljarða kr.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261014T135954.html"
  },
  {
   "key": "b2cf29fb1d2a",

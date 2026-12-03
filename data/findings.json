@@ -8245,5 +8245,139 @@
   ],
   "checked": "2026-12-02",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261130T144732.html"
+ },
+ {
+  "key": "fddce49be84a",
+  "status": "open",
+  "title": "Fólki 67+ fjölgi í tæp 100.000 fyrir 2050: ekki staðfest",
+  "claim": "Gert er ráð fyrir að fólki 67 ára og eldri fjölgi úr tæplega 60.000 í ár í tæplega 100.000 árið 2050 þannig að þjóðin er að eldast mjög hratt.",
+  "speaker": "Nanna Margrét Gunnlaugsdóttir",
+  "party": "Miðflokkurinn",
+  "date": "14.10.2026",
+  "facts": "Í þeim heimildum sem lesnar voru (Hagstofa, fréttatilkynning um mannfjöldaspá 10. okt. 2025; langtímahorfur fjármála- og efnahagsráðuneytis) er engin tala fyrir 67 ára og eldri árin 2025/2026 eða 2050. Fram kemur að fólki 80 ára og eldra fjölgi úr 15.000 í 39.000 á þremur áratugum og að eldri en 65 ára verði fleiri en yngri en 20 ára eftir 2052. Mannfjöldaspá eftir aldri í gagnagrunni Hagstofunnar var ekki skoðuð, því er fullyrðingin hvorki staðfest né hrakin.",
+  "sources": [
+   {
+    "title": "Hagstofa: Mannfjöldaspá 2025",
+    "url": "https://old.statice.is/publications/news-archive/population-projections/population-projections-2025/"
+   },
+   {
+    "title": "Fjármála- og efnahagsráðuneytið: Lýðfræðileg þróun",
+    "url": "https://www.stjornarradid.is/verkefni/opinber-fjarmal/langtimahorfur/1-lydfraedileg-throun-og-byggdathroun/"
+   }
+  ],
+  "checked": "2026-12-03",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261014T134819.html"
+ },
+ {
+  "key": "5f7c79ff0d4c",
+  "status": "open",
+  "title": "Austurland: 2,9% íbúa staðfest, útflutningstala nokkuð önnur",
+  "claim": "Flestir þekkja orðið lykiltölur Analytica sem sýna að íbúar Austurlands, um 2,9% þjóðarinnar, standa undir um fjórðungi vöruútflutnings Íslands eða um 230 milljörðum kr.",
+  "speaker": "Berglind Harpa Svavarsdóttir",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "14.10.2026",
+  "facts": "Samkvæmt skýrslu Analytica fyrir SSA (nóv. 2025) voru íbúar Austurlands 2,9% þjóðarinnar árið 2024 (11.151 af 386.585). Vöruútflutningur frá fjórðungnum var 219 milljarðar króna af 959 milljörðum, eða 22,8% („tæpur fjórðungur“), ekki 230 milljarðar. Tilvitnuð tala gæti átt við annað ár eða mælikvarða sem ekki fannst, því er ekki hægt að telja hana ranga.",
+  "sources": [
+   {
+    "title": "Analytica/SSA: Efnahagsumsvif Austurlands 2025",
+    "url": "https://austurbru.is/wp-content/uploads/2025/11/Efnahagsumsvif_Austurland_2025.pdf"
+   }
+  ],
+  "checked": "2026-12-03",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261014T135954.html"
+ },
+ {
+  "key": "9693a354a29c",
+  "status": "open",
+  "title": "Afkoma ríkissjóðs af Austurlandi (8,6 ma.kr.): ekki staðfest",
+  "claim": "Áætluð afkoma ríkissjóðs af Austurlandi er áætluð jákvæð um 8,6 milljarða kr.",
+  "speaker": "Berglind Harpa Svavarsdóttir",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "14.10.2026",
+  "facts": "Í skýrslu Analytica fyrir SSA um efnahagsumsvif Austurlands (nóv. 2025) er engin áætlun um afkomu ríkissjóðs af Austurlandi. Skýrslan nefnir gjaldeyrisöflun upp á 258 ma.kr. (2024) en það er annar mælikvarði. Heimild fyrir 8,6 milljörðum fannst ekki.",
+  "sources": [
+   {
+    "title": "Analytica/SSA: Efnahagsumsvif Austurlands 2025",
+    "url": "https://austurbru.is/wp-content/uploads/2025/11/Efnahagsumsvif_Austurland_2025.pdf"
+   }
+  ],
+  "checked": "2026-12-03",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261014T135954.html"
+ },
+ {
+  "key": "e62889c4b28a",
+  "status": "open",
+  "title": "Vítissódi í Hvalfirði: tonnafjöldi ekki staðfestur",
+  "claim": "Tilraunin gengur út á að hella 8 tonnum af natríumhýdroxíði, að öðru nafni vítissóda, í sjó fram í Hvalfirðinum.",
+  "speaker": "Karl Gauti Hjaltason",
+  "party": "Miðflokkurinn",
+  "date": "14.10.2026",
+  "facts": "Fréttir mbl.is frá október 2026 staðfesta að leyfi fékkst og vítissóda (natríumhýdroxíði) var dælt í Hvalfjörð í tilraunaskyni. Ekki tókst að lesa fréttirnar til að sannreyna að magnið hafi verið 8 tonn, og engin opinber heimild (t.d. Matvælastofnun/Umhverfis- og orkustofnun) fannst með þeirri tölu.",
+  "sources": [
+   {
+    "title": "mbl.is: Leyfi fékkst og vítissóda dælt í Hvalfjörð",
+    "url": "https://www.mbl.is/frettir/innlent/2026/10/08/leyfi_fekkst_og_vitissoda_daelt_i_hvalfjord/"
+   }
+  ],
+  "checked": "2026-12-03",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261014T135033.html"
+ },
+ {
+  "key": "3e1687d7caff",
+  "status": "open",
+  "title": "12 milljónir flóttamanna til Evrópu: ekki staðfest",
+  "claim": "Á meðan á stríðinu stóð streymdu allt að 12 milljónir flóttamanna frá átakasvæðum til Evrópu og einhverjir hingað til lands.",
+  "speaker": "Karl Gauti Hjaltason",
+  "party": "Miðflokkurinn",
+  "date": "16.09.2026",
+  "facts": "Flóttamannastofnun SÞ (UNHCR) skráði tæplega 5,7 milljónir flóttamanna og hælisleitenda frá Úkraínu í Evrópu í árslok 2022 og nærri 5 milljónir skráðar í tímabundinni vernd það ár. Talan 12 milljónir fannst ekki í þessari heimild; hún gæti átt við fjölda landamæraferða eða annan mælikvarða, þannig að ekki er hægt að telja fullyrðinguna ranga.",
+  "sources": [
+   {
+    "title": "UNHCR: Ukraine situation",
+    "url": "https://reporting.unhcr.org/node/17273"
+   }
+  ],
+  "checked": "2026-12-03",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260916T133857.html"
+ },
+ {
+  "key": "d460071f6ddb",
+  "status": "open",
+  "title": "Kílómetragjald hækkað um 16%: ekki staðfest",
+  "claim": "Kílómetragjaldið er hækkað um 16% sem lendir bara á venjulegu fólki.",
+  "speaker": "Viktor Pétur Finnsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "07.10.2026",
+  "facts": "Í frétt stjórnarráðsins um skattabreytingar 2026 er kílómetragjald fólksbíla 6,95 kr./km og gjald á þyngri bifreiðar fellur brott í núverandi mynd. Engin 16% hækkun er nefnd í þeirri heimild; frumvarp 158. þings (þskj. 2) náðist ekki að lesa, svo ekki er hægt að staðfesta eða hrekja töluna.",
+  "sources": [
+   {
+    "title": "Stjórnarráðið: Skattabreytingar á árinu 2026",
+    "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/12/23/Skattabreytingar-a-arinu-2026/"
+   }
+  ],
+  "checked": "2026-12-03",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261007T135154.html"
+ },
+ {
+  "key": "ca01ba8d08a3",
+  "status": "open",
+  "title": "Samgöngufjárfesting 0,6% af VLF: ekki staðfest",
+  "claim": "Fjárfesting í samgönguinnviðum er ekki nema 0,6% af landsframleiðslu sem er einna minnst hjá ríkjum í OECD.",
+  "speaker": "Arna Lára Jónsdóttir",
+  "party": "Samfylkingin",
+  "date": "15.09.2026",
+  "facts": "Nýjustu tölur sem fundust (Statista/ITF) eru frá 2016: Ísland 0,4% af landsframleiðslu en OECD-meðaltal 0,7%. Ekkert nýlegt ár eða röðun Íslands meðal OECD-ríkja fannst, svo hvorki 0,6% né að það sé „einna minnst“ er staðfest.",
+  "sources": [
+   {
+    "title": "Statista: Iceland inland transport infrastructure investment",
+    "url": "https://www.statista.com/statistics/442379/iceland-share-of-gdp-invested-in-inland-transport-infrastructure/"
+   },
+   {
+    "title": "ITF/OECD: Inland transport infrastructure investment",
+    "url": "https://itf-oecd.org/node/22826"
+   }
+  ],
+  "checked": "2026-12-03",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260915T134757.html"
  }
 ]
