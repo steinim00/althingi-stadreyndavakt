@@ -130,11 +130,23 @@ h2 {
 .uq-in { overflow: hidden; padding: 0 0 4px 14px; }
 .uq-go { all: unset; box-sizing: border-box; display: grid; grid-template-columns: 1fr auto 74px; column-gap: 8px; width: 100%; padding: 3px 0; cursor: pointer; position: relative; }
 .uq-go:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-.uq-pie { display: block; width: 150px; height: 150px; margin: 6px 0 10px; overflow: visible; }
+.uq-pw { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; margin: 6px 0 10px; }
+.uq-pie { display: block; width: 140px; height: 140px; flex: none; overflow: visible; }
+.uq-leg { list-style: none; margin: 0; padding: 0; flex: 1 1 150px; }
+.uq-leg li { display: grid; grid-template-columns: 14px 1fr auto 40px; gap: 8px; align-items: center; padding: 2px 0; font-size: 14px; cursor: default; transition: opacity .2s; }
+.uq-leg i { width: 12px; height: 12px; background: var(--c); }
+.uq-leg em { font-style: normal; text-align: right; opacity: .65; font-size: 12px; }
+.uq-d[data-hi] .uq-leg li { opacity: .4; }
 .uq-sl { transition: stroke-dasharray .9s cubic-bezier(.2,.8,.2,1), opacity .2s; cursor: pointer; }
-.uq-d[data-hi] .uq-sl:not([data-i="0"]) { opacity: .35; }
-.uq-d[data-hi="1"] .uq-sl[data-i="1"], .uq-d[data-hi="2"] .uq-sl[data-i="2"], .uq-d[data-hi="3"] .uq-sl[data-i="3"], .uq-d[data-hi="4"] .uq-sl[data-i="4"], .uq-d[data-hi="5"] .uq-sl[data-i="5"], .uq-d[data-hi="6"] .uq-sl[data-i="6"], .uq-d[data-hi="7"] .uq-sl[data-i="7"], .uq-d[data-hi="8"] .uq-sl[data-i="8"], .uq-d[data-hi="9"] .uq-sl[data-i="9"] { opacity: 1; }
-.uq-d[data-hi="0"] .uq-sl[data-i="0"] { opacity: 1; }
+.uq-d[data-hi] .uq-sl { opacity: .35; }
+.uq-d[data-hi="0"] .uq-sl[data-i="0"], .uq-d[data-hi="0"] .uq-leg li[data-i="0"] { opacity: 1; }
+.uq-d[data-hi="1"] .uq-sl[data-i="1"], .uq-d[data-hi="1"] .uq-leg li[data-i="1"] { opacity: 1; }
+.uq-d[data-hi="2"] .uq-sl[data-i="2"], .uq-d[data-hi="2"] .uq-leg li[data-i="2"] { opacity: 1; }
+.uq-d[data-hi="3"] .uq-sl[data-i="3"], .uq-d[data-hi="3"] .uq-leg li[data-i="3"] { opacity: 1; }
+.uq-d[data-hi="4"] .uq-sl[data-i="4"], .uq-d[data-hi="4"] .uq-leg li[data-i="4"] { opacity: 1; }
+.uq-d[data-hi="5"] .uq-sl[data-i="5"], .uq-d[data-hi="5"] .uq-leg li[data-i="5"] { opacity: 1; }
+.uq-d[data-hi="6"] .uq-sl[data-i="6"], .uq-d[data-hi="6"] .uq-leg li[data-i="6"] { opacity: 1; }
+.uq-d[data-hi="7"] .uq-sl[data-i="7"], .uq-d[data-hi="7"] .uq-leg li[data-i="7"] { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .uq-sl { transition: none; } }
 .uq-k { margin: 0 0 4px; font-size: 12px; opacity: .65; }
 .uq-title { text-align: center; }
@@ -487,6 +499,23 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
 @media (max-width: 560px) { .plogo { height: 36px; max-width: 42px; top: 12px; right: 14px; } .hero-item { padding-right: 0; } .hero-item .plogo { position: static; float: right; height: 42px; margin: 0 0 8px 12px; } }
 @media print { .plogo { filter: none; } }
 .hidden { display: none; }
+@media (max-width: 560px) {
+  .np-nav { gap: 0; justify-content: space-between; letter-spacing: .08em; font-size: 13px; }
+  .np-nav i { display: none; }
+  .np-strip { font-size: 11.5px; letter-spacing: .04em; }
+  .np-strip span:nth-child(2) { display: none; }
+  .np-strip { justify-content: center; }
+  .uq-title .page-h { font-size: 26px; margin-top: 10px; }
+  .filters { gap: 6px; }
+  .filters button { font-size: 13.5px; padding: 5px 10px; }
+  .uq-pie { width: 108px; height: 108px; }
+  .uq-pw { gap: 8px 14px; flex-wrap: nowrap; }
+  .uq-leg { flex-basis: 0; min-width: 0; }
+  .uq-leg li { grid-template-columns: 12px 1fr auto 36px; gap: 6px; font-size: 13px; }
+  .uq-n { min-width: 0; }
+  .uq-n i { font-size: 12px; }
+  .uq-go { grid-template-columns: 1fr auto 70px; }
+}
 @media (prefers-reduced-motion: no-preference) { .filters button { transition: background .15s; } }
 </style>
 </head>
@@ -531,11 +560,14 @@ var C={"Samfylkingin":"#b3202f","Viðreisn":"#d9780f","Flokkur fólksins":"#c29a
 function detail(rs,role,onk,opk,lbl){
  var cs=count(rs,onk,opk),mx=cs.length?cs[0][1]:1,tot=rs.length,all={};
  D.filter(ok).forEach(function(r){var k=r[onk]+'|'+r[opk];all[k]=(all[k]||0)+1});
- var pie='',off=0,R=25,CI=2*Math.PI*R;
- cs.forEach(function(e,i){var p=e[0].split('|'),col=C[p[1]]||'#777',L=e[1]/tot*CI;
-  pie+='<circle class="uq-sl" data-i="'+i+'" r="'+R+'" cx="50" cy="50" fill="none" stroke="'+col+'" stroke-width="50" style="filter:brightness('+(1+(i%4)*0.13)+')" data-len="'+Math.max(0,L-0.5)+'" data-off="'+off+'" stroke-dasharray="0 '+CI+'" stroke-dashoffset="'+(-off)+'"><title>'+esc(p[0])+': '+e[1]+' ('+Math.round(e[1]/tot*100)+'%)</title></circle>';off+=L});
- var h='<div class="uq-d"><div class="uq-in"><p class="uq-l">'+lbl+' · '+tot+'</p><svg class="uq-pie" viewBox="0 0 100 100" role="img" aria-label="Skipting"><g transform="rotate(-90 50 50)">'+pie+'</g><circle r="49.5" cx="50" cy="50" fill="none" stroke="rgba(30,25,16,.55)" stroke-width="1"/></svg><p class="uq-k">Hlutföll: af heildarfjölda '+(role==='a'?'spyrjanda':'ráðherra')+' · af heildarfjölda '+(role==='a'?'ráðherrans':'spyrjandans')+'</p><ul class="uq-c">'+cs.map(function(e,i){var p=e[0].split('|'),col=C[p[1]]||'#777';
-  return '<li data-i="'+i+'" style="--c:'+col+';--i:'+i+'"><button type="button" class="uq-go" data-go="'+esc((role==='a'?'m':'a')+'|'+e[0])+'"><span class="uq-cn">'+esc(p[0])+' <i>'+esc(p[1])+'</i></span><b data-n="'+e[1]+'">0</b>'
+ var pc={},pie='',off=0,R=25,CI=2*Math.PI*R,leg='';
+ rs.forEach(function(r){var k=r[opk]||'Annað';pc[k]=(pc[k]||0)+1});
+ var ps=Object.keys(pc).sort(function(x,y){return pc[y]-pc[x]||x.localeCompare(y,'is')});
+ ps.forEach(function(k,i){var col=C[k]||'#777',L=pc[k]/tot*CI;
+  pie+='<circle class="uq-sl" data-i="'+i+'" r="'+R+'" cx="50" cy="50" fill="none" stroke="'+col+'" stroke-width="50" data-len="'+Math.max(0,L-0.5)+'" stroke-dasharray="0 '+CI+'" stroke-dashoffset="'+(-off)+'"><title>'+esc(k)+': '+pc[k]+' ('+Math.round(pc[k]/tot*100)+'%)</title></circle>';off+=L;
+  leg+='<li data-i="'+i+'" style="--c:'+col+'"><i></i><span>'+esc(k)+'</span><b>'+pc[k]+'</b><em>'+Math.round(pc[k]/tot*100)+'%</em></li>'});
+ var h='<div class="uq-d"><div class="uq-in"><p class="uq-l">'+lbl+' · '+tot+'</p><div class="uq-pw"><svg class="uq-pie" viewBox="0 0 100 100" role="img" aria-label="Skipting eftir flokkum"><g transform="rotate(-90 50 50)">'+pie+'</g><circle r="49.5" cx="50" cy="50" fill="none" stroke="rgba(30,25,16,.55)" stroke-width="1"/></svg><ul class="uq-leg">'+leg+'</ul></div><p class="uq-k">Hlutföll: af heildarfjölda '+(role==='a'?'spyrjanda':'ráðherra')+' · af heildarfjölda '+(role==='a'?'ráðherrans':'spyrjandans')+'</p><ul class="uq-c">'+cs.map(function(e,i){var p=e[0].split('|'),col=C[p[1]]||'#777';
+  return '<li style="--c:'+col+';--i:'+i+'"><button type="button" class="uq-go" data-go="'+esc((role==='a'?'m':'a')+'|'+e[0])+'"><span class="uq-cn">'+esc(p[0])+' <i>'+esc(p[1])+'</i></span><b data-n="'+e[1]+'">0</b>'
   +'<span class="uq-track"><span class="uq-fill" data-w="'+Math.round(e[1]/mx*100)+'"></span></span><span class="uq-pct">'+Math.round(e[1]/tot*100)+'% · '+Math.round(e[1]/all[e[0]]*100)+'%</span></button></li>'}).join('')+'</ul><p class="uq-l">Ræður</p><ul class="uq-r">';
  rs.slice().sort(function(x,y){return y.k.localeCompare(x.k)}).forEach(function(r){
   h+='<li><span>'+esc(r.d)+' · '+esc(r.tp)+'</span> '+r.u.map(function(u,i){return '<a href="'+P+u+'" target="_blank" rel="noopener">Ræða '+(i+1)+'</a>'}).join(' · ')+'</li>'});
