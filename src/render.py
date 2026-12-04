@@ -250,8 +250,11 @@ var C={"Samfylkingin":"#b3202f","Viðreisn":"#d9780f","Flokkur fólksins":"#c29a
 function detail(rs,role,onk,opk,lbl){
  var cs=count(rs,onk,opk),mx=cs.length?cs[0][1]:1,tot=rs.length,all={};
  D.filter(ok).forEach(function(r){var k=r[onk]+'|'+r[opk];all[k]=(all[k]||0)+1});
- var h='<div class="uq-d"><div class="uq-in"><p class="uq-l">'+lbl+' · '+tot+'</p><p class="uq-k">Hlutföll: af heildarfjölda '+(role==='a'?'spyrjanda':'ráðherra')+' · af heildarfjölda '+(role==='a'?'ráðherrans':'spyrjandans')+'</p><ul class="uq-c">'+cs.map(function(e,i){var p=e[0].split('|'),col=C[p[1]]||'#777';
-  return '<li style="--c:'+col+';--i:'+i+'"><button type="button" class="uq-go" data-go="'+esc((role==='a'?'m':'a')+'|'+e[0])+'"><span class="uq-cn">'+esc(p[0])+' <i>'+esc(p[1])+'</i></span><b data-n="'+e[1]+'">0</b>'
+ var pie='',off=0,R=25,CI=2*Math.PI*R;
+ cs.forEach(function(e,i){var p=e[0].split('|'),col=C[p[1]]||'#777',L=e[1]/tot*CI;
+  pie+='<circle class="uq-sl" data-i="'+i+'" r="'+R+'" cx="50" cy="50" fill="none" stroke="'+col+'" stroke-width="50" style="filter:brightness('+(1+(i%4)*0.13)+')" data-len="'+Math.max(0,L-0.5)+'" data-off="'+off+'" stroke-dasharray="0 '+CI+'" stroke-dashoffset="'+(-off)+'"><title>'+esc(p[0])+': '+e[1]+' ('+Math.round(e[1]/tot*100)+'%)</title></circle>';off+=L});
+ var h='<div class="uq-d"><div class="uq-in"><p class="uq-l">'+lbl+' · '+tot+'</p><svg class="uq-pie" viewBox="0 0 100 100" role="img" aria-label="Skipting"><g transform="rotate(-90 50 50)">'+pie+'</g><circle r="49.5" cx="50" cy="50" fill="none" stroke="rgba(30,25,16,.55)" stroke-width="1"/></svg><p class="uq-k">Hlutföll: af heildarfjölda '+(role==='a'?'spyrjanda':'ráðherra')+' · af heildarfjölda '+(role==='a'?'ráðherrans':'spyrjandans')+'</p><ul class="uq-c">'+cs.map(function(e,i){var p=e[0].split('|'),col=C[p[1]]||'#777';
+  return '<li data-i="'+i+'" style="--c:'+col+';--i:'+i+'"><button type="button" class="uq-go" data-go="'+esc((role==='a'?'m':'a')+'|'+e[0])+'"><span class="uq-cn">'+esc(p[0])+' <i>'+esc(p[1])+'</i></span><b data-n="'+e[1]+'">0</b>'
   +'<span class="uq-track"><span class="uq-fill" data-w="'+Math.round(e[1]/mx*100)+'"></span></span><span class="uq-pct">'+Math.round(e[1]/tot*100)+'% · '+Math.round(e[1]/all[e[0]]*100)+'%</span></button></li>'}).join('')+'</ul><p class="uq-l">Ræður</p><ul class="uq-r">';
  rs.slice().sort(function(x,y){return y.k.localeCompare(x.k)}).forEach(function(r){
   h+='<li><span>'+esc(r.d)+' · '+esc(r.tp)+'</span> '+r.u.map(function(u,i){return '<a href="'+P+u+'" target="_blank" rel="noopener">Ræða '+(i+1)+'</a>'}).join(' · ')+'</li>'});
@@ -259,6 +262,8 @@ function detail(rs,role,onk,opk,lbl){
 function play(){var d=document.querySelector('.uq-d');if(!d)return;
  var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
  d.querySelectorAll('.uq-fill').forEach(function(f){f.style.width=f.dataset.w+'%'});
+ var CI=2*Math.PI*25;d.querySelectorAll('.uq-sl').forEach(function(c,i){c.style.transitionDelay=(i*70+120)+'ms';requestAnimationFrame(function(){c.setAttribute('stroke-dasharray',c.dataset.len+' '+CI)})});
+ d.querySelectorAll('[data-i]').forEach(function(x){x.addEventListener('mouseenter',function(){d.dataset.hi=x.dataset.i});x.addEventListener('mouseleave',function(){delete d.dataset.hi})});
  d.querySelectorAll('b[data-n]').forEach(function(b,i){var n=+b.dataset.n;if(rm){b.textContent=n;return}
   var t0=performance.now()+i*60;(function f(t){var k=Math.min(1,Math.max(0,(t-t0)/700));b.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(performance.now())});
  requestAnimationFrame(function(){d.classList.add('in')})}

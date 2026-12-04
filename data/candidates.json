@@ -6680,14 +6680,6 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261119T165030.html"
  },
  {
-  "key": "0b696acffe7b",
-  "speaker": "Árni Helgason",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "02.12.2026",
-  "claim": "Við horfum fram á samdrátt á þriðja ársfjórðungi upp á 4,2%.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261202T141400.html"
- },
- {
   "key": "909dd6fbcaad",
   "speaker": "Jón Pétur Zimsen",
   "party": "Sjálfstæðisflokkurinn",
@@ -7000,28 +6992,12 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261203T133130.html"
  },
  {
-  "key": "772b811c0250",
-  "speaker": "Guðrún Hafsteinsdóttir",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "03.12.2026",
-  "claim": "Í síðustu viku áætlaði fjármálaráðuneytið að afgangur af rekstri ríkissjóðs yrði 7,4 milljarðar á næsta ári.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261203T133130.html"
- },
- {
   "key": "ad1928827c9d",
   "speaker": "Guðrún Hafsteinsdóttir",
   "party": "Sjálfstæðisflokkurinn",
   "date": "03.12.2026",
   "claim": "Hvers vegna hófst ríkisstjórnin ekki handa fyrr og hvers vegna er aðhaldið árið 2026 ekkert?",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261203T133130.html"
- },
- {
-  "key": "f84dbd7748a7",
-  "speaker": "Kristrún Frostadóttir",
-  "party": "Samfylkingin",
-  "date": "03.12.2026",
-  "claim": "Á síðasta kjörtímabili féll verðbólgan varla undir 6% í fjögur ár.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261203T134140.html"
  },
  {
   "key": "1beb3050ca30",
@@ -7038,21 +7014,5 @@
   "date": "03.12.2026",
   "claim": "Gert er ráð fyrir í grunnspá að raforkuþörf til ársins 2050 aukist um 37% en í háspá að hún tvöfaldist.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261203T134649.html"
- },
- {
-  "key": "9bee4777ed48",
-  "speaker": "Karl Gauti Hjaltason",
-  "party": "Miðflokkurinn",
-  "date": "03.12.2026",
-  "claim": "Atvinnuleysi mælist ört hækkandi og fór úr 5,7% í september í 7% í október, yfir 16.000 manns.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261203T140102.html"
- },
- {
-  "key": "fa79cc852ea5",
-  "speaker": "Karl Gauti Hjaltason",
-  "party": "Miðflokkurinn",
-  "date": "03.12.2026",
-  "claim": "Landsframleiðsla dregst saman um 4,2% að raunvirði á þriðja ársfjórðungi.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261203T140102.html"
  }
 ]
