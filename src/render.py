@@ -248,10 +248,11 @@ function count(rs,nk,pk){var c={};rs.forEach(function(r){var k=r[nk]+'|'+r[pk];c
  return Object.keys(c).sort(function(x,y){return c[y]-c[x]||x.localeCompare(y,'is')}).map(function(k){return[k,c[k]]})}
 var C={"Samfylkingin":"#b3202f","Viðreisn":"#d9780f","Flokkur fólksins":"#c29a00","Sjálfstæðisflokkurinn":"#1f7fb3","Miðflokkurinn":"#1b3a6b","Framsókn":"#2f7d4f"};
 function detail(rs,role,onk,opk,lbl){
- var cs=count(rs,onk,opk),mx=cs.length?cs[0][1]:1,tot=rs.length;
- var h='<div class="uq-d"><div class="uq-in"><p class="uq-l">'+lbl+' · '+tot+'</p><ul class="uq-c">'+cs.map(function(e,i){var p=e[0].split('|'),col=C[p[1]]||'#777';
+ var cs=count(rs,onk,opk),mx=cs.length?cs[0][1]:1,tot=rs.length,all={};
+ D.filter(ok).forEach(function(r){var k=r[onk]+'|'+r[opk];all[k]=(all[k]||0)+1});
+ var h='<div class="uq-d"><div class="uq-in"><p class="uq-l">'+lbl+' · '+tot+'</p><p class="uq-k">Hlutföll: af heildarfjölda '+(role==='a'?'spyrjanda':'ráðherra')+' · af heildarfjölda '+(role==='a'?'ráðherrans':'spyrjandans')+'</p><ul class="uq-c">'+cs.map(function(e,i){var p=e[0].split('|'),col=C[p[1]]||'#777';
   return '<li style="--c:'+col+';--i:'+i+'"><button type="button" class="uq-go" data-go="'+esc((role==='a'?'m':'a')+'|'+e[0])+'"><span class="uq-cn">'+esc(p[0])+' <i>'+esc(p[1])+'</i></span><b data-n="'+e[1]+'">0</b>'
-  +'<span class="uq-track"><span class="uq-fill" data-w="'+Math.round(e[1]/mx*100)+'"></span></span><span class="uq-pct">'+Math.round(e[1]/tot*100)+'%</span></button></li>'}).join('')+'</ul><p class="uq-l">Ræður</p><ul class="uq-r">';
+  +'<span class="uq-track"><span class="uq-fill" data-w="'+Math.round(e[1]/mx*100)+'"></span></span><span class="uq-pct">'+Math.round(e[1]/tot*100)+'% · '+Math.round(e[1]/all[e[0]]*100)+'%</span></button></li>'}).join('')+'</ul><p class="uq-l">Ræður</p><ul class="uq-r">';
  rs.slice().sort(function(x,y){return y.k.localeCompare(x.k)}).forEach(function(r){
   h+='<li><span>'+esc(r.d)+' · '+esc(r.tp)+'</span> '+r.u.map(function(u,i){return '<a href="'+P+u+'" target="_blank" rel="noopener">Ræða '+(i+1)+'</a>'}).join(' · ')+'</li>'});
  return h+'</ul></div></div>'}
@@ -295,12 +296,11 @@ def _oundir(items: list) -> str:
     if len(ts) > 1:
         filt += ('<div class="filters" role="group" aria-label="Sía eftir þingi" style="margin-top:8px">\n'
                  + btn("t", "all", "Öll þing", True) + "".join(btn("t", t, f"{t}. þing") for t in ts) + '</div>\n')
-    boxes = ('<p class="hint">Ýttu á nafn til að sjá ræður og hverja viðkomandi spurði eða hverjir spurðu.</p>\n'
-             '<div class="uq-grid">\n'
+    boxes = ('<div class="uq-grid">\n'
              '<section class="card uq-box"><h3>Spyrjendur</h3><ol id="uq-a"></ol></section>\n'
              '<section class="card uq-box"><h3>Ráðherrar sem svöruðu</h3><ol id="uq-m"></ol></section>\n</div>\n')
     data = _j.dumps(recs, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    return ('<h1 class="page-h">Óundirbúnar fyrirspurnir</h1>\n' + filt + boxes
+    return ('<div class="uq-title"><h1 class="page-h">Óundirbúnar fyrirspurnir</h1></div>\n' + filt + boxes
             + "<script>var D=" + data + ";" + JS_UQ + "</script>")
 
 
