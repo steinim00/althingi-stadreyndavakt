@@ -9103,5 +9103,99 @@
    }
   ],
   "checked": "2026-12-04"
+ },
+ {
+  "key": "9bee4777ed48",
+  "status": "ok",
+  "title": "Atvinnuleysi fór úr 5,7% í 7% (16.400 manns)",
+  "claim": "Atvinnuleysi mælist ört hækkandi og fór úr 5,7% í september í 7% í október, yfir 16.000 manns.",
+  "speaker": "Karl Gauti Hjaltason",
+  "party": "Miðflokkurinn",
+  "date": "03.12.2026",
+  "facts": "Gögn: Hagstofan mældi árstíðaleiðrétt atvinnuleysi 7,0% í október, 1,3 prósentustigum hærra en í september (5,7%). Um 16.400 manns voru atvinnulausir.",
+  "sources": [
+   {
+    "title": "mbl.is: Atvinnuleysi 7% í október",
+    "url": "https://www.mbl.is/frettir/innlent/2026/12/01/atvinnuleysi_7_prosent_i_oktober/"
+   }
+  ],
+  "checked": "04.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261203T140102.html"
+ },
+ {
+  "key": "fa79cc852ea5",
+  "status": "ok",
+  "title": "Landsframleiðsla dróst saman um 4,2% á þriðja fjórðungi",
+  "claim": "Landsframleiðsla dregst saman um 4,2% að raunvirði á þriðja ársfjórðungi.",
+  "speaker": "Karl Gauti Hjaltason",
+  "party": "Miðflokkurinn",
+  "date": "03.12.2026",
+  "facts": "Gögn: Fyrsta mat Hagstofu sýnir 4,2% samdrátt landsframleiðslu að raunvirði á þriðja ársfjórðungi miðað við sama tíma í fyrra.",
+  "sources": [
+   {
+    "title": "Hagstofa: Landsframleiðsla dróst saman um 4,2%",
+    "url": "https://www.mbl.is/vidskipti/frettir/2026/11/30/landsframleidsla_drost_saman_um_4_2_prosent/"
+   }
+  ],
+  "checked": "04.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261203T140102.html"
+ },
+ {
+  "key": "0b696acffe7b",
+  "status": "ok",
+  "title": "Samdráttur 4,2% á þriðja ársfjórðungi",
+  "claim": "Við horfum fram á samdrátt á þriðja ársfjórðungi upp á 4,2%.",
+  "speaker": "Árni Helgason",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "02.12.2026",
+  "facts": "Gögn: Fyrsta mat Hagstofu sýnir 4,2% samdrátt landsframleiðslu á þriðja ársfjórðungi (árstíðaleiðrétt 3,5% milli fjórðunga).",
+  "sources": [
+   {
+    "title": "Hagstofa: Landsframleiðsla dróst saman um 4,2%",
+    "url": "https://www.mbl.is/vidskipti/frettir/2026/11/30/landsframleidsla_drost_saman_um_4_2_prosent/"
+   }
+  ],
+  "checked": "04.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261202T141400.html"
+ },
+ {
+  "key": "f84dbd7748a7",
+  "status": "open",
+  "title": "„Fjögur ár“ yfir 6% verðbólgu er ónákvæmt",
+  "claim": "Á síðasta kjörtímabili féll verðbólgan varla undir 6% í fjögur ár.",
+  "speaker": "Kristrún Frostadóttir",
+  "party": "Samfylkingin",
+  "date": "03.12.2026",
+  "facts": "Gögn: Verðbólga fór yfir 6% í febrúar 2022 og var 6,2% í maí 2024 en 5,8% í júní 2024. Það eru um 28 mánuðir, ekki fjögur ár. Hún var undir 6% í lok árs 2021 og aftur frá júní 2024.",
+  "sources": [
+   {
+    "title": "Íslandsbanki: Verðbólga hækkar úr 6,0% í 6,2%",
+    "url": "https://islandsbanki.is/en/news/headline-inflation-rises-from-60-to-62"
+   },
+   {
+    "title": "Landsbankinn: Fréttabréf hagfræðideildar, júlí 2024",
+    "url": "https://www.landsbankinn.is/uploads/documents/frettabref/2024-07-frettabref-hagfraedideildar.pdf"
+   }
+  ],
+  "checked": "04.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261203T134140.html"
+ },
+ {
+  "key": "772b811c0250",
+  "status": "open",
+  "title": "7,4 ma.kr. afgangur ekki staðfestur",
+  "claim": "Í síðustu viku áætlaði fjármálaráðuneytið að afgangur af rekstri ríkissjóðs yrði 7,4 milljarðar á næsta ári.",
+  "speaker": "Guðrún Hafsteinsdóttir",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "03.12.2026",
+  "facts": "Gögn: Fjárlagafrumvarpið gerir ráð fyrir um 5 ma.kr. jákvæðri heildarafkomu 2027. Talan 7,4 ma.kr. fannst ekki í opinberum gögnum og gæti verið uppfært mat.",
+  "sources": [
+   {
+    "title": "Stjórnarráðið: Frumvarp til fjárlaga 2027",
+    "url": "https://www.stjornarradid.is/verkefni/opinber-fjarmal/fjarlog/fjarlog-fyrir-arid-2027/"
+   }
+  ],
+  "checked": "04.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261203T133130.html"
  }
 ]
