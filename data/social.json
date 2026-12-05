@@ -1,0 +1,17 @@
+{
+  "_athugasemd": "Fylltu inn instagram (notendanafn) og facebook (síðuauðkenni eða slóðarnafn). TikTok er skráð handvirkt í tiktok (count + as_of, YYYY-MM-DD). Sjá README.",
+  "parties": [
+    {"name": "Samfylkingin", "instagram": "", "facebook": ""},
+    {"name": "Sjálfstæðisflokkur", "instagram": "", "facebook": ""},
+    {"name": "Miðflokkurinn", "instagram": "", "facebook": ""},
+    {"name": "Viðreisn", "instagram": "", "facebook": ""},
+    {"name": "Framsóknarflokkur", "instagram": "", "facebook": ""},
+    {"name": "Vinstri græn", "instagram": "", "facebook": ""},
+    {"name": "Flokkur fólksins", "instagram": "", "facebook": ""},
+    {"name": "Sósíalistaflokkurinn", "instagram": "", "facebook": ""},
+    {"name": "Píratar", "instagram": "", "facebook": ""}
+  ],
+  "tiktok": {},
+  "history": [],
+  "last_attempt": null
+}

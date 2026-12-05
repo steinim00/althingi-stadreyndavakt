@@ -517,6 +517,30 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
   .uq-go { grid-template-columns: 1fr auto 70px; }
 }
 @media (prefers-reduced-motion: no-preference) { .filters button { transition: background .15s; } }
+/* Fylgi-flipinn */
+.fy-card { margin: 18px 0; }
+.fy-card h3 { margin: 4px 0 8px; }
+.fy-lead { font-size: 18px; }
+.fy-note { font-size: 14px; color: var(--muted); }
+.fy-note code { font-size: 13px; }
+.fy-src { margin-top: 22px; }
+.fy-row { display: grid; grid-template-columns: 160px 1fr 58px; gap: 10px; align-items: center; padding: 4px 0; }
+.fy-row b { text-align: right; font-variant-numeric: tabular-nums; }
+.fy-track { position: relative; display: block; height: 14px; background: rgba(30, 25, 16, .10); }
+.fy-fill { display: block; height: 100%; }
+.fy-tick { position: absolute; top: -3px; bottom: -3px; width: 2px; margin-left: -1px; background: var(--ink); }
+.fy-card th.r, .fy-card td.r { text-align: right; font-variant-numeric: tabular-nums; }
+.fy-svg { display: block; width: 100%; height: auto; margin: 6px 0; }
+.fy-svg text { fill: var(--muted); font-size: 12px; font-family: var(--font-body); }
+.fy-grid { stroke: var(--line); stroke-width: 1; }
+.fy-leg { list-style: none; margin: 8px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 16px; font-size: 14px; }
+.fy-leg i { display: inline-block; width: 10px; height: 10px; margin-right: 6px; }
+@media (max-width: 560px) {
+  .fy-row { grid-template-columns: 126px 1fr 46px; font-size: 14px; gap: 8px; }
+  .fy-card th, .fy-card td { padding: 7px 6px; font-size: 14px; }
+  .fy-card th { font-size: 11px; letter-spacing: 0; }
+  .fy-svg text { font-size: 28px; }
+}
 </style>
 </head>
 <body>
@@ -529,7 +553,7 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
     <a class="np-title" href="index.html">Staðreyndavakt Alþingis</a>
     <div class="np-note"><b>Allir flokkar</b>fá sömu mælistiku. Heimildir fylgja.</div>
   </div>
-  <nav class="np-nav" aria-label="Flýtileiðir"><a href="index.html#dagskra">Dagskrá</a><i></i><a href="nidurstodur.html">Niðurstöður</a><i></i><a href="oundirbunar.html" aria-current="page">Óundirbúnar</a></nav>
+  <nav class="np-nav" aria-label="Flýtileiðir"><a href="index.html#dagskra">Dagskrá</a><i></i><a href="nidurstodur.html">Niðurstöður</a><i></i><a href="oundirbunar.html" aria-current="page">Óundirbúnar</a><i></i><a href="fylgi.html">Fylgi</a></nav>
 </div></header>
 <main class="wrap" id="efni" tabindex="-1">
 <div class="uq-title"><h1 class="page-h">Óundirbúnar fyrirspurnir</h1></div>

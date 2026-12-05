@@ -39,3 +39,17 @@ heimild stangast á við fullyrðinguna; ef heimild finnst ekki er niðurstaðan
 - Fyrir 19. nóvember 2026 eru niðurstöður handunnar og ná ekki yfir allar ræður.
 
 Prófun: `python tests/test_extract.py && python tests/test_fetch.py`
+
+## Fylgi-flipinn
+
+`docs/fylgi.html` sýnir fylgi flokka í könnunum (`data/fylgi.json`, uppfært handvirkt úr samantekt karp.is) og
+fylgjendur á samfélagsmiðlum (`data/social.json`).
+
+- **Instagram:** `src/social.py` les fylgjendur annarra fag- og höfundareikninga með Business Discovery.
+  Þarf Instagram-fagreikning og Meta-app. Leyndarmál í Settings → Secrets → Actions: `IG_USER_ID`, `IG_TOKEN`.
+- **Facebook:** þarf `FB_TOKEN` og að appið hafi `Page Public Content Access` (App Review). Án þess skilar Meta villu
+  og dálkurinn helst tómur.
+- Fylltu inn `instagram` (notendanafn) og `facebook` (síðuauðkenni) fyrir hvern flokk í `data/social.json`.
+- **TikTok:** ekkert opinbert API. Skráðu handvirkt í `data/social.json`:
+  `"tiktok": {"Samfylkingin": {"count": 1686, "as_of": "2026-12-05"}}`.
+- Sótt er í mesta lagi einu sinni á dag; án lykla gerist ekkert.

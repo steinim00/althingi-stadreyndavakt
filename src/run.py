@@ -10,7 +10,7 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import agenda, check, extract, fetch, oundir
+from . import agenda, check, extract, fetch, oundir, social
 from .render import render
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -243,6 +243,11 @@ def main() -> int:
             d["read"] += 1
     save("coverage.json", {"days": per_day, "blocked": blocked, "updated": stamp,
                            "start": START.strftime("%d.%m.%Y")})
+
+    try:
+        social.update(ROOT)
+    except Exception as e:  # fylgjendatölur mega aldrei stöðva restina
+        print(f"Fylgjendur brotnuðu: {type(e).__name__}")
 
     render(ROOT)
     print(f"Ræður sóttar: {len(fetched)}, nýjar fullyrðingar: {len(new_claims)}, "
