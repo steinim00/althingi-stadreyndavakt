@@ -9197,5 +9197,81 @@
   ],
   "checked": "04.12.2026",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261203T133130.html"
+ },
+ {
+  "key": "e7c7ffd78fc1",
+  "status": "ok",
+  "title": "44% 15 ára nemenda án grunnhæfni í lesskilningi",
+  "claim": "44% 15 ára nemenda eru ekki með grunnviðmið í lesskilningi.",
+  "speaker": "Jón Pétur Zimsen",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "02.12.2026",
+  "facts": "Samkvæmt PISA 2025 bjuggu 56% íslenskra nemenda yfir grunnhæfni í lesskilningi, svo 44% gera það ekki. Tölurnar eru reiknaðar sem 100% mínus 56%.",
+  "sources": [
+   {
+    "title": "Stjórnarráðið: PISA 2025 – lesskilningur og stærðfræði versnar (7. sept. 2026)",
+    "url": "https://www.stjornarradid.is/frettir/grein/2026-09-07-pisa-2025-lesskilningur-og-staerdfraedi-versnar-en-thrautseigja-og-sterk-felagstengsl-i-nami-og-skola/"
+   }
+  ],
+  "checked": "2026-12-05",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261202T141621.html"
+ },
+ {
+  "key": "8ee0c89d5431",
+  "status": "open",
+  "title": "Raunverð fasteigna „lækkað 14 mánuði í röð“",
+  "claim": "Raunverð á fasteignum hefur lækkað 14 mánuði í röð og verktakar og fyrirtæki á þessu sviði þurfa að fjármagna sig á kannski 11–12% vöxtum.",
+  "speaker": "Árni Helgason",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "21.10.2026",
+  "facts": "Greining Íslandsbanka frá 19. júní 2026 segir raunverð hafa lækkað frá ágúst 2025, eða um 10 mánuði til maí 2026. Hún nefnir ekki fjölda mánaða í röð. Ræðan er frá 21. október 2026 og nýrri gögn voru ekki skoðuð. Því vantar nýjustu HMS-gögn til að staðfesta töluna 14.",
+  "sources": [
+   {
+    "title": "Íslandsbanki: Real house prices continue to fall",
+    "url": "https://www.islandsbanki.is/en/news/real-house-prices-continue-to-fall"
+   }
+  ],
+  "checked": "2026-12-05",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261021T133119.html"
+ },
+ {
+  "key": "0c277b6d1dbc",
+  "status": "open",
+  "title": "Baðlón úr 11% í 24% virðisaukaskatt og tekjutap 40–60 milljónir",
+  "claim": "Þar eru baðlónin undir sem fá á sig færslu í virðisaukakerfinu úr 11% í 24%, sem þýðir í sumum tilfellum hugsanlega tekjutap á hverju ári upp á milli 40 og 60 milljónir.",
+  "speaker": "Þorgrímur Sigmundsson",
+  "party": "Miðflokkurinn",
+  "date": "15.09.2026",
+  "facts": "Í frumvarpi til fjárlaga 2027 er fyrirhugað að baðlón og gufuböð fari úr neðra þrepi virðisaukaskatts (11%) í efra þrep (24%). Breytingin er tillaga og hefur ekki fengið lagagildi samkvæmt heimildinni. Tölur um tekjutap einstakra baðlóna (40–60 milljónir á ári) fundust ekki í opinberri heimild. Heimildin um frumvarpið er óopinber samantekt og frumvarpið sjálft var ekki lesið.",
+  "sources": [
+   {
+    "title": "Skatturinn: Helstu tölur og prósentur 2026",
+    "url": "https://www.skatturinn.is/helstutolur"
+   },
+   {
+    "title": "LookupTax: Bathing lagoons to standard VAT rate (2027)",
+    "url": "https://lookuptax.com/tax-changes/iceland/bathing-lagoons-standard-rate-2027"
+   }
+  ],
+  "checked": "2026-12-05",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260915T135451.html"
+ },
+ {
+  "key": "9d72006c4469",
+  "status": "open",
+  "title": "Samfélagsmiðlar úr 4% í 49% af auglýsingatekjum",
+  "claim": "Þetta er að meginstefnu vegna tekjuaukningar erlendra miðla og þá er ég að tala um samfélagsmiðlana sem hafa farið úr 4% upp í 49% á þessu tímabili.",
+  "speaker": "Sigurður Örn Hilmarsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "17.09.2026",
+  "facts": "Gagnamyndin „Hlutfall auglýsingafjár sem rennur til erlendra miðla 2016–2023“ (heimild: Medietilsynet, Nordicom o.fl.) fannst en tölur hennar náðust ekki. Hvorki 4% né 49% fengust staðfest.",
+  "sources": [
+   {
+    "title": "Hlutfall auglýsingafjár sem rennur til erlendra miðla 2016–2023",
+    "url": "https://datawrapper.dwcdn.net/BSw9a/1"
+   }
+  ],
+  "checked": "2026-12-05",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260917T145446.html"
  }
 ]
