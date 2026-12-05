@@ -1,14 +1,13 @@
 import json, pathlib, sys, tempfile
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent.parent))
-from src import fylgi, social
+from src import fylgjendur, social
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
-def test_page_renders_without_social_numbers():
-    html = fylgi.page(ROOT)
-    assert "Samfylkingin er stærst með 28,0%" in html
-    assert html.count("<circle") == 8 * 9 and "Engar tölur hafa verið skráðar" in html
+def test_page_renders_without_numbers():
+    html = fylgjendur.page(ROOT)
+    assert "Engar tölur hafa verið skráðar" in html and "Fylgjendur á samfélagsmiðlum" in html
 
 
 def test_social_update_once_per_day(monkeypatch=None):
@@ -24,11 +23,11 @@ def test_social_update_once_per_day(monkeypatch=None):
     assert social.update(tmp, {}, "2026-12-07") is False   # án lykla gerist ekkert
     d = json.loads((tmp / "data" / "social.json").read_text("utf-8"))
     assert {(h["platform"], h["count"]) for h in d["history"]} == {("instagram", 500), ("facebook", 12876)}
-    html = fylgi._social(tmp)
+    html = fylgjendur._social(tmp)
     assert "12.876" in html and "2.700" in html and "16.076" in html
 
 
 if __name__ == "__main__":
-    test_page_renders_without_social_numbers()
+    test_page_renders_without_numbers()
     test_social_update_once_per_day()
     print("ok")

@@ -1,0 +1,61 @@
+"""Fylgjendur-flipinn: fylgjendur flokkanna á Instagram, Facebook og TikTok."""
+import html
+import json
+from datetime import datetime
+from pathlib import Path
+
+E = html.escape
+MONTHS = ["janúar", "febrúar", "mars", "apríl", "maí", "júní", "júlí", "ágúst",
+          "september", "október", "nóvember", "desember"]
+PLATFORMS = (("instagram", "Instagram"), ("facebook", "Facebook"), ("tiktok", "TikTok"))
+
+
+def thousands(n: int) -> str:
+    return f"{n:,}".replace(",", ".")
+
+
+def pretty(iso: str) -> str:
+    d = datetime.strptime(iso, "%Y-%m-%d")
+    return f"{d.day}. {MONTHS[d.month - 1]} {d.year}"
+
+
+def _social(root: Path) -> str:
+    p = root / "data" / "social.json"
+    d = json.loads(p.read_text("utf-8")) if p.exists() else {"parties": [], "history": [], "tiktok": {}}
+    latest: dict = {}
+    for h in d.get("history", []):
+        k = (h["party"], h["platform"])
+        if k not in latest or h["date"] >= latest[k][1]:
+            latest[k] = (h["count"], h["date"])
+    for party, t in (d.get("tiktok") or {}).items():
+        if isinstance(t.get("count"), int):
+            latest[(party, "tiktok")] = (t["count"], t.get("as_of") or "")
+    names = [x["name"] for x in d.get("parties", [])]
+    rows = []
+    for n in names:
+        v = {pl: latest.get((n, pl)) for pl, _ in PLATFORMS}
+        rows.append((n, v, sum(x[0] for x in v.values() if x)))
+    if not any(r[2] for r in rows):
+        return ('<p class="fy-note">Engar tölur hafa verið skráðar enn. Instagram og Facebook sækjast sjálfkrafa '
+                'þegar aðgangslyklar hafa verið settir upp (sjá README), TikTok er skráð handvirkt í '
+                '<code>data/social.json</code>.</p>')
+    rows.sort(key=lambda r: -r[2])
+    def cell(x):
+        if not x:
+            return '<td class="r">—</td>'
+        t = f' title="{pretty(x[1])}"' if x[1] else ""
+        return f'<td class="r"{t}>{thousands(x[0])}</td>'
+    body = "".join(f'<tr><td>{E(n)}</td>' + "".join(cell(v[pl]) for pl, _ in PLATFORMS)
+                   + f'<td class="r"><b>{thousands(t) if t else "—"}</b></td></tr>' for n, v, t in rows)
+    head = "".join(f'<th class="r">{lbl}</th>' for _, lbl in PLATFORMS)
+    return (f'<div class="tablewrap"><table><thead><tr><th>Flokkur</th>{head}<th class="r">Samtals</th></tr></thead>'
+            f'<tbody>{body}</tbody></table></div>'
+            '<p class="fy-note">— þýðir að tala vantar. Dagsetning hverrar tölu sést þegar bendill er yfir henni.</p>')
+
+
+def page(root: Path) -> str:
+    return (
+        '<div class="uq-title"><h1 class="page-h">Fylgjendur á samfélagsmiðlum</h1></div>\n'
+        f'<section class="card fy-card"><h3>Instagram, Facebook og TikTok</h3>{_social(root)}</section>\n'
+        '<p class="fy-note fy-src">Tölur um Instagram og Facebook koma úr Meta Graph API, TikTok er skráð handvirkt.</p>'
+    )

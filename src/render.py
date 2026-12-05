@@ -6,7 +6,7 @@ import urllib.parse
 from datetime import datetime, timezone
 from pathlib import Path
 
-from . import fylgi
+from . import fylgjendur
 
 MONTHS = ["janúar", "febrúar", "mars", "apríl", "maí", "júní", "júlí", "ágúst",
           "september", "október", "nóvember", "desember"]
@@ -389,13 +389,13 @@ def render(root: Path) -> None:
     }
     if uq:
         pages["oundirbunar.html"] = ("oundirbunar", "Óundirbúnar fyrirspurnir", _oundir(uq))
-    if (data / "fylgi.json").exists():
-        pages["fylgi.html"] = ("fylgi", "Fylgi flokkanna", fylgi.page(root))
+    if (data / "social.json").exists():
+        pages["fylgjendur.html"] = ("fylgjendur", "Fylgjendur á samfélagsmiðlum", fylgjendur.page(root))
     nav_items = (("index.html#dagskra", "Dagskrá", None), ("nidurstodur.html", "Niðurstöður", "nidurstodur"),
                  *((("oundirbunar.html", "Óundirbúnar", "oundirbunar"),) if uq else ()),
-                 *((("fylgi.html", "Fylgi", "fylgi"),) if (data / "fylgi.json").exists() else ()))
+                 *((("fylgjendur.html", "Fylgjendur", "fylgjendur"),) if (data / "social.json").exists() else ()))
     (root / "docs").mkdir(exist_ok=True)
-    for old in ("flokkar.html", "adferd.html"):  # síður sem hafa verið fjarlægðar
+    for old in ("flokkar.html", "adferd.html", "fylgi.html"):  # síður sem hafa verið fjarlægðar
         (root / "docs" / old).unlink(missing_ok=True)
     today = datetime.now(timezone.utc)
     next_note = ""

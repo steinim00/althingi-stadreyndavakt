@@ -40,10 +40,9 @@ heimild stangast á við fullyrðinguna; ef heimild finnst ekki er niðurstaðan
 
 Prófun: `python tests/test_extract.py && python tests/test_fetch.py`
 
-## Fylgi-flipinn
+## Fylgjendur-flipinn
 
-`docs/fylgi.html` sýnir fylgi flokka í könnunum (`data/fylgi.json`, uppfært handvirkt úr samantekt karp.is) og
-fylgjendur á samfélagsmiðlum (`data/social.json`).
+`docs/fylgjendur.html` sýnir fylgjendur flokkanna á samfélagsmiðlum úr `data/social.json`.
 
 - **Instagram:** `src/social.py` les fylgjendur annarra fag- og höfundareikninga með Business Discovery.
   Þarf Instagram-fagreikning og Meta-app. Leyndarmál í Settings → Secrets → Actions: `IG_USER_ID`, `IG_TOKEN`.
