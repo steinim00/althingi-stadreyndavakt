@@ -72,3 +72,18 @@ def test_activity_collected_and_rendered(monkeypatch):
     assert (a["posts"], a["likes"], a["comments"], a["videos"]) == (2, 15.0, 3.0, 1)
     html = fylgjendur.page(tmp)
     assert "Virkni á Instagram" in html and "18,0 %" in html
+
+
+def test_mps_expand_under_party():
+    tmp = pathlib.Path(tempfile.mkdtemp())
+    (tmp / "data").mkdir()
+    (tmp / "data" / "social.json").write_text(json.dumps({
+        "parties": [{"name": "Samfylkingin"}], "tiktok": {},
+        "history": [{"date": "2026-12-06", "party": "Samfylkingin", "platform": "instagram", "count": 5000},
+                    {"date": "2026-12-06", "party": "Dagbjört Hákonardóttir", "platform": "instagram", "count": 1200}]}))
+    (tmp / "data" / "thingmenn.json").write_text(json.dumps({"mps": [
+        {"name": "Dagbjört Hákonardóttir", "party": "Samfylkingin", "instagram": "x"},
+        {"name": "Alma D. Möller", "party": "Samfylkingin", "instagram": ""}]}))
+    html = fylgjendur.page(tmp)
+    assert 'class="fy-party"' in html and "Dagbjört Hákonardóttir" in html
+    assert "1 af 2 þingmönnum" in html and "Alma D. Möller" not in html

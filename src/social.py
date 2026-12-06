@@ -106,6 +106,20 @@ def update(root: Path, env=os.environ, today: str | None = None) -> bool:
         a = instagram_activity(party.get("instagram"), env, today) if party.get("instagram") else None
         if a:
             activity[party["name"]] = a
+    mp_path = root / "data" / "thingmenn.json"
+    if mp_path.exists():  # þingmenn með skráðan Instagram-aðgang (Business/Creator)
+        for mp in json.loads(mp_path.read_text("utf-8")).get("mps", []):
+            handle = mp.get("instagram")
+            if not handle:
+                continue
+            n = instagram(handle, env)
+            if n is None:
+                print(f"Engin tala: þingmaður {mp['name']}", file=sys.stderr)
+                continue
+            hist.append({"date": today, "party": mp["name"], "platform": "instagram", "count": n})
+            a = instagram_activity(handle, env, today)
+            if a:
+                activity[mp["name"]] = a
     d["history"] = sorted(hist, key=lambda h: (h["date"], h["party"], h["platform"]))
     d["last_attempt"] = today
     p.write_text(json.dumps(d, ensure_ascii=False, indent=1), "utf-8")
