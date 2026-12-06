@@ -111,6 +111,12 @@
   },
   {
    "date": "2026-12-06",
+   "party": "Sigmundur Davíð Gunnlaugsson",
+   "platform": "instagram",
+   "count": 2666
+  },
+  {
+   "date": "2026-12-06",
    "party": "Sjálfstæðisflokkur",
    "platform": "instagram",
    "count": 7190
@@ -152,14 +158,14 @@
    "count": 19286
   }
  ],
- "last_attempt": null,
+ "last_attempt": "2026-12-06",
  "activity": {
   "Samfylkingin": {
    "date": "2026-12-06",
    "days": 30,
    "posts": 8,
    "reels": 4,
-   "reel_views": 33265,
+   "reel_views": 33272,
    "likes": 53.1,
    "comments": 2.1,
    "videos": 4
@@ -179,7 +185,7 @@
    "days": 30,
    "posts": 30,
    "reels": 17,
-   "reel_views": 21081,
+   "reel_views": 21082,
    "likes": 64.4,
    "comments": 1.4,
    "videos": 17
@@ -219,7 +225,7 @@
    "days": 30,
    "posts": 40,
    "reels": 19,
-   "reel_views": 13872,
+   "reel_views": 13876,
    "likes": 3.3,
    "comments": 0.1,
    "videos": 19
@@ -269,7 +275,7 @@
    "days": 30,
    "posts": 13,
    "reels": 4,
-   "reel_views": 28951,
+   "reel_views": 28952,
    "likes": 200.0,
    "comments": 3.2,
    "videos": 4
@@ -309,7 +315,7 @@
    "days": 30,
    "posts": 10,
    "reels": 8,
-   "reel_views": 4674,
+   "reel_views": 4676,
    "likes": 57.3,
    "comments": 0.8,
    "videos": 8
@@ -323,6 +329,16 @@
    "likes": 13.7,
    "comments": 0.7,
    "videos": 6
+  },
+  "Sigmundur Davíð Gunnlaugsson": {
+   "date": "2026-12-06",
+   "days": 30,
+   "posts": 0,
+   "reels": 0,
+   "reel_views": null,
+   "likes": null,
+   "comments": null,
+   "videos": 0
   }
  }
 }
