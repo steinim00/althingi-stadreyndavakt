@@ -63,6 +63,24 @@
   },
   {
    "date": "2026-12-06",
+   "party": "Guðlaugur Þór Þórðarson",
+   "platform": "instagram",
+   "count": 7825
+  },
+  {
+   "date": "2026-12-06",
+   "party": "Guðrún Hafsteinsdóttir",
+   "platform": "instagram",
+   "count": 4175
+  },
+  {
+   "date": "2026-12-06",
+   "party": "Ingveldur Anna Sigurðardóttir",
+   "platform": "instagram",
+   "count": 3439
+  },
+  {
+   "date": "2026-12-06",
    "party": "Miðflokkurinn",
    "platform": "instagram",
    "count": 3562
@@ -128,14 +146,14 @@
    "count": 19286
   }
  ],
- "last_attempt": null,
+ "last_attempt": "2026-12-06",
  "activity": {
   "Samfylkingin": {
    "date": "2026-12-06",
    "days": 30,
    "posts": 8,
    "reels": 4,
-   "reel_views": 33241,
+   "reel_views": 33254,
    "likes": 53.1,
    "comments": 2.1,
    "videos": 4
@@ -195,7 +213,7 @@
    "days": 30,
    "posts": 40,
    "reels": 19,
-   "reel_views": 13856,
+   "reel_views": 13865,
    "likes": 3.3,
    "comments": 0.1,
    "videos": 19
@@ -245,7 +263,7 @@
    "days": 30,
    "posts": 13,
    "reels": 4,
-   "reel_views": 28950,
+   "reel_views": 28951,
    "likes": 200.0,
    "comments": 3.2,
    "videos": 4
@@ -259,6 +277,36 @@
    "likes": 363.2,
    "comments": 3.3,
    "videos": 2
+  },
+  "Guðlaugur Þór Þórðarson": {
+   "date": "2026-12-06",
+   "days": 30,
+   "posts": 0,
+   "reels": 0,
+   "reel_views": null,
+   "likes": null,
+   "comments": null,
+   "videos": 0
+  },
+  "Guðrún Hafsteinsdóttir": {
+   "date": "2026-12-06",
+   "days": 30,
+   "posts": 0,
+   "reels": 0,
+   "reel_views": null,
+   "likes": null,
+   "comments": null,
+   "videos": 0
+  },
+  "Ingveldur Anna Sigurðardóttir": {
+   "date": "2026-12-06",
+   "days": 30,
+   "posts": 10,
+   "reels": 8,
+   "reel_views": 4670,
+   "likes": 57.2,
+   "comments": 0.8,
+   "videos": 8
   }
  }
 }
