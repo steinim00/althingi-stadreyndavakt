@@ -51,15 +51,22 @@ def instagram_activity(username: str, env, today: str, days: int = 30, max_pages
         return None
     cutoff = datetime.fromisoformat(today).replace(tzinfo=timezone.utc) - timedelta(days=days)
     posts, after = [], None
+    fields = ["timestamp,like_count,comments_count,media_type,media_product_type,view_count",
+              "timestamp,like_count,comments_count,media_type,media_product_type",
+              "timestamp,like_count,comments_count,media_type"]
     for _ in range(max_pages):
         m = "media.limit(50)" + (f".after({after})" if after else "")
-        d = _get(uid, {"fields": f"business_discovery.username({username}){{{m}"
-                                 "{timestamp,like_count,comments_count,media_type}}",
-                       "access_token": tok})
-        media = (((d or {}).get("business_discovery") or {}).get("media") or {})
-        page = media.get("data") or []
+        d = None
+        for fl in fields:  # view_count gæti vantað eða verið bannað: reyna einfaldari lista
+            d = _get(uid, {"fields": f"business_discovery.username({username}){{{m}{{{fl}}}}}",
+                           "access_token": tok})
+            if d is not None:
+                fields = fields[fields.index(fl):]
+                break
         if d is None:
             return None
+        media = (((d or {}).get("business_discovery") or {}).get("media") or {})
+        page = media.get("data") or []
         posts += page
         stamps = [t for t in (_ts(x.get("timestamp")) for x in page) if t]
         after = ((media.get("paging") or {}).get("cursors") or {}).get("after")
@@ -68,7 +75,10 @@ def instagram_activity(username: str, env, today: str, days: int = 30, max_pages
     recent = [x for x in posts if (t := _ts(x.get("timestamp"))) and t >= cutoff]
     likes = [x["like_count"] for x in recent if isinstance(x.get("like_count"), int)]
     coms = [x["comments_count"] for x in recent if isinstance(x.get("comments_count"), int)]
+    reels = [x for x in recent if x.get("media_product_type") == "REELS"]
+    views = [x["view_count"] for x in reels if isinstance(x.get("view_count"), int)]
     return {"date": today, "days": days, "posts": len(recent),
+            "reels": len(reels), "reel_views": round(sum(views) / len(views)) if views else None,
             "likes": round(sum(likes) / len(likes), 1) if likes else None,
             "comments": round(sum(coms) / len(coms), 1) if coms else None,
             "videos": sum(1 for x in recent if x.get("media_type") == "VIDEO")}
