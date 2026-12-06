@@ -67,9 +67,44 @@ def _social(root: Path) -> str:
             '<p class="fy-note">— þýðir að tala vantar. Dagsetning hverrar tölu sést þegar bendill er yfir henni.</p>')
 
 
+def _activity(root: Path) -> str:
+    p = root / "data" / "social.json"
+    d = json.loads(p.read_text("utf-8")) if p.exists() else {}
+    act = d.get("activity") or {}
+    if not act:
+        return ""
+    fol = {}
+    for h in d.get("history", []):
+        if h["platform"] == "instagram" and h["date"] >= fol.get(h["party"], ("", 0))[0]:
+            fol[h["party"]] = (h["date"], h["count"])
+    def num(x, dec=1):
+        return "—" if x is None else (f"{x:.{dec}f}".replace(".", ",") if dec else str(int(x)))
+    rows = []
+    for n, a in act.items():
+        f = fol.get(n, ("", 0))[1]
+        eng = ((a.get("likes") or 0) + (a.get("comments") or 0)) / f * 100 if f and a.get("likes") is not None else None
+        rows.append((n, a, eng))
+    rows.sort(key=lambda r: -r[1]["posts"])
+    body = "".join(
+        f'<tr><td>{_name(root, n)}</td><td class="r">{a["posts"]}</td>'
+        f'<td class="r">{num(a["posts"] * 7 / a["days"])}</td><td class="r">{num(a.get("likes"))}</td>'
+        f'<td class="r">{num(a.get("comments"))}</td><td class="r">{num(eng)}{"" if eng is None else " %"}</td>'
+        f'<td class="r">{a.get("videos", 0)}</td></tr>' for n, a, eng in rows)
+    when = max(a["date"] for a in act.values())
+    return ('<section class="card fy-card"><h3>Virkni á Instagram síðustu 30 daga</h3>'
+            '<div class="tablewrap"><table><thead><tr><th>Flokkur</th><th class="r">Færslur</th>'
+            '<th class="r">Á viku</th><th class="r">Líkar við (meðaltal)</th><th class="r">Athugasemdir (meðaltal)</th>'
+            '<th class="r">Þátttaka</th><th class="r">Myndbönd</th></tr></thead>'
+            f'<tbody>{body}</tbody></table></div>'
+            '<p class="fy-note">Þátttaka = meðaltal líkara og athugasemda á færslu sem hlutfall af fylgjendum. '
+            'Færslur þar sem fjöldi líkara er falinn eru ekki teknar með í meðaltalið. '
+            f'Uppfært {pretty(when)}.</p></section>\n')
+
+
 def page(root: Path) -> str:
     return (
         '<div class="uq-title"><h1 class="page-h">Fylgjendur á samfélagsmiðlum</h1></div>\n'
         f'<section class="card fy-card"><h3>Instagram, Facebook og TikTok</h3>{_social(root)}</section>\n'
+        f'{_activity(root)}'
         '<p class="fy-note fy-src">Tölur um Instagram og Facebook koma úr Meta Graph API, TikTok er skráð handvirkt.</p>'
     )

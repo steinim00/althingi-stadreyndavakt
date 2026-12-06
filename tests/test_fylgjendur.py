@@ -47,3 +47,28 @@ def test_logo_shown_when_file_exists():
                     {"date": "2026-12-06", "party": "Píratar", "platform": "instagram", "count": 3}], "tiktok": {}}))
     html = fylgjendur.page(tmp)
     assert html.count('class="fy-logo"') == 1 and 'flokkar/samfylkingin.png' in html
+
+
+def test_activity_collected_and_rendered(monkeypatch):
+    tmp = pathlib.Path(tempfile.mkdtemp())
+    (tmp / "data").mkdir()
+    (tmp / "data" / "social.json").write_text(json.dumps({
+        "parties": [{"name": "Samfylkingin", "instagram": "samfylkingin"}], "tiktok": {}, "history": []}))
+
+    def fake(path, params):
+        f = params["fields"]
+        if "media" in f:
+            if ".after(" in f:
+                return {"business_discovery": {"media": {"data": [
+                    {"timestamp": "2026-10-01T10:00:00+0000", "like_count": 99, "comments_count": 9, "media_type": "IMAGE"}]}}}
+            return {"business_discovery": {"media": {"data": [
+                {"timestamp": "2026-12-05T10:00:00+0000", "like_count": 10, "comments_count": 2, "media_type": "IMAGE"},
+                {"timestamp": "2026-11-20T10:00:00+0000", "like_count": 20, "comments_count": 4, "media_type": "VIDEO"}],
+                "paging": {"cursors": {"after": "AAA"}}}}}
+        return {"business_discovery": {"followers_count": 100}}
+    monkeypatch.setattr(social, "_get", fake)
+    assert social.update(tmp, env={"IG_USER_ID": "1", "IG_TOKEN": "t"}, today="2026-12-06")
+    a = json.loads((tmp / "data" / "social.json").read_text())["activity"]["Samfylkingin"]
+    assert (a["posts"], a["likes"], a["comments"], a["videos"]) == (2, 15.0, 3.0, 1)
+    html = fylgjendur.page(tmp)
+    assert "Virkni á Instagram" in html and "18,0 %" in html

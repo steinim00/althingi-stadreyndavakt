@@ -9,7 +9,7 @@ import sys
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 GRAPH = "https://graph.facebook.com/" + os.environ.get("GRAPH_VERSION", "v27.0")
@@ -37,6 +37,43 @@ def instagram(username: str, env) -> int | None:
     return n if isinstance(n, int) else None
 
 
+def _ts(v: str):
+    try:
+        return datetime.strptime(v, "%Y-%m-%dT%H:%M:%S%z")
+    except (TypeError, ValueError):
+        return None
+
+
+def instagram_activity(username: str, env, today: str, days: int = 30, max_pages: int = 6) -> dict | None:
+    """Færslur síðustu `days` daga og meðaltal likes/comments (Business Discovery, aðeins talningar)."""
+    uid, tok = env.get("IG_USER_ID"), env.get("IG_TOKEN")
+    if not (uid and tok and username):
+        return None
+    cutoff = datetime.fromisoformat(today).replace(tzinfo=timezone.utc) - timedelta(days=days)
+    posts, after = [], None
+    for _ in range(max_pages):
+        m = "media.limit(50)" + (f".after({after})" if after else "")
+        d = _get(uid, {"fields": f"business_discovery.username({username}){{{m}"
+                                 "{timestamp,like_count,comments_count,media_type}}",
+                       "access_token": tok})
+        media = (((d or {}).get("business_discovery") or {}).get("media") or {})
+        page = media.get("data") or []
+        if d is None:
+            return None
+        posts += page
+        stamps = [t for t in (_ts(x.get("timestamp")) for x in page) if t]
+        after = ((media.get("paging") or {}).get("cursors") or {}).get("after")
+        if not page or not after or (stamps and min(stamps) < cutoff):
+            break
+    recent = [x for x in posts if (t := _ts(x.get("timestamp"))) and t >= cutoff]
+    likes = [x["like_count"] for x in recent if isinstance(x.get("like_count"), int)]
+    coms = [x["comments_count"] for x in recent if isinstance(x.get("comments_count"), int)]
+    return {"date": today, "days": days, "posts": len(recent),
+            "likes": round(sum(likes) / len(likes), 1) if likes else None,
+            "comments": round(sum(coms) / len(coms), 1) if coms else None,
+            "videos": sum(1 for x in recent if x.get("media_type") == "VIDEO")}
+
+
 def facebook(page: str, env) -> int | None:
     tok = env.get("FB_TOKEN")
     if not (tok and page):
@@ -56,6 +93,7 @@ def update(root: Path, env=os.environ, today: str | None = None) -> bool:
     if d.get("last_attempt") == today:  # workflow keyrir á 5 mín fresti á þingdögum
         return False
     hist = [h for h in d.get("history", []) if h["date"] != today]
+    activity = d.setdefault("activity", {})
     for party in d["parties"]:
         for platform, fn, handle in (("instagram", instagram, party.get("instagram")),
                                      ("facebook", facebook, party.get("facebook"))):
@@ -65,6 +103,9 @@ def update(root: Path, env=os.environ, today: str | None = None) -> bool:
                     print(f"Engin tala: {party['name']}/{platform}", file=sys.stderr)
                 continue
             hist.append({"date": today, "party": party["name"], "platform": platform, "count": n})
+        a = instagram_activity(party.get("instagram"), env, today) if party.get("instagram") else None
+        if a:
+            activity[party["name"]] = a
     d["history"] = sorted(hist, key=lambda h: (h["date"], h["party"], h["platform"]))
     d["last_attempt"] = today
     p.write_text(json.dumps(d, ensure_ascii=False, indent=1), "utf-8")
