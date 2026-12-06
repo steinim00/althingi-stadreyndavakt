@@ -123,15 +123,16 @@ def _activity(root: Path) -> str:
         f'<tr><td>{_name(root, n)}</td><td class="r">{a["posts"]}</td>'
         f'<td class="r">{num(a["posts"] * 7 / a["days"])}</td><td class="r">{num(a.get("likes"))}</td>'
         f'<td class="r">{num(a.get("comments"))}</td><td class="r">{num(eng)}{"" if eng is None else " %"}</td>'
-        f'<td class="r">{a.get("videos", 0)}</td></tr>' for n, a, eng in rows)
+        f'<td class="r">{a.get("reels", a.get("videos", 0))}</td>'
+        f'<td class="r">{"—" if a.get("reel_views") is None else thousands(a["reel_views"])}</td></tr>' for n, a, eng in rows)
     when = max(a["date"] for a in act.values())
     return ('<section class="card fy-card"><h3>Virkni á Instagram síðustu 30 daga</h3>'
             '<div class="tablewrap"><table><thead><tr><th>Flokkur</th><th class="r">Færslur</th>'
             '<th class="r">Á viku</th><th class="r">Líkar við (meðaltal)</th><th class="r">Athugasemdir (meðaltal)</th>'
-            '<th class="r">Þátttaka</th><th class="r">Myndbönd</th></tr></thead>'
+            '<th class="r">Þátttaka</th><th class="r">Reels</th><th class="r">Áhorf á Reels (meðaltal)</th></tr></thead>'
             f'<tbody>{body}</tbody></table></div>'
             '<p class="fy-note">Þátttaka = meðaltal líkara og athugasemda á færslu sem hlutfall af fylgjendum. '
-            'Færslur þar sem fjöldi líkara er falinn eru ekki teknar með í meðaltalið. '
+            'Færslur þar sem fjöldi líkara er falinn eru ekki teknar með í meðaltalið. Reels eru talin með í færslufjöldanum. '
             f'Uppfært {pretty(when)}.</p></section>\n')
 
 
