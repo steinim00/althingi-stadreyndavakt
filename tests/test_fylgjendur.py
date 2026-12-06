@@ -10,7 +10,7 @@ def test_page_renders_without_numbers():
     (tmp / "data").mkdir()
     (tmp / "data" / "social.json").write_text(json.dumps({"parties": [{"name": "Samfylkingin"}], "history": [], "tiktok": {}}))
     html = fylgjendur.page(tmp)
-    assert "Engar tölur hafa verið skráðar" in html and "Fylgjendur á samfélagsmiðlum" in html
+    assert "Engar tölur hafa verið skráðar" in html and "Fylgjendur á Instagram" in html
 
 
 def test_social_update_once_per_day(monkeypatch=None):
@@ -27,7 +27,7 @@ def test_social_update_once_per_day(monkeypatch=None):
     d = json.loads((tmp / "data" / "social.json").read_text("utf-8"))
     assert {(h["platform"], h["count"]) for h in d["history"]} == {("instagram", 500), ("facebook", 12876)}
     html = fylgjendur._social(tmp)
-    assert "12.876" in html and "2.700" in html and "16.076" in html
+    assert "<b>500</b>" in html and "12.876" not in html and "TikTok" not in html and "Samtals" not in html
 
 
 if __name__ == "__main__":

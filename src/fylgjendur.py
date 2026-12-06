@@ -52,52 +52,42 @@ def _mps(root: Path, latest: dict) -> dict:
 
 
 def _social(root: Path) -> str:
+    """Instagram-fylgjendur eftir flokkum; smellt á flokk sýnir þingmenn hans."""
     p = root / "data" / "social.json"
-    d = json.loads(p.read_text("utf-8")) if p.exists() else {"parties": [], "history": [], "tiktok": {}}
+    d = json.loads(p.read_text("utf-8")) if p.exists() else {"parties": [], "history": []}
     latest: dict = {}
     for h in d.get("history", []):
-        k = (h["party"], h["platform"])
+        if h["platform"] != "instagram":
+            continue
+        k = (h["party"], "instagram")
         if k not in latest or h["date"] >= latest[k][1]:
             latest[k] = (h["count"], h["date"])
-    for party, t in (d.get("tiktok") or {}).items():
-        if isinstance(t.get("count"), int):
-            latest[(party, "tiktok")] = (t["count"], t.get("as_of") or "")
-    names = [x["name"] for x in d.get("parties", [])]
-    rows = []
-    for n in names:
-        v = {pl: latest.get((n, pl)) for pl, _ in PLATFORMS}
-        rows.append((n, v, sum(x[0] for x in v.values() if x)))
-    if not any(r[2] for r in rows):
-        return ('<p class="fy-note">Engar tölur hafa verið skráðar enn. Instagram og Facebook sækjast sjálfkrafa '
-                'þegar aðgangslyklar hafa verið settir upp (sjá README), TikTok er skráð handvirkt í '
-                '<code>data/social.json</code>.</p>')
-    rows.sort(key=lambda r: -r[2])
+    rows = [(x["name"], latest.get((x["name"], "instagram"))) for x in d.get("parties", [])]
+    if not any(v for _, v in rows):
+        return ('<p class="fy-note">Engar tölur hafa verið skráðar enn. Instagram sækist sjálfkrafa '
+                'þegar aðgangslykill hefur verið settur upp (sjá README).</p>')
+    rows.sort(key=lambda r: -(r[1][0] if r[1] else 0))
     mps = _mps(root, latest)
-    def cell(x):
-        if not x:
-            return '<td class="r">—</td>'
-        t = f' title="{pretty(x[1])}"' if x[1] else ""
-        return f'<td class="r"{t}>{thousands(x[0])}</td>'
-    def party_rows(n, v, t):
+
+    def party_rows(n, v):
         m = mps.get(n)
         tog = ' class="fy-party" tabindex="0" role="button" aria-expanded="false"' if m else ""
         arrow = '<span class="fy-arrow" aria-hidden="true">▸</span>' if m else ""
-        out = (f'<tr{tog} data-p="{E(n)}"><td>{arrow}{_name(root, n)}</td>'
-               + "".join(cell(v[pl]) for pl, _ in PLATFORMS)
-               + f'<td class="r"><b>{thousands(t) if t else "—"}</b></td></tr>')
+        num = (f'<td class="r" title="{pretty(v[1])}"><b>{thousands(v[0])}</b></td>' if v
+               else '<td class="r">—</td>')
+        out = f'<tr{tog} data-p="{E(n)}"><td>{arrow}{_name(root, n)}</td>{num}</tr>'
         if m:
             for mp, c, when in m["rows"]:
                 out += (f'<tr class="fy-mp" data-of="{E(n)}" hidden><td class="fy-mpname">{E(mp)}</td>'
-                        f'<td class="r" title="{pretty(when)}">{thousands(c)}</td><td class="r">—</td><td class="r">—</td>'
-                        f'<td class="r">{thousands(c)}</td></tr>')
-            out += (f'<tr class="fy-mp fy-mpnote" data-of="{E(n)}" hidden><td colspan="5">'
+                        f'<td class="r" title="{pretty(when)}">{thousands(c)}</td></tr>')
+            out += (f'<tr class="fy-mp fy-mpnote" data-of="{E(n)}" hidden><td colspan="2">'
                     f'{m["with"]} af {m["total"]} þingmönnum með skráðan Instagram-aðgang</td></tr>')
         return out
-    body = "".join(party_rows(n, v, t) for n, v, t in rows)
-    head = "".join(f'<th class="r">{lbl}</th>' for _, lbl in PLATFORMS)
-    return (f'<div class="tablewrap"><table><thead><tr><th>Flokkur</th>{head}<th class="r">Samtals</th></tr></thead>'
+    body = "".join(party_rows(n, v) for n, v in rows)
+    return (f'<div class="tablewrap"><table><thead><tr><th>Flokkur</th><th class="r">Fylgjendur á Instagram</th></tr></thead>'
             f'<tbody>{body}</tbody></table></div>'
-            '<p class="fy-note">— þýðir að tala vantar. Dagsetning hverrar tölu sést þegar bendill er yfir henni.</p>')
+            '<p class="fy-note">Smelltu á flokk til að sjá þingmenn hans. — þýðir að tala vantar. '
+            'Dagsetning hverrar tölu sést þegar bendill er yfir henni.</p>')
 
 
 def _activity(root: Path) -> str:
@@ -138,12 +128,12 @@ def _activity(root: Path) -> str:
 
 def page(root: Path) -> str:
     return (
-        '<div class="uq-title"><h1 class="page-h">Fylgjendur á samfélagsmiðlum</h1></div>\n'
-        f'<section class="card fy-card"><h3>Instagram, Facebook og TikTok</h3>{_social(root)}</section>\n'
+        '<div class="uq-title"><h1 class="page-h">Fylgjendur á Instagram</h1></div>\n'
+        f'<section class="card fy-card"><h3>Fylgjendur á Instagram</h3>{_social(root)}</section>\n'
         f'{_activity(root)}'
         '<script>document.querySelectorAll("tr.fy-party").forEach(function(r){function t(){var o=r.getAttribute("aria-expanded")!=="true";'
         'r.setAttribute("aria-expanded",o);r.querySelector(".fy-arrow").textContent=o?"▾":"▸";'
         'document.querySelectorAll("tr.fy-mp").forEach(function(x){if(x.dataset.of===r.dataset.p)x.hidden=!o})}'
         'r.addEventListener("click",t);r.addEventListener("keydown",function(e){if(e.key==="Enter"||e.key===" "){e.preventDefault();t()}})})</script>\n'
-        '<p class="fy-note fy-src">Tölur um Instagram og Facebook koma úr Meta Graph API, TikTok er skráð handvirkt.</p>'
+        '<p class="fy-note fy-src">Tölur koma úr Instagram Graph API (Business Discovery) og uppfærast daglega.</p>'
     )
