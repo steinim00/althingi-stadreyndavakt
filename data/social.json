@@ -104,5 +104,79 @@
    "count": 4522
   }
  ],
- "last_attempt": null
+ "last_attempt": "2026-12-06",
+ "activity": {
+  "Samfylkingin": {
+   "date": "2026-12-06",
+   "days": 30,
+   "posts": 8,
+   "likes": 53.0,
+   "comments": 2.1,
+   "videos": 4
+  },
+  "Sjálfstæðisflokkur": {
+   "date": "2026-12-06",
+   "days": 30,
+   "posts": 17,
+   "likes": 229.3,
+   "comments": 3.6,
+   "videos": 6
+  },
+  "Miðflokkurinn": {
+   "date": "2026-12-06",
+   "days": 30,
+   "posts": 30,
+   "likes": 64.3,
+   "comments": 1.4,
+   "videos": 17
+  },
+  "Viðreisn": {
+   "date": "2026-12-06",
+   "days": 30,
+   "posts": 23,
+   "likes": null,
+   "comments": 2.0,
+   "videos": 13
+  },
+  "Framsóknarflokkur": {
+   "date": "2026-12-06",
+   "days": 30,
+   "posts": 15,
+   "likes": 23.0,
+   "comments": 0.5,
+   "videos": 12
+  },
+  "Vinstri græn": {
+   "date": "2026-12-06",
+   "days": 30,
+   "posts": 3,
+   "likes": 28.0,
+   "comments": 0.0,
+   "videos": 3
+  },
+  "Flokkur fólksins": {
+   "date": "2026-12-06",
+   "days": 30,
+   "posts": 40,
+   "likes": 3.3,
+   "comments": 0.1,
+   "videos": 19
+  },
+  "Sósíalistaflokkurinn": {
+   "date": "2026-12-06",
+   "days": 30,
+   "posts": 0,
+   "likes": null,
+   "comments": null,
+   "videos": 0
+  },
+  "Píratar": {
+   "date": "2026-12-06",
+   "days": 30,
+   "posts": 0,
+   "likes": null,
+   "comments": null,
+   "videos": 0
+  }
+ }
 }
