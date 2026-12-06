@@ -1,53 +1,96 @@
 {
-  "_athugasemd": "Fylltu inn instagram (notendanafn) og facebook (síðuauðkenni eða slóðarnafn). TikTok er skráð handvirkt í tiktok (count + as_of, YYYY-MM-DD). Sjá README.",
-  "parties": [
-    {
-      "name": "Samfylkingin",
-      "instagram": "samfylkingin",
-      "facebook": ""
-    },
-    {
-      "name": "Sjálfstæðisflokkur",
-      "instagram": "sjalfstaedisflokkurinn",
-      "facebook": ""
-    },
-    {
-      "name": "Miðflokkurinn",
-      "instagram": "midflokkurinn",
-      "facebook": ""
-    },
-    {
-      "name": "Viðreisn",
-      "instagram": "vidreisn",
-      "facebook": ""
-    },
-    {
-      "name": "Framsóknarflokkur",
-      "instagram": "framsoknarflokkurinn",
-      "facebook": ""
-    },
-    {
-      "name": "Vinstri græn",
-      "instagram": "vinstrigraen",
-      "facebook": ""
-    },
-    {
-      "name": "Flokkur fólksins",
-      "instagram": "flokkurfolksins",
-      "facebook": ""
-    },
-    {
-      "name": "Sósíalistaflokkurinn",
-      "instagram": "sosialistaflokkurinn",
-      "facebook": ""
-    },
-    {
-      "name": "Píratar",
-      "instagram": "piratar",
-      "facebook": ""
-    }
-  ],
-  "tiktok": {},
-  "history": [],
-  "last_attempt": null
+ "_athugasemd": "Fylltu inn instagram (notendanafn) og facebook (síðuauðkenni eða slóðarnafn). TikTok er skráð handvirkt í tiktok (count + as_of, YYYY-MM-DD). Sjá README.",
+ "parties": [
+  {
+   "name": "Samfylkingin",
+   "instagram": "samfylkingin",
+   "facebook": ""
+  },
+  {
+   "name": "Sjálfstæðisflokkur",
+   "instagram": "sjalfstaedisflokkurinn",
+   "facebook": ""
+  },
+  {
+   "name": "Miðflokkurinn",
+   "instagram": "midflokkurinn",
+   "facebook": ""
+  },
+  {
+   "name": "Viðreisn",
+   "instagram": "vidreisn",
+   "facebook": ""
+  },
+  {
+   "name": "Framsóknarflokkur",
+   "instagram": "framsoknarflokkurinn",
+   "facebook": ""
+  },
+  {
+   "name": "Vinstri græn",
+   "instagram": "vinstrigraen",
+   "facebook": ""
+  },
+  {
+   "name": "Flokkur fólksins",
+   "instagram": "flokkurfolksins",
+   "facebook": ""
+  },
+  {
+   "name": "Sósíalistaflokkurinn",
+   "instagram": "sosialistaflokkurinn",
+   "facebook": ""
+  },
+  {
+   "name": "Píratar",
+   "instagram": "piratar",
+   "facebook": ""
+  }
+ ],
+ "tiktok": {},
+ "history": [
+  {
+   "date": "2026-12-06",
+   "party": "Flokkur fólksins",
+   "platform": "instagram",
+   "count": 1248
+  },
+  {
+   "date": "2026-12-06",
+   "party": "Miðflokkurinn",
+   "platform": "instagram",
+   "count": 3561
+  },
+  {
+   "date": "2026-12-06",
+   "party": "Píratar",
+   "platform": "instagram",
+   "count": 2098
+  },
+  {
+   "date": "2026-12-06",
+   "party": "Samfylkingin",
+   "platform": "instagram",
+   "count": 5145
+  },
+  {
+   "date": "2026-12-06",
+   "party": "Sósíalistaflokkurinn",
+   "platform": "instagram",
+   "count": 1192
+  },
+  {
+   "date": "2026-12-06",
+   "party": "Vinstri græn",
+   "platform": "instagram",
+   "count": 1762
+  },
+  {
+   "date": "2026-12-06",
+   "party": "Viðreisn",
+   "platform": "instagram",
+   "count": 4522
+  }
+ ],
+ "last_attempt": "2026-12-06"
 }
