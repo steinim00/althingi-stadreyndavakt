@@ -71,7 +71,7 @@
    "date": "2026-12-06",
    "party": "Pawel Bartoszek",
    "platform": "instagram",
-   "count": 973
+   "count": 972
   },
   {
    "date": "2026-12-06",
@@ -83,13 +83,19 @@
    "date": "2026-12-06",
    "party": "Samfylkingin",
    "platform": "instagram",
-   "count": 5145
+   "count": 5144
   },
   {
    "date": "2026-12-06",
    "party": "Sjálfstæðisflokkur",
    "platform": "instagram",
    "count": 7190
+  },
+  {
+   "date": "2026-12-06",
+   "party": "Snorri Másson",
+   "platform": "instagram",
+   "count": 13493
   },
   {
    "date": "2026-12-06",
@@ -113,22 +119,22 @@
    "date": "2026-12-06",
    "party": "Þorbjörg Sigríður Gunnlaugsdóttir",
    "platform": "instagram",
-   "count": 4404
+   "count": 4403
   },
   {
    "date": "2026-12-06",
    "party": "Þorgerður Katrín Gunnarsdóttir",
    "platform": "instagram",
-   "count": 19287
+   "count": 19286
   }
  ],
- "last_attempt": null,
+ "last_attempt": "2026-12-06",
  "activity": {
   "Samfylkingin": {
    "date": "2026-12-06",
    "days": 30,
    "posts": 8,
-   "likes": 53.0,
+   "likes": 53.1,
    "comments": 2.1,
    "videos": 4
   },
@@ -216,9 +222,17 @@
    "date": "2026-12-06",
    "days": 30,
    "posts": 13,
-   "likes": 199.3,
+   "likes": 199.7,
    "comments": 3.2,
    "videos": 4
+  },
+  "Snorri Másson": {
+   "date": "2026-12-06",
+   "days": 30,
+   "posts": 6,
+   "likes": 363.2,
+   "comments": 3.3,
+   "videos": 2
   }
  }
 }
