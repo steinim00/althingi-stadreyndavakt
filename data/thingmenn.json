@@ -1,383 +1,446 @@
 {
- "_athugasemd": "Þingmenn á 158. þingi (af althingi.is/thingmenn/althingismenn). Settu Instagram-notendanafn í 'instagram' (Business- eða Creator-aðgangur).",
+ "_athugasemd": "Þingmenn á 158. þingi (af althingi.is/thingmenn/althingismenn). Settu Instagram-notendanafn í 'instagram' (Business- eða Creator-aðgangur). 'facebook' er geymt en ekki sótt enn (vantar FB_TOKEN og heimildir).",
  "mps": [
   {
    "name": "Alma D. Möller",
    "abbr": "AMöll",
    "party": "Samfylkingin",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Arna Lára Jónsdóttir",
    "abbr": "ArnaJ",
    "party": "Samfylkingin",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Árni Helgason",
    "abbr": "ÁrnH",
    "party": "Sjálfstæðisflokkur",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Ása Berglind Hjálmarsdóttir",
    "abbr": "ÁBH",
    "party": "Samfylkingin",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Ásthildur Lóa Þórsdóttir",
    "abbr": "ÁLÞ",
    "party": "Flokkur fólksins",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Bergþór Ólason",
    "abbr": "BergÓ",
    "party": "Miðflokkurinn",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Bryndís Haraldsdóttir",
    "abbr": "BHar",
    "party": "Sjálfstæðisflokkur",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Dagbjört Hákonardóttir",
    "abbr": "DagH",
    "party": "Samfylkingin",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Dagur B. Eggertsson",
    "abbr": "DBE",
    "party": "Samfylkingin",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Diljá Mist Einarsdóttir",
    "abbr": "DME",
    "party": "Sjálfstæðisflokkur",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Eiríkur Björn Björgvinsson",
    "abbr": "EBB",
    "party": "Viðreisn",
-   "instagram": "eirikurbj"
+   "instagram": "eirikurbj",
+   "facebook": "eirikurbjorn.bjorgvinsson"
   },
   {
    "name": "Eydís Ásbjörnsdóttir",
    "abbr": "EÁs",
    "party": "Samfylkingin",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Eyjólfur Ármannsson",
    "abbr": "EyjÁ",
    "party": "Flokkur fólksins",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Grímur Grímsson",
    "abbr": "GrímG",
    "party": "Viðreisn",
-   "instagram": "grimur_grimsson"
+   "instagram": "grimur_grimsson",
+   "facebook": "profile.php?id=100079507266945"
   },
   {
    "name": "Guðlaugur Þór Þórðarson",
    "abbr": "GÞÞ",
    "party": "Sjálfstæðisflokkur",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Guðmundur Ingi Kristinsson",
    "abbr": "GIK",
    "party": "Utan þingflokka",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Guðmundur Ari Sigurjónsson",
    "abbr": "GAS",
    "party": "Samfylkingin",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Guðrún Hafsteinsdóttir",
    "abbr": "GHaf",
    "party": "Sjálfstæðisflokkur",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Halla Hrund Logadóttir",
    "abbr": "HHL",
    "party": "Framsóknarflokkur",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Hanna Katrín Friðriksson",
    "abbr": "HKF",
    "party": "Viðreisn",
-   "instagram": "hannakatrinfridriks"
+   "instagram": "hannakatrinfridriks",
+   "facebook": "hannakatrinf"
   },
   {
    "name": "Hildur Sverrisdóttir",
    "abbr": "HildS",
    "party": "Sjálfstæðisflokkur",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Inga Sæland",
    "abbr": "IngS",
    "party": "Flokkur fólksins",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Ingibjörg Davíðsdóttir",
    "abbr": "IngD",
    "party": "Miðflokkurinn",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Ingibjörg Isaksen",
    "abbr": "IIsak",
    "party": "Framsóknarflokkur",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Ingvar Þóroddsson",
    "abbr": "IngÞ",
    "party": "Sjálfstæðisflokkur",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Ingveldur Anna Sigurðardóttir",
    "abbr": "IAS",
    "party": "Sjálfstæðisflokkur",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Jens Garðar Helgason",
    "abbr": "JGH",
    "party": "Sjálfstæðisflokkur",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Jóhann Páll Jóhannsson",
    "abbr": "JPJ",
    "party": "Samfylkingin",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Jón Gnarr",
    "abbr": "JGnarr",
    "party": "Utan þingflokka",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Jón Gunnarsson",
    "abbr": "JGunn",
    "party": "Sjálfstæðisflokkur",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Jón Pétur Zimsen",
    "abbr": "JPZ",
    "party": "Sjálfstæðisflokkur",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Jónína Björk Óskarsdóttir",
    "abbr": "JBÓ",
    "party": "Flokkur fólksins",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Karl Gauti Hjaltason",
    "abbr": "KGH",
    "party": "Miðflokkurinn",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Kolbrún Áslaugar Baldursdóttir",
    "abbr": "KÁB",
    "party": "Flokkur fólksins",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Kristján Þórður Snæbjarnarson",
    "abbr": "KÞS",
    "party": "Samfylkingin",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Kristrún Frostadóttir",
    "abbr": "KFrost",
    "party": "Samfylkingin",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Lilja Rafney Magnúsdóttir",
    "abbr": "LRM",
    "party": "Flokkur fólksins",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Logi Einarsson",
    "abbr": "LE",
    "party": "Samfylkingin",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "María Rut Kristinsdóttir",
    "abbr": "MRK",
    "party": "Viðreisn",
-   "instagram": "mariarut"
+   "instagram": "mariarut",
+   "facebook": "mariarutkristinsdottir"
   },
   {
    "name": "Nanna Margrét Gunnlaugsdóttir",
    "abbr": "NMG",
    "party": "Miðflokkurinn",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Njáll Trausti Friðbertsson",
    "abbr": "NTF",
    "party": "Sjálfstæðisflokkur",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Ólafur Adolfsson",
    "abbr": "ÓA",
    "party": "Sjálfstæðisflokkur",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Pawel Bartoszek",
    "abbr": "PawB",
    "party": "Viðreisn",
-   "instagram": "pawel.bartoszek"
+   "instagram": "pawel.bartoszek",
+   "facebook": "pawel.bartoszek1"
   },
   {
    "name": "Ragna Sigurðardóttir",
    "abbr": "RagnaS",
    "party": "Samfylkingin",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Ragnar Þór Ingólfsson",
    "abbr": "RÞI",
    "party": "Flokkur fólksins",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Rósa Guðbjartsdóttir",
    "abbr": "RGuðb",
    "party": "Sjálfstæðisflokkur",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Sandra Sigurðardóttir",
    "abbr": "SandrS",
    "party": "Viðreisn",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Sigmar Guðmundsson",
    "abbr": "SGuðm",
    "party": "Viðreisn",
-   "instagram": "sigmarg"
+   "instagram": "sigmarg",
+   "facebook": "sigmarg"
   },
   {
    "name": "Sigmundur Davíð Gunnlaugsson",
    "abbr": "SDG",
    "party": "Miðflokkurinn",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Sigmundur Ernir Rúnarsson",
    "abbr": "SER",
    "party": "Samfylkingin",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Sigríður Á. Andersen",
    "abbr": "SÁA",
    "party": "Miðflokkurinn",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Sigurður Örn Hilmarsson",
    "abbr": "SÖH",
    "party": "Sjálfstæðisflokkur",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Sigurður Ingi Jóhannsson",
    "abbr": "SIJ",
    "party": "Framsóknarflokkur",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Sigurður Helgi Pálmason",
    "abbr": "SHP",
    "party": "Flokkur fólksins",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Sigurjón Þórðarson",
    "abbr": "SigurjÞ",
    "party": "Flokkur fólksins",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Snorri Másson",
    "abbr": "SMás",
    "party": "Miðflokkurinn",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Stefán Vagn Stefánsson",
    "abbr": "SVS",
    "party": "Framsóknarflokkur",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Víðir Reynisson",
    "abbr": "VíðR",
    "party": "Samfylkingin",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Þorbjörg Sigríður Gunnlaugsdóttir",
    "abbr": "ÞorbG",
    "party": "Viðreisn",
-   "instagram": "thorbjorg.gunnlaugs"
+   "instagram": "thorbjorg.gunnlaugs",
+   "facebook": "thorbjorggunnlaugs"
   },
   {
    "name": "Þorgerður Katrín Gunnarsdóttir",
    "abbr": "ÞKG",
    "party": "Viðreisn",
-   "instagram": "thorgerdurk"
+   "instagram": "thorgerdurk",
+   "facebook": "thorgerdurkatrin"
   },
   {
    "name": "Þorgrímur Sigmundsson",
    "abbr": "ÞorgS",
    "party": "Miðflokkurinn",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Þórarinn Ingi Pétursson",
    "abbr": "ÞórP",
    "party": "Framsóknarflokkur",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   },
   {
    "name": "Þórunn Sveinbjarnardóttir",
    "abbr": "ÞSv",
    "party": "Samfylkingin",
-   "instagram": ""
+   "instagram": "",
+   "facebook": ""
   }
  ]
 }
