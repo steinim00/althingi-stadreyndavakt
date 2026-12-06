@@ -27,7 +27,7 @@ def test_social_update_once_per_day(monkeypatch=None):
     d = json.loads((tmp / "data" / "social.json").read_text("utf-8"))
     assert {(h["platform"], h["count"]) for h in d["history"]} == {("instagram", 500), ("facebook", 12876)}
     html = fylgjendur._social(tmp)
-    assert "<b>500</b>" in html and "12.876" not in html and "TikTok" not in html and "Samtals" not in html
+    assert ">500<" in html and "12.876" not in html and "TikTok" not in html and "Samtals" not in html
 
 
 if __name__ == "__main__":
@@ -71,7 +71,7 @@ def test_activity_collected_and_rendered(monkeypatch):
     a = json.loads((tmp / "data" / "social.json").read_text())["activity"]["Samfylkingin"]
     assert (a["posts"], a["likes"], a["comments"], a["videos"]) == (2, 15.0, 3.0, 1)
     html = fylgjendur.page(tmp)
-    assert "Virkni á Instagram" in html and "18,0 %" in html
+    assert "Áhorf á Reels" in html and "18,0 %" in html
 
 
 def test_mps_expand_under_party():
@@ -85,5 +85,5 @@ def test_mps_expand_under_party():
         {"name": "Dagbjört Hákonardóttir", "party": "Samfylkingin", "instagram": "x"},
         {"name": "Alma D. Möller", "party": "Samfylkingin", "instagram": ""}]}))
     html = fylgjendur.page(tmp)
-    assert 'class="fy-party"' in html and "Dagbjört Hákonardóttir" in html
+    assert 'fy-prow fy-party' in html and "Dagbjört Hákonardóttir" in html
     assert "1 af 2 þingmönnum" in html and "Alma D. Möller" not in html
