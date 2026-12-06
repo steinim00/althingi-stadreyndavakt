@@ -51,6 +51,12 @@
  "history": [
   {
    "date": "2026-12-06",
+   "party": "Bryndís Haraldsdóttir",
+   "platform": "instagram",
+   "count": 2050
+  },
+  {
+   "date": "2026-12-06",
    "party": "Flokkur fólksins",
    "platform": "instagram",
    "count": 1248
@@ -146,14 +152,14 @@
    "count": 19286
   }
  ],
- "last_attempt": null,
+ "last_attempt": "2026-12-06",
  "activity": {
   "Samfylkingin": {
    "date": "2026-12-06",
    "days": 30,
    "posts": 8,
    "reels": 4,
-   "reel_views": 33254,
+   "reel_views": 33265,
    "likes": 53.1,
    "comments": 2.1,
    "videos": 4
@@ -173,7 +179,7 @@
    "days": 30,
    "posts": 30,
    "reels": 17,
-   "reel_views": 21080,
+   "reel_views": 21081,
    "likes": 64.4,
    "comments": 1.4,
    "videos": 17
@@ -213,7 +219,7 @@
    "days": 30,
    "posts": 40,
    "reels": 19,
-   "reel_views": 13865,
+   "reel_views": 13872,
    "likes": 3.3,
    "comments": 0.1,
    "videos": 19
@@ -303,10 +309,20 @@
    "days": 30,
    "posts": 10,
    "reels": 8,
-   "reel_views": 4670,
-   "likes": 57.2,
+   "reel_views": 4674,
+   "likes": 57.3,
    "comments": 0.8,
    "videos": 8
+  },
+  "Bryndís Haraldsdóttir": {
+   "date": "2026-12-06",
+   "days": 30,
+   "posts": 6,
+   "reels": 6,
+   "reel_views": 3365,
+   "likes": 13.7,
+   "comments": 0.7,
+   "videos": 6
   }
  }
 }
