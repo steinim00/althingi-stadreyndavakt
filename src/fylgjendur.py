@@ -19,6 +19,20 @@ def pretty(iso: str) -> str:
     return f"{d.day}. {MONTHS[d.month - 1]} {d.year}"
 
 
+# Merki flokka eru þau sömu og á öðrum flipum (docs/flokkar/); vantar merki sést bara nafnið.
+LOGO = {"Samfylkingin": "samfylkingin", "Viðreisn": "vidreisn", "Flokkur fólksins": "flokkur-folksins",
+        "Sjálfstæðisflokkur": "sjalfstaedisflokkurinn", "Framsóknarflokkur": "framsoknarflokkurinn",
+        "Miðflokkurinn": "midflokkurinn"}
+
+
+def _name(root: Path, n: str) -> str:
+    slug = LOGO.get(n)
+    img = ""
+    if slug and (root / "docs" / "flokkar" / f"{slug}.png").exists():
+        img = f'<img class="fy-logo" src="flokkar/{slug}.png" alt="" loading="lazy">'
+    return f'<span class="fy-name">{img}<span>{E(n)}</span></span>'
+
+
 def _social(root: Path) -> str:
     p = root / "data" / "social.json"
     d = json.loads(p.read_text("utf-8")) if p.exists() else {"parties": [], "history": [], "tiktok": {}}
@@ -45,7 +59,7 @@ def _social(root: Path) -> str:
             return '<td class="r">—</td>'
         t = f' title="{pretty(x[1])}"' if x[1] else ""
         return f'<td class="r"{t}>{thousands(x[0])}</td>'
-    body = "".join(f'<tr><td>{E(n)}</td>' + "".join(cell(v[pl]) for pl, _ in PLATFORMS)
+    body = "".join(f'<tr><td>{_name(root, n)}</td>' + "".join(cell(v[pl]) for pl, _ in PLATFORMS)
                    + f'<td class="r"><b>{thousands(t) if t else "—"}</b></td></tr>' for n, v, t in rows)
     head = "".join(f'<th class="r">{lbl}</th>' for _, lbl in PLATFORMS)
     return (f'<div class="tablewrap"><table><thead><tr><th>Flokkur</th>{head}<th class="r">Samtals</th></tr></thead>'

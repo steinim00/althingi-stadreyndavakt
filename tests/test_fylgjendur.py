@@ -6,7 +6,10 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 
 def test_page_renders_without_numbers():
-    html = fylgjendur.page(ROOT)
+    tmp = pathlib.Path(tempfile.mkdtemp())
+    (tmp / "data").mkdir()
+    (tmp / "data" / "social.json").write_text(json.dumps({"parties": [{"name": "Samfylkingin"}], "history": [], "tiktok": {}}))
+    html = fylgjendur.page(tmp)
     assert "Engar tölur hafa verið skráðar" in html and "Fylgjendur á samfélagsmiðlum" in html
 
 
@@ -31,3 +34,16 @@ if __name__ == "__main__":
     test_page_renders_without_numbers()
     test_social_update_once_per_day()
     print("ok")
+
+
+def test_logo_shown_when_file_exists():
+    tmp = pathlib.Path(tempfile.mkdtemp())
+    (tmp / "data").mkdir()
+    (tmp / "docs" / "flokkar").mkdir(parents=True)
+    (tmp / "docs" / "flokkar" / "samfylkingin.png").write_bytes(b"x")
+    (tmp / "data" / "social.json").write_text(json.dumps({
+        "parties": [{"name": "Samfylkingin"}, {"name": "Píratar"}],
+        "history": [{"date": "2026-12-06", "party": "Samfylkingin", "platform": "instagram", "count": 5},
+                    {"date": "2026-12-06", "party": "Píratar", "platform": "instagram", "count": 3}], "tiktok": {}}))
+    html = fylgjendur.page(tmp)
+    assert html.count('class="fy-logo"') == 1 and 'flokkar/samfylkingin.png' in html
