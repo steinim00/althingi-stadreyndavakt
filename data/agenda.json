@@ -1,31 +1,81 @@
 {
  "lthing": "158",
- "fundur": "47",
- "name": "47. fundur",
- "date": "04.12.2026",
+ "fundur": "48",
+ "name": "48. fundur",
+ "date": "08.12.2026",
  "time": "13:30",
- "started": true,
+ "started": false,
  "ended": false,
  "items": [
   {
    "nr": "1",
-   "title": "Störf þingsins",
+   "title": "Minnst látins fyrrverandi alþingismanns, Guðmundar G. Þórarinssonar",
    "topic": "",
-   "kind": "störf þingsins",
+   "kind": "minning",
    "stage": "",
    "who": "",
    "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/bferill/?ltg=158&mnr=273"
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/bferill/?ltg=158&mnr=288"
   },
   {
    "nr": "2",
-   "title": "Evrópska efnahagssvæðið",
-   "topic": "bókun 35",
-   "kind": "Frumvarp til laga",
-   "stage": "framhald 2. umræðu",
+   "title": "óundirbúinn fyrirspurnatími",
+   "topic": "",
+   "kind": "óundirbúinn fyrirspurnatími",
+   "stage": "",
    "who": "",
    "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=134"
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/bferill/?ltg=158&mnr=281"
+  },
+  {
+   "nr": "3",
+   "title": "breyting á ýmsum lögum vegna fjárlaga 2027",
+   "topic": "",
+   "kind": "Frumvarp til laga",
+   "stage": "2. umræða",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=2"
+  },
+  {
+   "nr": "4",
+   "title": "raforkulög",
+   "topic": "frestun gildistöku",
+   "kind": "Frumvarp til laga",
+   "stage": "2. umræða",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=348"
+  },
+  {
+   "nr": "5",
+   "title": "varnir gegn snjóflóðum og skriðuföllum o.fl.",
+   "topic": "markmið, nýting eigna, framkvæmdaumsjón",
+   "kind": "Frumvarp til laga",
+   "stage": "2. umræða",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=4"
+  },
+  {
+   "nr": "6",
+   "title": "almannatryggingar",
+   "topic": "eingreiðsla og orlofs- og desemberuppbót",
+   "kind": "Frumvarp til laga",
+   "stage": "2. umræða",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=205"
+  },
+  {
+   "nr": "7",
+   "title": "Stofnun atvinnuveganna og hollustuhættir og mengunarvarnir",
+   "topic": "leiðrétting",
+   "kind": "Frumvarp til laga",
+   "stage": "1. umræða",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=396"
   }
  ]
 }
