@@ -34,15 +34,14 @@ def _name(root: Path, n: str) -> str:
 
 
 def _mps(root: Path, latest: dict) -> dict:
-    """Allir þingmenn eftir þingflokki: {flokkur: [nöfn]}; þeir með tölu fyrst."""
+    """Þingmenn með Instagram-tölu eftir þingflokki: {flokkur: [nöfn]}."""
     p = root / "data" / "thingmenn.json"
     if not p.exists():
         return {}
     out: dict = {}
     for mp in json.loads(p.read_text("utf-8")).get("mps", []):
-        out.setdefault(mp["party"], []).append(mp["name"])
-    for k in out:
-        out[k].sort(key=lambda n: (not latest.get((n, "instagram")), n))
+        if latest.get((mp["name"], "instagram")):
+            out.setdefault(mp["party"], []).append(mp["name"])
     return out
 
 

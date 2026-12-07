@@ -86,4 +86,28 @@ def test_mps_expand_under_party():
         {"name": "Alma D. Möller", "party": "Samfylkingin", "instagram": ""}]}))
     html = fylgjendur.page(tmp)
     assert 'fy-prow fy-party' in html and "Dagbjört Hákonardóttir" in html
-    assert "Alma D. Möller" in html and "þingmönnum með skráðan" not in html and "Smelltu á" not in html
+    assert "Alma D. Möller" not in html and "Dagbjört Hákonardóttir" in html and "Smelltu á" not in html
+
+
+def test_rate_limit_keeps_old_numbers_and_retries():
+    import io, urllib.error
+    tmp = pathlib.Path(tempfile.mkdtemp())
+    (tmp / "data").mkdir()
+    old = {"date": "2026-12-06", "party": "Samfylkingin", "platform": "instagram", "count": 5000}
+    mp = {"date": "2026-12-06", "party": "Anna", "platform": "instagram", "count": 900}
+    (tmp / "data" / "social.json").write_text(json.dumps({
+        "parties": [{"name": "Samfylkingin", "instagram": "x"}], "history": [old, mp], "last_attempt": None}))
+    (tmp / "data" / "thingmenn.json").write_text(json.dumps({"mps": [{"name": "Anna", "party": "Samfylkingin", "instagram": "a"}]}))
+    social._get = social.__dict__["_get"]  # upprunalega fallið
+    import importlib; importlib.reload(social)
+    def boom(url, timeout=30):
+        raise urllib.error.HTTPError(url, 403, "x", {}, io.BytesIO(b'{"error":{"message":"limit","code":4,"type":"OAuthException"}}'))
+    orig = social.urllib.request.urlopen
+    social.urllib.request.urlopen = boom
+    try:
+        assert social.update(tmp, {"IG_USER_ID": "1", "IG_TOKEN": "t"}, "2026-12-06")
+    finally:
+        social.urllib.request.urlopen = orig
+    d = json.loads((tmp / "data" / "social.json").read_text())
+    assert {h["party"] for h in d["history"]} == {"Samfylkingin", "Anna"}   # ekkert þurrkað
+    assert d["last_attempt"] is None                                          # reynt aftur næst

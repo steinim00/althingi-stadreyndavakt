@@ -51,6 +51,12 @@
  "history": [
   {
    "date": "2026-12-06",
+   "party": "Bryndís Haraldsdóttir",
+   "platform": "instagram",
+   "count": 2050
+  },
+  {
+   "date": "2026-12-06",
    "party": "Flokkur fólksins",
    "platform": "instagram",
    "count": 1247
@@ -63,9 +69,33 @@
   },
   {
    "date": "2026-12-06",
+   "party": "Guðlaugur Þór Þórðarson",
+   "platform": "instagram",
+   "count": 7825
+  },
+  {
+   "date": "2026-12-06",
+   "party": "Guðrún Hafsteinsdóttir",
+   "platform": "instagram",
+   "count": 4175
+  },
+  {
+   "date": "2026-12-06",
+   "party": "Ingveldur Anna Sigurðardóttir",
+   "platform": "instagram",
+   "count": 3439
+  },
+  {
+   "date": "2026-12-06",
    "party": "Miðflokkurinn",
    "platform": "instagram",
    "count": 3562
+  },
+  {
+   "date": "2026-12-06",
+   "party": "Pawel Bartoszek",
+   "platform": "instagram",
+   "count": 972
   },
   {
    "date": "2026-12-06",
@@ -81,9 +111,21 @@
   },
   {
    "date": "2026-12-06",
+   "party": "Sigmundur Davíð Gunnlaugsson",
+   "platform": "instagram",
+   "count": 2666
+  },
+  {
+   "date": "2026-12-06",
    "party": "Sjálfstæðisflokkur",
    "platform": "instagram",
    "count": 7190
+  },
+  {
+   "date": "2026-12-06",
+   "party": "Snorri Másson",
+   "platform": "instagram",
+   "count": 13493
   },
   {
    "date": "2026-12-06",
@@ -102,9 +144,21 @@
    "party": "Viðreisn",
    "platform": "instagram",
    "count": 4522
+  },
+  {
+   "date": "2026-12-06",
+   "party": "Þorbjörg Sigríður Gunnlaugsdóttir",
+   "platform": "instagram",
+   "count": 4402
+  },
+  {
+   "date": "2026-12-06",
+   "party": "Þorgerður Katrín Gunnarsdóttir",
+   "platform": "instagram",
+   "count": 19286
   }
  ],
- "last_attempt": "2026-12-06",
+ "last_attempt": null,
  "activity": {
   "Samfylkingin": {
    "date": "2026-12-06",
