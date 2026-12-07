@@ -34,18 +34,16 @@ def _name(root: Path, n: str) -> str:
 
 
 def _mps(root: Path, latest: dict) -> dict:
-    """Þingmenn eftir þingflokki: {flokkur: {rows: [nafn], with, total}} (aðeins þeir með tölu)."""
+    """Allir þingmenn eftir þingflokki: {flokkur: [nöfn]}; þeir með tölu fyrst."""
     p = root / "data" / "thingmenn.json"
     if not p.exists():
         return {}
     out: dict = {}
     for mp in json.loads(p.read_text("utf-8")).get("mps", []):
-        o = out.setdefault(mp["party"], {"rows": [], "with": 0, "total": 0})
-        o["total"] += 1
-        if latest.get((mp["name"], "instagram")):
-            o["rows"].append(mp["name"])
-            o["with"] += 1
-    return {k: v for k, v in out.items() if v["with"]}
+        out.setdefault(mp["party"], []).append(mp["name"])
+    for k in out:
+        out[k].sort(key=lambda n: (not latest.get((n, "instagram")), n))
+    return out
 
 
 def _cols(f, a):
@@ -119,25 +117,19 @@ def _social(root: Path) -> str:
         arrow = f'<span class="fy-arrow" aria-hidden="true">{"▸" if m else ""}</span>'
         body += f'<tr class="fy-prow{tog}" data-p="{E(n)}">{tds(n, arrow + _name(root, n))}</tr>'
         if m:
-            for mp in m["rows"]:
+            for mp in m:
                 body += f'<tr class="fy-mp" data-of="{E(n)}" hidden>{tds(mp, E(mp))}</tr>'
-            body += (f'<tr class="fy-mp fy-mpnote" data-of="{E(n)}" hidden><td colspan="{len(COLS) + 1}">'
-                     f'{m["with"]} af {m["total"]} þingmönnum með skráðan Instagram-aðgang</td></tr>')
     head = ('<th aria-sort="none"><button type="button" class="fy-sort">Flokkur <span class="fy-dir"></span></button></th>'
             + "".join(f'<th class="r" aria-sort="none"><button type="button" class="fy-sort">{c} <span class="fy-dir"></span></button></th>'
                       for c in COLS))
     when = max([a["date"] for a in act.values() if a.get("date")] or [""])
-    upd = f" Virkni síðustu 30 daga, uppfært {pretty(when)}." if when else ""
+    upd = f'<p class="fy-note">Uppfært {pretty(when)}.</p>' if when else ""
     return (f'<div class="tablewrap"><table id="fy-tbl"><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>'
-            '<p class="fy-note">Smelltu á dálkahaus til að raða (aftur til að snúa við) og á flokk til að sjá þingmenn hans. '
-            'Þátttaka = meðaltal líkara og athugasemda á færslu sem hlutfall af fylgjendum. '
-            'Færslur þar sem fjöldi líkara er falinn eru ekki teknar með í meðaltalið, og Reels eru talin með í færslufjölda. '
-            f'— þýðir að tala vantar.{upd}</p>{SORT_JS}')
+            f'{upd}{SORT_JS}')
 
 
 def page(root: Path) -> str:
     return (
         '<div class="uq-title"><h1 class="page-h">Fylgjendur á Instagram</h1></div>\n'
-        f'<section class="card fy-card"><h3>Fylgjendur og virkni á Instagram</h3>{_social(root)}</section>\n'
-        '<p class="fy-note fy-src">Tölur koma úr Instagram Graph API (Business Discovery) og uppfærast daglega.</p>'
+        f'<section class="card fy-card">{_social(root)}</section>\n'
     )

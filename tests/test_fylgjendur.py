@@ -86,4 +86,4 @@ def test_mps_expand_under_party():
         {"name": "Alma D. Möller", "party": "Samfylkingin", "instagram": ""}]}))
     html = fylgjendur.page(tmp)
     assert 'fy-prow fy-party' in html and "Dagbjört Hákonardóttir" in html
-    assert "1 af 2 þingmönnum" in html and "Alma D. Möller" not in html
+    assert "Alma D. Möller" in html and "þingmönnum með skráðan" not in html and "Smelltu á" not in html
