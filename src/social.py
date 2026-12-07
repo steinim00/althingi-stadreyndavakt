@@ -107,35 +107,42 @@ def facebook(page: str, env) -> int | None:
 
 
 def _deepdive(root: Path, env) -> None:
-    """Einskiptis greining: allar færslur eins aðgangs frá ákveðinni dagsetningu (data/deepdive_request.json)."""
+    """Einskiptis greining: allar færslur aðganga frá ákveðinni dagsetningu (data/deepdive_request.json)."""
     req = root / "data" / "deepdive_request.json"
     if not req.exists():
         return
     r = json.loads(req.read_text("utf-8"))
     uid, tok = env.get("IG_USER_ID"), env.get("IG_TOKEN")
     cutoff = datetime.fromisoformat(r["since"]).replace(tzinfo=timezone.utc)
-    posts, after, followers = [], None, None
-    for _ in range(30):
-        m = "media.limit(50)" + (f".after({after})" if after else "")
-        d = _get(uid, {"fields": f"business_discovery.username({r['instagram']}){{followers_count,{m}"
-                                 "{timestamp,like_count,comments_count,media_product_type,media_type,permalink}}",
-                       "access_token": tok})
-        if d is None:
-            print("deepdive mistókst", file=sys.stderr)
-            return
-        bd = d.get("business_discovery") or {}
-        followers = bd.get("followers_count", followers)
-        media = bd.get("media") or {}
-        page = media.get("data") or []
-        posts += page
-        after = ((media.get("paging") or {}).get("cursors") or {}).get("after")
-        stamps = [t for t in (_ts(x.get("timestamp")) for x in page) if t]
-        if not page or not after or (stamps and min(stamps) < cutoff):
-            break
-    posts = [x for x in posts if (t := _ts(x.get("timestamp"))) and t >= cutoff]
-    out = root / "data" / "deepdive.json"
-    out.write_text(json.dumps({"instagram": r["instagram"], "since": r["since"], "followers": followers,
-                               "posts": posts}, ensure_ascii=False, indent=1), "utf-8")
+    for handle in r.get("instagram") if isinstance(r.get("instagram"), list) else [r["instagram"]]:
+        posts, after, followers, ok = [], None, None, True
+        for _ in range(30):
+            if LIMITED["hit"]:
+                ok = False
+                break
+            m = "media.limit(50)" + (f".after({after})" if after else "")
+            d = _get(uid, {"fields": f"business_discovery.username({handle}){{followers_count,{m}"
+                                     "{timestamp,like_count,comments_count,media_product_type,media_type,permalink}}",
+                           "access_token": tok})
+            if d is None:
+                print(f"deepdive mistókst: {handle}", file=sys.stderr)
+                ok = False
+                break
+            bd = d.get("business_discovery") or {}
+            followers = bd.get("followers_count", followers)
+            media = bd.get("media") or {}
+            page = media.get("data") or []
+            posts += page
+            after = ((media.get("paging") or {}).get("cursors") or {}).get("after")
+            stamps = [t for t in (_ts(x.get("timestamp")) for x in page) if t]
+            if not page or not after or (stamps and min(stamps) < cutoff):
+                break
+        if not ok:
+            continue
+        posts = [x for x in posts if (t := _ts(x.get("timestamp"))) and t >= cutoff]
+        (root / "data" / f"deepdive_{handle}.json").write_text(json.dumps(
+            {"instagram": handle, "since": r["since"], "followers": followers, "posts": posts},
+            ensure_ascii=False, indent=1), "utf-8")
     req.unlink()
 
 
