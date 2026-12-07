@@ -165,12 +165,6 @@
   },
   {
    "date": "2026-12-07",
-   "party": "Bónus",
-   "platform": "instagram",
-   "count": 15659
-  },
-  {
-   "date": "2026-12-07",
    "party": "Flokkur fólksins",
    "platform": "instagram",
    "count": 1247
@@ -204,12 +198,6 @@
    "party": "Kristrún Frostadóttir",
    "platform": "instagram",
    "count": 236638
-  },
-  {
-   "date": "2026-12-07",
-   "party": "Krónan",
-   "platform": "instagram",
-   "count": 13169
   },
   {
    "date": "2026-12-07",
@@ -252,12 +240,6 @@
    "party": "Snorri Másson",
    "platform": "instagram",
    "count": 13494
-  },
-  {
-   "date": "2026-12-07",
-   "party": "Sunneva Einars",
-   "platform": "instagram",
-   "count": 81664
   },
   {
    "date": "2026-12-07",
@@ -500,53 +482,6 @@
    "likes": 9466.0,
    "comments": 448.7,
    "videos": 0
-  },
-  "Bónus": {
-   "date": "2026-12-07",
-   "days": 30,
-   "followers": 15659,
-   "posts": 28,
-   "reels": 9,
-   "reel_views": 29852,
-   "likes": 64.1,
-   "comments": 0.6,
-   "videos": 9
-  },
-  "Krónan": {
-   "date": "2026-12-07",
-   "days": 30,
-   "followers": 13169,
-   "posts": 27,
-   "reels": 17,
-   "reel_views": 21895,
-   "likes": 45.0,
-   "comments": 7.5,
-   "videos": 17
-  },
-  "Sunneva Einars": {
-   "date": "2026-12-07",
-   "days": 30,
-   "followers": 81664,
-   "posts": 24,
-   "reels": 13,
-   "reel_views": 274774,
-   "likes": 20679.4,
-   "comments": 32.0,
-   "videos": 13
   }
- },
- "extras": [
-  {
-   "name": "Bónus",
-   "instagram": "bonus.is"
-  },
-  {
-   "name": "Krónan",
-   "instagram": "kronan.is"
-  },
-  {
-   "name": "Sunneva Einars",
-   "instagram": "sunnevaeinarss"
-  }
- ]
+ }
 }
