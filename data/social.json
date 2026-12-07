@@ -272,7 +272,7 @@
    "count": 19285
   }
  ],
- "last_attempt": "2026-12-07",
+ "last_attempt": null,
  "activity": {
   "Samfylkingin": {
    "date": "2026-12-07",
@@ -483,5 +483,19 @@
    "comments": 448.7,
    "videos": 0
   }
- }
+ },
+ "extras": [
+  {
+   "name": "Bónus",
+   "instagram": "bonus.is"
+  },
+  {
+   "name": "Krónan",
+   "instagram": "kronan.is"
+  },
+  {
+   "name": "Sunneva Einars",
+   "instagram": "sunnevaeinarss"
+  }
+ ]
 }

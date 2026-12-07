@@ -146,6 +146,8 @@ def update(root: Path, env=os.environ, today: str | None = None) -> bool:
     if mp_path.exists():  # þingmenn með skráðan Instagram-aðgang (Business/Creator)
         for mp in json.loads(mp_path.read_text("utf-8")).get("mps", []):
             ig(mp["name"], mp.get("instagram"))
+    for e in d.get("extras", []):  # aðgangar til samanburðar, ekki sýndir í töflunni
+        ig(e["name"], e.get("instagram"))
     d["history"] = sorted(hist.values(), key=lambda h: (h["date"], h["party"], h["platform"]))
     if LIMITED["hit"]:
         print("Meta takmarkaði fyrirspurnir; reyni aftur í næstu keyrslu.", file=sys.stderr)
