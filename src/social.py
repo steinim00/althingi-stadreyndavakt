@@ -122,7 +122,7 @@ def _deepdive(root: Path, env) -> None:
                 break
             m = "media.limit(50)" + (f".after({after})" if after else "")
             d = _get(uid, {"fields": f"business_discovery.username({handle}){{followers_count,{m}"
-                                     "{timestamp,like_count,comments_count,media_product_type,media_type,permalink}}",
+                                     "{timestamp,like_count,comments_count,media_product_type,media_type,permalink,caption}}",
                            "access_token": tok})
             if d is None:
                 print(f"deepdive mistókst: {handle}", file=sys.stderr)
