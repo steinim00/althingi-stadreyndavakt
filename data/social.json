@@ -165,6 +165,12 @@
   },
   {
    "date": "2026-12-07",
+   "party": "Bónus",
+   "platform": "instagram",
+   "count": 15659
+  },
+  {
+   "date": "2026-12-07",
    "party": "Flokkur fólksins",
    "platform": "instagram",
    "count": 1247
@@ -198,6 +204,12 @@
    "party": "Kristrún Frostadóttir",
    "platform": "instagram",
    "count": 236638
+  },
+  {
+   "date": "2026-12-07",
+   "party": "Krónan",
+   "platform": "instagram",
+   "count": 13169
   },
   {
    "date": "2026-12-07",
@@ -243,6 +255,12 @@
   },
   {
    "date": "2026-12-07",
+   "party": "Sunneva Einars",
+   "platform": "instagram",
+   "count": 81664
+  },
+  {
+   "date": "2026-12-07",
    "party": "Sósíalistaflokkurinn",
    "platform": "instagram",
    "count": 1192
@@ -272,7 +290,7 @@
    "count": 19285
   }
  ],
- "last_attempt": null,
+ "last_attempt": "2026-12-07",
  "activity": {
   "Samfylkingin": {
    "date": "2026-12-07",
@@ -280,7 +298,7 @@
    "followers": 5143,
    "posts": 8,
    "reels": 4,
-   "reel_views": 33993,
+   "reel_views": 34004,
    "likes": 53.2,
    "comments": 2.1,
    "videos": 4
@@ -302,7 +320,7 @@
    "followers": 3562,
    "posts": 29,
    "reels": 16,
-   "reel_views": 22058,
+   "reel_views": 22059,
    "likes": 65.3,
    "comments": 1.3,
    "videos": 16
@@ -346,7 +364,7 @@
    "followers": 1247,
    "posts": 37,
    "reels": 18,
-   "reel_views": 12562,
+   "reel_views": 12566,
    "likes": 3.5,
    "comments": 0.2,
    "videos": 18
@@ -401,7 +419,7 @@
    "followers": 19285,
    "posts": 13,
    "reels": 4,
-   "reel_views": 28986,
+   "reel_views": 28988,
    "likes": 200.6,
    "comments": 3.2,
    "videos": 4
@@ -445,8 +463,8 @@
    "followers": 3439,
    "posts": 10,
    "reels": 8,
-   "reel_views": 4772,
-   "likes": 58.7,
+   "reel_views": 4773,
+   "likes": 58.8,
    "comments": 0.8,
    "videos": 8
   },
@@ -456,7 +474,7 @@
    "followers": 2050,
    "posts": 6,
    "reels": 6,
-   "reel_views": 3371,
+   "reel_views": 3372,
    "likes": 13.7,
    "comments": 0.7,
    "videos": 6
@@ -479,9 +497,42 @@
    "posts": 3,
    "reels": 0,
    "reel_views": null,
-   "likes": 9465.7,
+   "likes": 9466.0,
    "comments": 448.7,
    "videos": 0
+  },
+  "Bónus": {
+   "date": "2026-12-07",
+   "days": 30,
+   "followers": 15659,
+   "posts": 28,
+   "reels": 9,
+   "reel_views": 29852,
+   "likes": 64.1,
+   "comments": 0.6,
+   "videos": 9
+  },
+  "Krónan": {
+   "date": "2026-12-07",
+   "days": 30,
+   "followers": 13169,
+   "posts": 27,
+   "reels": 17,
+   "reel_views": 21895,
+   "likes": 45.0,
+   "comments": 7.5,
+   "videos": 17
+  },
+  "Sunneva Einars": {
+   "date": "2026-12-07",
+   "days": 30,
+   "followers": 81664,
+   "posts": 24,
+   "reels": 13,
+   "reel_views": 274774,
+   "likes": 20679.4,
+   "comments": 32.0,
+   "videos": 13
   }
  },
  "extras": [
