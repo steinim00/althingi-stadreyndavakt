@@ -15,7 +15,7 @@ from pathlib import Path
 GRAPH = "https://graph.facebook.com/" + os.environ.get("GRAPH_VERSION", "v27.0")
 
 
-LIMITED = {"hit": False}  # Meta læsir appinu tímabundið ef of margar fyrirspurnir koma (kóði 4/17/32/613)
+LIMITED = {"hit": False, "bad": False}  # Meta læsir appinu tímabundið ef of margar fyrirspurnir koma (kóði 4/17/32/613)
 
 
 def _get(path: str, params: dict):
@@ -26,6 +26,8 @@ def _get(path: str, params: dict):
     except urllib.error.HTTPError as e:
         body = e.read().decode()
         print(f"Meta HTTP {e.code} fyrir {path}: {body[:200]}", file=sys.stderr)
+        if '"code":110,' in body.replace(" ", ""):  # aðgangur er ekki Business/Creator: ekkert að reyna aftur
+            LIMITED["bad"] = True
         if any(f'"code":{c},' in body.replace(" ", "") for c in (4, 17, 32, 613)):
             LIMITED["hit"] = True
     except Exception as e:  # ein tala sem brotnar má ekki stöðva keyrsluna
@@ -64,7 +66,7 @@ def instagram_activity(username: str, env, today: str, days: int = 30, max_pages
         m = "media.limit(50)" + (f".after({after})" if after else "")
         d = None
         for fl in fields:  # view_count gæti vantað eða verið bannað: reyna einfaldari lista
-            if LIMITED["hit"]:
+            if LIMITED["hit"] or LIMITED["bad"]:
                 return None
             d = _get(uid, {"fields": f"business_discovery.username({username}){{followers_count,{m}{{{fl}}}}}",
                            "access_token": tok})
@@ -121,9 +123,10 @@ def update(root: Path, env=os.environ, today: str | None = None) -> bool:
         """Ein fyrirspurn á aðgang: fylgjendur + virkni. Skilar fylgjendum eða None."""
         if not handle or LIMITED["hit"]:
             return
+        LIMITED["bad"] = False
         a = instagram_activity(handle, env, today)
         n = a.get("followers") if a else None
-        if n is None and not LIMITED["hit"]:
+        if n is None and not LIMITED["hit"] and not LIMITED["bad"]:
             n = instagram(handle, env)
         if a:
             activity[name] = a
