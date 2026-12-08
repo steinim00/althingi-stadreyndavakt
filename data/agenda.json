@@ -4,7 +4,7 @@
  "name": "48. fundur",
  "date": "08.12.2026",
  "time": "13:30",
- "started": false,
+ "started": true,
  "ended": false,
  "items": [
   {
