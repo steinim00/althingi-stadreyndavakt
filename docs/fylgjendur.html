@@ -200,6 +200,11 @@ h2 {
 .facts { font-size: 15px; color: var(--muted); }
 .facts strong { color: var(--ink); }
 
+.more-wrap { text-align: center; margin: 22px 0; }
+.more-btn { font: inherit; font-weight: 600; color: var(--ink); background: var(--surface); border: 1px solid var(--ink); padding: 10px 22px; cursor: pointer; }
+.more-btn:hover { background: var(--ink); color: var(--bg); }
+.card { content-visibility: auto; contain-intrinsic-size: auto 230px; }
+@media (max-width: 560px) { #fy-tbl th:nth-child(n+3), #fy-tbl td:nth-child(n+3) { display: none; } #fy-tbl th { height: auto; vertical-align: bottom; } }
 .tablewrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; }
 table { border-collapse: collapse; width: 100%; font-size: 15px; }
 th, td { text-align: left; padding: 9px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
@@ -281,7 +286,7 @@ footer { margin-top: 44px; font-size: 14px; color: var(--muted); border-top: 1px
 }
 
 /* Forsíðuborð: líklega rangt til vinstri, dagskrá þingsins til hægri */
-.hero { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px; margin-top: 28px; align-items: stretch; }
+.hero { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px; margin-top: 28px; align-items: start; }
 @media (max-width: 860px) { .hero { grid-template-columns: 1fr; } .hero .agenda { display: none !important; } }
 .hero-main, .hero .agenda { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin: 0; }
 .hero .agenda { border-left-width: 1px; display: flex; flex-direction: column; }
@@ -502,6 +507,7 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
 .hidden { display: none; }
 @media (max-width: 560px) {
   .np-nav { gap: 0; justify-content: space-between; letter-spacing: .08em; font-size: 13px; }
+  .np-nav a { padding: 11px 2px 10px; }
   .np-nav i { display: none; }
   .np-strip { font-size: 11.5px; letter-spacing: .04em; }
   .np-strip span:nth-child(2) { display: none; }
@@ -588,6 +594,7 @@ sort(1,-1)})();</script></section>
   var empty = document.getElementById('empty');
   var pbtns = document.querySelectorAll('[data-p]');
   var state = {f: 'all', q: '', p: ''};
+  var allNew = false, moreBtn = document.getElementById('more-new');
 
   function norm(t) { return (t || '').toLowerCase(); }
 
@@ -620,7 +627,8 @@ sort(1,-1)})();</script></section>
     cards.forEach(function (c) {
       var ok = (state.f === 'all' || c.getAttribute('data-s') === state.f)
         && (!state.p || c.getAttribute('data-party') === state.p)
-        && (!needle || (c.getAttribute('data-search') || '').indexOf(needle) !== -1);
+        && (!needle || (c.getAttribute('data-search') || '').indexOf(needle) !== -1)
+        && (allNew || !c.hasAttribute('data-more') || state.f !== 'all' || state.p || needle);
       c.classList.toggle('hidden', !ok);
       if (ok) shown++;
     });
@@ -632,9 +640,11 @@ sort(1,-1)})();</script></section>
     var filtered = state.f !== 'all' || state.p || needle;
     status.textContent = filtered ? 'Sýni ' + shown + ' af ' + cards.length + ' fullyrðingum.' : '';
     empty.classList.toggle('hidden', shown !== 0);
+    if (moreBtn) moreBtn.parentNode.classList.toggle('hidden', allNew || state.f === 'new' || !!state.p || !!needle || (state.f !== 'all'));
     writeHash();
   }
 
+  if (moreBtn) moreBtn.addEventListener('click', function () { allNew = true; apply(); });
   buttons.forEach(function (b) {
     b.addEventListener('click', function () {
       state.f = b.getAttribute('data-f');

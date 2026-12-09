@@ -19,6 +19,7 @@ SECTIONS = [
     ("ok", "Staðfest rétt", "Þessar fullyrðingar stemma við opinberar heimildir.", "Rétt"),
 ]
 E = html.escape
+NEW_VISIBLE = 20  # óyfirfarnar fullyrðingar sem sjást áður en ýtt er á „Sýna fleiri“
 
 
 def _parse(d: str) -> datetime:
@@ -347,13 +348,14 @@ def render(root: Path) -> None:
         if not items:
             continue
         cards.append(_head(status, title, lede))
-        cards += [card(f) for f in items]
+        cards += [card(f).replace("<article", "<article data-more=1", 1) if (status != "wrong" and n >= NEW_VISIBLE) else card(f)
+                  for n, f in enumerate(items)]
 
     if cands:
         cards.append(_head("new", "Óyfirfarið", "Tölur og fullyrðingar sem hafa verið dregnar út úr ræðum en ekki sannreyndar enn. Þær eru hvorki staðfestar né hraktar."))
-        for c in sorted(cands, key=lambda c: _parse(c["date"]), reverse=True)[:5000]:
+        for n, c in enumerate(sorted(cands, key=lambda c: _parse(c["date"]), reverse=True)[:5000]):
             cards.append(
-                f'<article class="card" id="{_anchor(c)}" data-s="new" {_attrs(c)}>\n  {_party_logo(c["party"])}<span class="pill new">Óyfirfarið</span>\n'
+                f'<article class="card" id="{_anchor(c)}" data-s="new"{" data-more=1" if n >= NEW_VISIBLE else ""} {_attrs(c)}>\n  {_party_logo(c["party"])}<span class="pill new">Óyfirfarið</span>\n'
                 f'  <h3>{E(c["speaker"])}</h3>\n  <p class="who">{E(c["party"])} · {E(_pretty(c["date"]))}</p>\n'
                 f'{_speech_block({**c, "speaker": c["speaker"], "party": c["party"]})}\n</article>'
             )
@@ -381,11 +383,13 @@ def render(root: Path) -> None:
     wrong_block = (_head("wrong", "Líklega rangt") + '\n<div class="results">\n' + "\n\n".join(card(f) for f in wrong) + "\n</div>") if wrong else ""
     uq_p = data / "oundirbunar.json"
     uq = json.loads(uq_p.read_text(encoding="utf-8")) if uq_p.exists() else []
+    hidden_n = sum(max(0, sum(1 for f in findings if f["status"] == st) - NEW_VISIBLE) for st in ("open", "ok")) + max(0, len(cands) - NEW_VISIBLE)
     pages = {
         "index.html": ("", "Staðreyndavakt Alþingis",
                        f'<h1 class="sr-only">Staðreyndavakt Alþingis</h1>\n{_hero(findings, _agenda(ag), root)}\n{tiles}\n{wrong_block}'),
         "nidurstodur.html": ("nidurstodur", "Niðurstöður",
-                             '<h1 class="page-h">Niðurstöður</h1>\n' + filters + '\n<div class="results">\n' + "\n\n".join(cards) + "\n</div>"),
+                             '<h1 class="page-h">Niðurstöður</h1>\n' + filters + '\n<div class="results">\n' + "\n\n".join(cards) + "\n</div>"
+                             + (f'\n<p class="more-wrap"><button type="button" id="more-new" class="more-btn">Sýna allar niðurstöður ({hidden_n})</button></p>' if hidden_n else "")),
     }
     if uq:
         pages["oundirbunar.html"] = ("oundirbunar", "Óundirbúnar fyrirspurnir", _oundir(uq))
