@@ -391,7 +391,7 @@ def render(root: Path) -> None:
         pages["oundirbunar.html"] = ("oundirbunar", "Óundirbúnar fyrirspurnir", _oundir(uq))
     if (data / "social.json").exists():
         pages["fylgjendur.html"] = ("fylgjendur", "Fylgjendur á samfélagsmiðlum", fylgjendur.page(root))
-    nav_items = (("index.html#dagskra", "Dagskrá", None), ("nidurstodur.html", "Niðurstöður", "nidurstodur"),
+    nav_items = (("nidurstodur.html", "Niðurstöður", "nidurstodur"),
                  *((("oundirbunar.html", "Óundirbúnar", "oundirbunar"),) if uq else ()),
                  *((("fylgjendur.html", "Fylgjendur", "fylgjendur"),) if (data / "social.json").exists() else ()))
     (root / "docs").mkdir(exist_ok=True)

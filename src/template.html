@@ -282,7 +282,7 @@ footer { margin-top: 44px; font-size: 14px; color: var(--muted); border-top: 1px
 
 /* Forsíðuborð: líklega rangt til vinstri, dagskrá þingsins til hægri */
 .hero { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px; margin-top: 28px; align-items: stretch; }
-@media (max-width: 860px) { .hero { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .hero { grid-template-columns: 1fr; } .hero .agenda { display: none !important; } }
 .hero-main, .hero .agenda { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin: 0; }
 .hero .agenda { border-left-width: 1px; display: flex; flex-direction: column; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
