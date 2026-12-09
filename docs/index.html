@@ -427,7 +427,8 @@ footer { display: block; border-radius: 12px; margin-top: 44px; border-top: 0; }
 
 /* Öll box með 90° horn */
 *, *::before, *::after { border-radius: 0 !important; }
-.summary { grid-template-columns: repeat(auto-fit, minmax(150px, 260px)); }
+.summary { display: flex; flex-wrap: nowrap; justify-content: center; gap: 12px; }
+.summary .tile { flex: 1 1 0; min-width: 0; max-width: 260px; }
 .hero-stats { grid-template-columns: repeat(2, 1fr); }
 
 /* Dagblaðshaus yfir allan skjáinn */
@@ -561,7 +562,7 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
 <div class="hero">
 <section class="hero-main" aria-label="Líklega rangar fullyrðingar">
 <div class="chips" role="tablist" aria-label="Velja hóp"><button type="button" role="tab" class="chip chip-logo" id="ht-gov" data-tab="gov" aria-controls="hp-gov" aria-label="Stjórnarflokkar: Viðreisn, Flokkur fólksins, Samfylkingin" aria-selected="true"><span class="pbadge" role="img" aria-label="Viðreisn" title="Viðreisn" style="color:#ff9a3c">xC</span><span class="pbadge" role="img" aria-label="Flokkur fólksins" title="Flokkur fólksins" style="color:#ffd43b">xF</span><span class="pbadge" role="img" aria-label="Samfylkingin" title="Samfylkingin" style="color:#ff4d5d">xS</span></button><button type="button" role="tab" class="chip chip-logo" id="ht-d" data-tab="d" aria-controls="hp-d" aria-label="Sjálfstæðisflokkurinn" aria-selected="false"><span class="pbadge" role="img" aria-label="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" style="color:#29b6f6">xD</span></button></div>
-<div class="hero-panel" role="tabpanel" id="hp-gov" aria-labelledby="ht-gov"><article class="hero-item"><img class="plogo" src="flokkar/vidreisn.png" alt="Viðreisn" title="Viðreisn" loading="lazy"><span class="pill wrong confirmed">Staðfest rangt</span><p class="hero-date">18. nóvember · Þorgerður Katrín Gunnarsdóttir · Viðreisn</p><h3>Vextir „enn 1% lægri“ en við valdatöku</h3><p class="more"><a href="nidurstodur.html#seed-1">Lesa meira →</a></p></article><div class="hero-stats"><div class="c"><b>1</b><span>staðfest rangt</span></div><div class="w"><b>3</b><span>líklega rangt</span></div></div></div><div class="hero-panel hidden" role="tabpanel" id="hp-d" aria-labelledby="ht-d"><article class="hero-item"><img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><p class="hero-date">24. september · Jón Pétur Zimsen · Sjálfstæðisflokkurinn</p><h3>Hlutfallinu snúið við: 28% ná grunnhæfni</h3><p class="more"><a href="nidurstodur.html#9e6dc2a21de8">Lesa meira →</a></p></article><div class="hero-stats"><div class="c"><b>0</b><span>staðfest rangt</span></div><div class="w"><b>3</b><span>líklega rangt</span></div></div></div>
+<div class="hero-panel" role="tabpanel" id="hp-gov" aria-labelledby="ht-gov"><article class="hero-item"><img class="plogo" src="flokkar/vidreisn.png" alt="Viðreisn" title="Viðreisn" loading="lazy"><span class="pill wrong confirmed">Staðfest rangt</span><p class="hero-date">30. nóvember · Þorgerður Katrín Gunnarsdóttir · Viðreisn</p><h3>„14.000 íbúar Bláskógabyggðar“</h3><p class="more"><a href="nidurstodur.html#d4df4a5c18ef">Lesa meira →</a></p></article><div class="hero-stats"><div class="c"><b>2</b><span>staðfest rangt</span></div><div class="w"><b>2</b><span>líklega rangt</span></div></div></div><div class="hero-panel hidden" role="tabpanel" id="hp-d" aria-labelledby="ht-d"><article class="hero-item"><img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><p class="hero-date">24. september · Jón Pétur Zimsen · Sjálfstæðisflokkurinn</p><h3>Hlutfallinu snúið við: 28% ná grunnhæfni</h3><p class="more"><a href="nidurstodur.html#9e6dc2a21de8">Lesa meira →</a></p></article><div class="hero-stats"><div class="c"><b>0</b><span>staðfest rangt</span></div><div class="w"><b>3</b><span>líklega rangt</span></div></div></div>
 <p class="more"><a href="nidurstodur.html#f=wrong">Allt líklega rangt →</a></p>
 </section>
 <section class="agenda" id="dagskra" data-date="2026-12-09" aria-labelledby="ag-h">
@@ -582,13 +583,23 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
 </section>
 </div>
 <section class="summary" aria-label="Yfirlit">
-  <a class="tile confirmed" href="nidurstodur.html#f=wrong"><span class="tile-l">Staðfest rangt</span><b>1</b></a>
-  <a class="tile wrong" href="nidurstodur.html#f=wrong"><span class="tile-l">Líklega rangt</span><b>12</b></a>
+  <a class="tile confirmed" href="nidurstodur.html#f=wrong"><span class="tile-l">Staðfest rangt</span><b>2</b></a>
+  <a class="tile wrong" href="nidurstodur.html#f=wrong"><span class="tile-l">Líklega rangt</span><b>11</b></a>
 </section>
 <div class="sec-head" data-sec="wrong">
 <h2>Líklega rangt</h2>
 </div>
 <div class="results">
+<article class="card" id="d4df4a5c18ef" data-s="wrong" data-confirmed data-party="Viðreisn" data-search="þorgerður katrín gunnarsdóttir viðreisn „14.000 íbúar bláskógabyggðar“ mér finnst miður að heyra það að á fundum þá er sjálfstæðisflokkurinn ítrekað að reyna að telja fólki trú um það, hvort sem er í bláskógabyggð eða annars staðar, að þetta snúist um eitthvað allt annað, þetta sé bein skattlagning á 14.000 íbúa bláskógabyggðar. íbúar bláskógabyggðar voru 1.453 þann 1. janúar 2026 (1.362 árið áður), samkvæmt ársreikningi sveitarfélagsins og tölum hagstofunnar. talan 14.000 er því um tífalt of há. hún stendur svona í ræðuskrá alþingis og gæti verið ritvilla; ekki var kannað hvort sjálfstæðisflokkurinn hafi nefnt þessa tölu.">
+  <img class="plogo" src="flokkar/vidreisn.png" alt="Viðreisn" title="Viðreisn" loading="lazy"><span class="pill wrong confirmed">Staðfest rangt</span>
+  <h3>Þorgerður Katrín Gunnarsdóttir</h3>
+  <p class="who">Viðreisn · 30. nóvember <a class="permalink" href="#d4df4a5c18ef" aria-label="Tengill á þessa fullyrðingu">#</a></p>
+  <p class="topic">„14.000 íbúar Bláskógabyggðar“</p>
+  <blockquote class="q">„Mér finnst miður að heyra það að á fundum þá er Sjálfstæðisflokkurinn ítrekað að reyna að telja fólki trú um það, hvort sem er í Bláskógabyggð eða annars staðar, að þetta snúist um eitthvað allt annað, þetta sé bein skattlagning á 14.000 íbúa Bláskógabyggðar.“</blockquote>
+  <p class="links"><a href="https://www.althingi.is/altext/raeda/158/rad20261130T135701.html#:~:text=M%C3%A9r%20finnst%20mi%C3%B0ur%20a%C3%B0%20heyra%20%C3%BEa%C3%B0">Ræðan →</a> · <a href="https://www.blaskogabyggd.is/static/files/pdf/2026/05/greinagerd-seinni-umraedu-um-arsreikning-blaskogabyggdar-2025.pdf">Bláskógabyggð: Greinargerð við ársreikning 2025</a> · <a href="https://citypopulation.de/en/iceland/admin/suðurland/8721__bláskógabyggð">Hagstofan (via citypopulation): Bláskógabyggð</a></p>
+  <p class="facts">Íbúar Bláskógabyggðar voru 1.453 þann 1. janúar 2026 (1.362 árið áður), samkvæmt ársreikningi sveitarfélagsins og tölum Hagstofunnar. <details><summary>Nánar</summary>Talan 14.000 er því um tífalt of há. Hún stendur svona í ræðuskrá Alþingis og gæti verið ritvilla; ekki var kannað hvort Sjálfstæðisflokkurinn hafi nefnt þessa tölu.</details></p>
+</article>
+
 <article class="card" id="seed-1" data-s="wrong" data-confirmed data-party="Viðreisn" data-search="þorgerður katrín gunnarsdóttir viðreisn vextir „enn 1% lægri“ en við valdatöku við erum enn með 1% lægri vexti heldur en þeir voru þegar þessi ríkisstjórn tók við. stýrivextir eru 8% eftir ákvörðun 18. nóvember. þeir voru 8,5% eftir ákvörðun 20. nóvember 2024. munurinn er 0,5 prósentustig. miðað er við að ríkisstjórnin hafi tekið við í lok desember 2024 og að vextir hafi þá verið óbreyttir; það var ekki flett upp sérstaklega.">
   <img class="plogo" src="flokkar/vidreisn.png" alt="Viðreisn" title="Viðreisn" loading="lazy"><span class="pill wrong confirmed">Staðfest rangt</span>
   <h3>Þorgerður Katrín Gunnarsdóttir</h3>
@@ -597,16 +608,6 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
   <blockquote class="q">„Við erum enn með 1% lægri vexti heldur en þeir voru þegar þessi ríkisstjórn tók við.“</blockquote>
   <p class="links"><a href="https://www.althingi.is/altext/raeda/158/rad20261118T133419.html#:~:text=Vi%C3%B0%20erum%20enn%20me%C3%B0%201%25%20l%C3%A6gri">Ræðan →</a> · <a href="https://www.mbl.is/frettir/innlent/2026/11/18/tekst_vonandi_an_thess_ad_valda_enn_meiri_skada/">Mbl.is: stýrivextir óbreyttir í 8%</a> · <a href="https://sedlabanki.is/library/Skraarsafn/Peningamal/2024/november-2024/PM24_4_yfirlysing.pdf">Seðlabankinn: yfirlýsing 20. nóvember 2024</a></p>
   <p class="facts">Stýrivextir eru 8% eftir ákvörðun 18. nóvember. <details><summary>Nánar</summary>Þeir voru 8,5% eftir ákvörðun 20. nóvember 2024. Munurinn er 0,5 prósentustig. Miðað er við að ríkisstjórnin hafi tekið við í lok desember 2024 og að vextir hafi þá verið óbreyttir; það var ekki flett upp sérstaklega.</details></p>
-</article>
-
-<article class="card" id="d4df4a5c18ef" data-s="wrong" data-party="Viðreisn" data-search="þorgerður katrín gunnarsdóttir viðreisn „14.000 íbúar bláskógabyggðar“ mér finnst miður að heyra það að á fundum þá er sjálfstæðisflokkurinn ítrekað að reyna að telja fólki trú um það, hvort sem er í bláskógabyggð eða annars staðar, að þetta snúist um eitthvað allt annað, þetta sé bein skattlagning á 14.000 íbúa bláskógabyggðar. íbúar bláskógabyggðar voru 1.453 þann 1. janúar 2026 (1.362 árið áður), samkvæmt ársreikningi sveitarfélagsins og tölum hagstofunnar. talan 14.000 er því um tífalt of há. hún stendur svona í ræðuskrá alþingis og gæti verið ritvilla; ekki var kannað hvort sjálfstæðisflokkurinn hafi nefnt þessa tölu.">
-  <img class="plogo" src="flokkar/vidreisn.png" alt="Viðreisn" title="Viðreisn" loading="lazy"><span class="pill wrong">Líklega rangt</span>
-  <h3>Þorgerður Katrín Gunnarsdóttir</h3>
-  <p class="who">Viðreisn · 30. nóvember <a class="permalink" href="#d4df4a5c18ef" aria-label="Tengill á þessa fullyrðingu">#</a></p>
-  <p class="topic">„14.000 íbúar Bláskógabyggðar“</p>
-  <blockquote class="q">„Mér finnst miður að heyra það að á fundum þá er Sjálfstæðisflokkurinn ítrekað að reyna að telja fólki trú um það, hvort sem er í Bláskógabyggð eða annars staðar, að þetta snúist um eitthvað allt annað, þetta sé bein skattlagning á 14.000 íbúa Bláskógabyggðar.“</blockquote>
-  <p class="links"><a href="https://www.althingi.is/altext/raeda/158/rad20261130T135701.html#:~:text=M%C3%A9r%20finnst%20mi%C3%B0ur%20a%C3%B0%20heyra%20%C3%BEa%C3%B0">Ræðan →</a> · <a href="https://www.blaskogabyggd.is/static/files/pdf/2026/05/greinagerd-seinni-umraedu-um-arsreikning-blaskogabyggdar-2025.pdf">Bláskógabyggð: Greinargerð við ársreikning 2025</a> · <a href="https://citypopulation.de/en/iceland/admin/suðurland/8721__bláskógabyggð">Hagstofan (via citypopulation): Bláskógabyggð</a></p>
-  <p class="facts">Íbúar Bláskógabyggðar voru 1.453 þann 1. janúar 2026 (1.362 árið áður), samkvæmt ársreikningi sveitarfélagsins og tölum Hagstofunnar. <details><summary>Nánar</summary>Talan 14.000 er því um tífalt of há. Hún stendur svona í ræðuskrá Alþingis og gæti verið ritvilla; ekki var kannað hvort Sjálfstæðisflokkurinn hafi nefnt þessa tölu.</details></p>
 </article>
 
 <article class="card" id="5718e227cc13" data-s="wrong" data-party="Framsókn" data-search="stefán vagn stefánsson framsókn halli ársins 2026 „um 90 milljarðar“ halla sitja núna hljóðir þegar fyrir liggur að hallinn verður um 90 milljarðar. fjárlagafrumvarp 2027 metur halla ársins 2026 um 67 ma.kr. (−1,3% af landsframleiðslu), rúmlega 39 ma.kr. umfram fjárlög (28 ma.kr.). talan 90 ma.kr. kemur hvergi fram í frumvarpinu og er um 23 ma.kr. hærri en opinbera matið.">
