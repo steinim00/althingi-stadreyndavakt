@@ -260,7 +260,7 @@ function detail(rs,role,onk,opk,lbl){
   pie+='<circle class="uq-sl" data-i="'+i+'" r="'+R+'" cx="50" cy="50" fill="none" stroke="'+col+'" stroke-width="50" data-len="'+Math.max(0,L-0.5)+'" stroke-dasharray="0 '+CI+'" stroke-dashoffset="'+(-off)+'"><title>'+esc(k)+': '+pc[k]+' ('+Math.round(pc[k]/tot*100)+'%)</title></circle>';off+=L;
   leg+='<li data-i="'+i+'" style="--c:'+col+'"><i></i><span>'+esc(k)+'</span><b>'+pc[k]+'</b><em>'+Math.round(pc[k]/tot*100)+'%</em></li>'});
  var h='<div class="uq-d"><div class="uq-in"><p class="uq-l">'+lbl+' · '+tot+'</p><div class="uq-pw"><svg class="uq-pie" viewBox="0 0 100 100" role="img" aria-label="Skipting eftir flokkum"><g transform="rotate(-90 50 50)">'+pie+'</g><circle r="49.5" cx="50" cy="50" fill="none" stroke="rgba(30,25,16,.55)" stroke-width="1"/></svg><ul class="uq-leg">'+leg+'</ul></div><p class="uq-k">Hlutföll: af heildarfjölda '+(role==='a'?'spyrjanda':'ráðherra')+' · af heildarfjölda '+(role==='a'?'ráðherrans':'spyrjandans')+'</p><ul class="uq-c">'+cs.map(function(e,i){var p=e[0].split('|'),col=C[p[1]]||'#777';
-  return '<li style="--c:'+col+';--i:'+i+'"><button type="button" class="uq-go" data-go="'+esc((role==='a'?'m':'a')+'|'+e[0])+'"><span class="uq-cn">'+esc(p[0])+' <i>'+esc(p[1])+'</i></span><b data-n="'+e[1]+'">0</b>'
+  return '<li style="--c:'+col+';--i:'+i+'"><button type="button" class="uq-go" data-go="'+esc((role==='a'?'m':'a')+'|'+e[0])+'"><span class="uq-cn">'+esc(p[0])+' <i>'+esc(p[1])+'</i></span><b data-n="'+e[1]+'">'+e[1]+'</b>'
   +'<span class="uq-track"><span class="uq-fill" data-w="'+Math.round(e[1]/mx*100)+'"></span></span><span class="uq-pct">'+Math.round(e[1]/tot*100)+'% · '+Math.round(e[1]/all[e[0]]*100)+'%</span></button></li>'}).join('')+'</ul><p class="uq-l">Ræður</p><ul class="uq-r">';
  rs.slice().sort(function(x,y){return y.k.localeCompare(x.k)}).forEach(function(r){
   h+='<li><span>'+esc(r.d)+' · '+esc(r.tp)+'</span> '+r.u.map(function(u,i){return '<a href="'+P+u+'" target="_blank" rel="noopener">Ræða '+(i+1)+'</a>'}).join(' · ')+'</li>'});
@@ -270,7 +270,7 @@ function play(){var d=document.querySelector('.uq-d');if(!d)return;
  d.querySelectorAll('.uq-fill').forEach(function(f){f.style.width=f.dataset.w+'%'});
  var CI=2*Math.PI*25;d.querySelectorAll('.uq-sl').forEach(function(c,i){c.style.transitionDelay=(i*70+120)+'ms';requestAnimationFrame(function(){c.setAttribute('stroke-dasharray',c.dataset.len+' '+CI)})});
  d.querySelectorAll('[data-i]').forEach(function(x){x.addEventListener('mouseenter',function(){d.dataset.hi=x.dataset.i});x.addEventListener('mouseleave',function(){delete d.dataset.hi})});
- d.querySelectorAll('b[data-n]').forEach(function(b,i){var n=+b.dataset.n;if(rm){b.textContent=n;return}
+ d.querySelectorAll('b[data-n]').forEach(function(b,i){var n=+b.dataset.n;if(rm)return;b.textContent=0;
   var t0=performance.now()+i*60;(function f(t){var k=Math.min(1,Math.max(0,(t-t0)/700));b.textContent=Math.round(n*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(f)})(performance.now())});
  requestAnimationFrame(function(){d.classList.add('in')})}
 function list(id,role,nk,pk,onk,opk,lbl){
@@ -283,9 +283,10 @@ function ap(){b.forEach(function(x){var k=x.dataset.side!==undefined?'side':'t';
  list('uq-a','a','a','ap','m','mp','Spurði ráðherra');list('uq-m','m','m','mp','a','ap','Spyrjendur');play();
  var h=[];if(st.side!=='all')h.push('s='+st.side);if(st.t!=='all')h.push('t='+st.t);
  try{history.replaceState(null,'',location.pathname+(h.length?'#'+h.join('&'):''))}catch(e){}}
+function fo(k){var r=[].slice.call(document.querySelectorAll('.uq-row')).filter(function(x){return x.dataset.k===k})[0];if(r)r.focus({preventScroll:true});return r}
 b.forEach(function(x){x.onclick=function(){var k=x.dataset.side!==undefined?'side':'t';st[k]=x.dataset[k];ap()}});
-document.querySelector('.uq-grid').addEventListener('click',function(e){var g=e.target.closest('.uq-go');if(g){st.open=g.dataset.go;ap();var o=document.querySelector('.uq-row[aria-expanded=true]');if(o)o.scrollIntoView({behavior:'smooth',block:'center'});return}var r=e.target.closest('.uq-row');if(!r)return;
- st.open=st.open===r.dataset.k?null:r.dataset.k;ap()});
+document.querySelector('.uq-grid').addEventListener('click',function(e){var g=e.target.closest('.uq-go');if(g){st.open=g.dataset.go;ap();var o=fo(st.open);if(o)o.scrollIntoView({behavior:'smooth',block:'center'});return}var r=e.target.closest('.uq-row');if(!r)return;
+ var k=r.dataset.k;st.open=st.open===k?null:k;ap();fo(k)});
 location.hash.slice(1).split('&').forEach(function(p){var a=p.split('=');if(a[0]==='s')st.side=a[1];if(a[0]==='t')st.t=a[1]});ap()})();
 """
 
