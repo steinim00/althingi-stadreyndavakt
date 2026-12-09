@@ -282,7 +282,7 @@ footer { margin-top: 44px; font-size: 14px; color: var(--muted); border-top: 1px
 
 /* Forsíðuborð: líklega rangt til vinstri, dagskrá þingsins til hægri */
 .hero { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 16px; margin-top: 28px; align-items: stretch; }
-@media (max-width: 860px) { .hero { grid-template-columns: 1fr; } }
+@media (max-width: 860px) { .hero { grid-template-columns: 1fr; } .hero .agenda { display: none !important; } }
 .hero-main, .hero .agenda { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 18px 22px; margin: 0; }
 .hero .agenda { border-left-width: 1px; display: flex; flex-direction: column; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
@@ -554,7 +554,7 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
     <a class="np-title" href="index.html">Staðreyndavakt Alþingis</a>
     <div class="np-note"><b>Allir flokkar</b>fá sömu mælistiku. Heimildir fylgja.</div>
   </div>
-  <nav class="np-nav" aria-label="Flýtileiðir"><a href="index.html#dagskra">Dagskrá</a><i></i><a href="nidurstodur.html" aria-current="page">Niðurstöður</a><i></i><a href="oundirbunar.html">Óundirbúnar</a><i></i><a href="fylgjendur.html">Fylgjendur</a></nav>
+  <nav class="np-nav" aria-label="Flýtileiðir"><a href="nidurstodur.html" aria-current="page">Niðurstöður</a><i></i><a href="oundirbunar.html">Óundirbúnar</a><i></i><a href="fylgjendur.html">Fylgjendur</a></nav>
 </div></header>
 <main class="wrap" id="efni" tabindex="-1">
 <h1 class="page-h">Niðurstöður</h1>
