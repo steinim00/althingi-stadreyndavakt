@@ -1,74 +1,24 @@
 {
  "lthing": "158",
- "fundur": "49",
- "name": "49. fundur",
- "date": "09.12.2026",
+ "fundur": "50",
+ "name": "50. fundur",
+ "date": "10.12.2026",
  "time": "13:30",
- "started": true,
+ "started": false,
  "ended": false,
  "items": [
   {
    "nr": "1",
-   "title": "Störf þingsins",
+   "title": "óundirbúinn fyrirspurnatími",
    "topic": "",
-   "kind": "störf þingsins",
+   "kind": "óundirbúinn fyrirspurnatími",
    "stage": "",
    "who": "",
    "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/bferill/?ltg=158&mnr=292"
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/bferill/?ltg=158&mnr=296"
   },
   {
    "nr": "2",
-   "title": "raforkulög",
-   "topic": "frestun gildistöku",
-   "kind": "Frumvarp til laga",
-   "stage": "2. umræða",
-   "who": "",
-   "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=348"
-  },
-  {
-   "nr": "3",
-   "title": "varnir gegn snjóflóðum og skriðuföllum o.fl.",
-   "topic": "markmið, nýting eigna, framkvæmdaumsjón",
-   "kind": "Frumvarp til laga",
-   "stage": "2. umræða",
-   "who": "",
-   "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=4"
-  },
-  {
-   "nr": "4",
-   "title": "almannatryggingar",
-   "topic": "eingreiðsla og orlofs- og desemberuppbót",
-   "kind": "Frumvarp til laga",
-   "stage": "2. umræða",
-   "who": "",
-   "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=205"
-  },
-  {
-   "nr": "5",
-   "title": "Stofnun atvinnuveganna og hollustuhættir og mengunarvarnir",
-   "topic": "leiðrétting",
-   "kind": "Frumvarp til laga",
-   "stage": "2. umræða",
-   "who": "",
-   "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=396"
-  },
-  {
-   "nr": "6",
-   "title": "fjáraukalög 2026",
-   "topic": "",
-   "kind": "Frumvarp til laga",
-   "stage": "1. umræða",
-   "who": "",
-   "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=402"
-  },
-  {
-   "nr": "7",
    "title": "aðlögunarkerfi landamæra vegna kolefnis",
    "topic": "",
    "kind": "Frumvarp til laga",
@@ -78,7 +28,47 @@
    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=233"
   },
   {
-   "nr": "8",
+   "nr": "3",
+   "title": "varnir gegn snjóflóðum og skriðuföllum o.fl.",
+   "topic": "markmið, nýting eigna, framkvæmdaumsjón",
+   "kind": "Frumvarp til laga",
+   "stage": "3. umræða",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=4"
+  },
+  {
+   "nr": "4",
+   "title": "almannatryggingar",
+   "topic": "eingreiðsla og orlofs- og desemberuppbót",
+   "kind": "Frumvarp til laga",
+   "stage": "3. umræða",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=205"
+  },
+  {
+   "nr": "5",
+   "title": "raforkulög",
+   "topic": "frestun gildistöku",
+   "kind": "Frumvarp til laga",
+   "stage": "3. umræða",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=348"
+  },
+  {
+   "nr": "6",
+   "title": "Stofnun atvinnuveganna og hollustuhættir og mengunarvarnir",
+   "topic": "leiðrétting",
+   "kind": "Frumvarp til laga",
+   "stage": "3. umræða",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=396"
+  },
+  {
+   "nr": "7",
    "title": "breyting á ýmsum lögum vegna fjárlaga 2027",
    "topic": "",
    "kind": "Frumvarp til laga",
@@ -86,6 +76,16 @@
    "who": "",
    "to": "",
    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=2"
+  },
+  {
+   "nr": "8",
+   "title": "fjárlög 2027",
+   "topic": "",
+   "kind": "Frumvarp til laga",
+   "stage": "2. umræða",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=1"
   }
  ]
 }
