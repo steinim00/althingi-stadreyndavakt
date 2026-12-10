@@ -504,30 +504,6 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261021T140127.html"
  },
  {
-  "key": "a7b411c787da",
-  "speaker": "Ragnhildur Jónsdóttir",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "03.11.2026",
-  "claim": "Árið 2021, þegar Sjálfstæðisflokkurinn fór með fjármálaráðuneytið, voru lögfestir auknir skattalegir hvatar til að styðja þetta starf.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261103T141154.html"
- },
- {
-  "key": "62abe21b733f",
-  "speaker": "Stefán Vagn Stefánsson",
-  "party": "Framsókn",
-  "date": "03.11.2026",
-  "claim": "Á síðustu fimm árum hefur fyrirtækið greitt um 110 milljarða kr.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261103T143007.html"
- },
- {
-  "key": "fc9a5888e1db",
-  "speaker": "Rósa Guðbjartsdóttir",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "03.11.2026",
-  "claim": "Hversu vel erum við undirbúin fyrir það að eldri borgurum fjölgi í landinu um 40% næstu tvo áratugina?",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261103T143912.html"
- },
- {
   "key": "538ed2d6a89b",
   "speaker": "Guðmundur Ingi Kristinsson",
   "party": "utan þingflokka",
@@ -542,14 +518,6 @@
   "date": "04.11.2026",
   "claim": "Það er lágmark að þegar taka á um 7 milljarða á ársgrundvelli úr einu sveitarfélagi og soga til ríkisins verði gert áhrifamat á þeirra gjaldtöku.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T133625.html"
- },
- {
-  "key": "f68e023b6feb",
-  "speaker": "Ingibjörg Davíðsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "04.11.2026",
-  "claim": "25% af heild, virðist skipt samkvæmt nýjum reiknireglum ráðuneytisins og ekki núverandi reglugerð og lækkar framlagið til Landbúnaðarháskólans vegna þessa liðar verulega án þess að skýring fylgi.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T134035.html"
  },
  {
   "key": "7020a1673cb8",
@@ -568,14 +536,6 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T133648.html"
  },
  {
-  "key": "2522024633e5",
-  "speaker": "Sigurjón Þórðarson",
-  "party": "Flokkur fólksins",
-  "date": "10.11.2026",
-  "claim": "Ástæðan fyrir endurmatinu er sögð vera að mælingar Hafró hafi gefið til kynna að þorskstofninn hafi minnkað verulega frá árinu 2018 þrátt fyrir aðhaldssama aflareglu, þannig að samdrátturinn verður ekki skýrður með ofveiði.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T133648.html"
- },
- {
   "key": "4bd0d174f84a",
   "speaker": "Sigurjón Þórðarson",
   "party": "Flokkur fólksins",
@@ -590,14 +550,6 @@
   "date": "10.11.2026",
   "claim": "Mannlíf fjallaði um málið og þar segir: „Starfsfólk TR leggur sig fram um að veita framúrskarandi þjónustu, tryggja jafnræði og vandaða málsmeðferð og fer að lögum í hvívetna.“ Samkvæmt svörunum hafi viðmót starfsfólks fengið einkunnina 4,3, sem á auðvitað að teljast gott, er í kringum 85%.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T135228.html"
- },
- {
-  "key": "eb0a2d0df02e",
-  "speaker": "Heiða Ingimarsdóttir",
-  "party": "Viðreisn",
-  "date": "10.11.2026",
-  "claim": "Árið 2019 vakti töluverða athygli þegar sett voru lög sem heimiluðu karlmönnum að heita Sigríður.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T135919.html"
  },
  {
   "key": "b7c7a42dbc66",
@@ -4720,54 +4672,6 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261021T151957.html"
  },
  {
-  "key": "cd8885cd7c11",
-  "speaker": "Ásthildur Lóa Þórsdóttir",
-  "party": "Flokkur fólksins",
-  "date": "21.10.2026",
-  "claim": "Árið 2015 var húsið okkar selt á nauðungaruppboði en þá vorum við búin að leita allra leiða og búin að gefast upp.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261021T151957.html"
- },
- {
-  "key": "8a27ce695827",
-  "speaker": "Bergþór Ólason",
-  "party": "Miðflokkurinn",
-  "date": "21.10.2026",
-  "claim": "Þegar fjölmiðlalögin voru samþykkt árið 2011 var fjölmiðlaumhverfið allt annað en það er í dag.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261021T160027.html"
- },
- {
-  "key": "f9c0c195e218",
-  "speaker": "Bergþór Ólason",
-  "party": "Miðflokkurinn",
-  "date": "21.10.2026",
-  "claim": "Það eru engin náttúrulögmál að stofnun sem sett var á fót árið 2011 verði að vera til um alla framtíð.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261021T160027.html"
- },
- {
-  "key": "569b6d26abcd",
-  "speaker": "Stefán Vagn Stefánsson",
-  "party": "Framsókn",
-  "date": "22.10.2026",
-  "claim": "Þar kemur fram að að hans mati sé hægt að spara hátt í 20 milljarða á ári með því að seinka vistun þúsund manns á hjúkrunarheimilum um eitt ár.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261022T133906.html"
- },
- {
-  "key": "821b8ff4509a",
-  "speaker": "Stefán Vagn Stefánsson",
-  "party": "Framsókn",
-  "date": "22.10.2026",
-  "claim": "Ég held að þetta séu um 20 milljónir sem vantar á ári.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261022T133906.html"
- },
- {
-  "key": "3188394928d6",
-  "speaker": "Stefán Vagn Stefánsson",
-  "party": "Framsókn",
-  "date": "22.10.2026",
-  "claim": "En til þess að setja málin í samhengi, eins og ég var að lesa hér upp áðan, þá er ávinningurinn á ári af átaki metinn upp á einhverja 20 milljarða, þegar við erum að horfa á kostnað upp á 20 milljónir eins og er í þessu tilfelli varðandi reksturinn á þessari sundlaug.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261022T134358.html"
- },
- {
   "key": "e839ce700e62",
   "speaker": "Jens Garðar Helgason",
   "party": "Sjálfstæðisflokkurinn",
@@ -4776,44 +4680,12 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261022T135356.html"
  },
  {
-  "key": "1f8229ab39e6",
-  "speaker": "Alma D. Möller",
-  "party": "Samfylkingin",
-  "date": "22.10.2026",
-  "claim": "Fram hefur komið að 37% íbúa hjúkrunarheimila fengu geðrofslyf á síðasta ári.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261022T142117.html"
- },
- {
-  "key": "d9edcdb89873",
-  "speaker": "Eydís Ásbjörnsdóttir",
-  "party": "Samfylkingin",
-  "date": "22.10.2026",
-  "claim": "Það kallar á svör að 78% íbúa hjúkrunarheimila hafa fengið geðlyf á síðasta ári, ekki dóma yfir starfsfólki sem vinnur sína vinnu vel og oft við krefjandi aðstæður.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261022T143630.html"
- },
- {
   "key": "a93adc26f4f3",
   "speaker": "Eydís Ásbjörnsdóttir",
   "party": "Samfylkingin",
   "date": "22.10.2026",
   "claim": "Árið 2021 skrifaði ég grein með yfirskriftinni „Viðvörunarbjöllur hringja“ sem fjallar m.a.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261022T143630.html"
- },
- {
-  "key": "c625b5732788",
-  "speaker": "Alma D. Möller",
-  "party": "Samfylkingin",
-  "date": "22.10.2026",
-  "claim": "Á þessu ári höfum við einnig fjölgað sérhæfðum dagdvalarrýmum fyrir fólk með heilabilun um ríflega 30.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261022T144833.html"
- },
- {
-  "key": "3ffefc34f3d3",
-  "speaker": "Alma D. Möller",
-  "party": "Samfylkingin",
-  "date": "22.10.2026",
-  "claim": "Næsta fyrirlögn þeirrar könnunar er árið 2027 og þá gætum við fengið fyrstu raunverulegu tölurnar um notkun ungs fólks.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261022T145943.html"
  },
  {
   "key": "820795a1d5ed",
@@ -4840,46 +4712,6 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261022T151207.html"
  },
  {
-  "key": "4fdf115518b7",
-  "speaker": "Inga Sæland",
-  "party": "Flokkur fólksins",
-  "date": "22.10.2026",
-  "claim": "Gert er ráð fyrir átta slíkum leiðum árið 2029 og 12 árið 2030.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261022T151207.html"
- },
- {
-  "key": "9966cf8fc1ee",
-  "speaker": "Inga Sæland",
-  "party": "Flokkur fólksins",
-  "date": "22.10.2026",
-  "claim": "Jákvæða staðan er sú að um 99% ungmenna innritast í framhaldsskóla.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261022T151207.html"
- },
- {
-  "key": "d77ac410bc9d",
-  "speaker": "Dagbjört Hákonardóttir",
-  "party": "Samfylkingin",
-  "date": "22.10.2026",
-  "claim": "20/2013 sem fylgt var eftir árið 2014 þar sem kveðið var á um stofnun norræns gagna- og þekkingarbanka sem á að geta fært þjóðunum verkfærakistu til að takast á við þennan vanda.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261022T151748.html"
- },
- {
-  "key": "bc03ce3eefb0",
-  "speaker": "Sandra Sigurðardóttir",
-  "party": "Viðreisn",
-  "date": "22.10.2026",
-  "claim": "Samtök orkusveitarfélaga hafa barist fyrir þessu máli frá stofnun eða frá árinu 2011 og málið hefur verið til meðferðar í stjórnkerfinu í heilan áratug, allt frá því að fyrsti starfshópurinn var skipaður árið 2016.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261022T152443.html"
- },
- {
-  "key": "249a7885292c",
-  "speaker": "Eyjólfur Ármannsson",
-  "party": "Flokkur fólksins",
-  "date": "22.10.2026",
-  "claim": "Jafnvel þó að frumvarpið kæmi fram nú á haustþingi tæki afnám undanþágunnar ekki gildi fyrr en í fyrsta lagi árið 2028 þar sem orkufyrirtækin og stjórnsýslan þurfa eðlilegan aðlögunartíma.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261022T152740.html"
- },
- {
   "key": "19e2c3b70e92",
   "speaker": "Kristrún Frostadóttir",
   "party": "Samfylkingin",
@@ -4888,148 +4720,12 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T135746.html"
  },
  {
-  "key": "f8764dd023cb",
-  "speaker": "Njáll Trausti Friðbertsson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "02.11.2026",
-  "claim": "Á þeim fundi var Ísland skuldbundið til að verja 1,5% af vergri landsframleiðslu til uppbyggingar öryggistengdra innviða, til að efla viðnámsþrótt og áfallaþol íslensks samfélags og leit og björgun á því risastóra svæði sem Landhelgisgæslan ber ábyrgð á.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T135906.html"
- },
- {
-  "key": "69b92149255a",
-  "speaker": "Kristrún Frostadóttir",
-  "party": "Samfylkingin",
-  "date": "02.11.2026",
-  "claim": "Það er líka rétt að partur af til að mynda þessari viðbótargetu eða viðbótarkröfu sem er að koma til okkar vegna NATO, upp á 1,5%, nær til þátta sem eiga líka heima hjá Landhelgisgæslunni sem er núna með fjármögnun úr tveimur ráðuneytum, utanríkisráðuneytinu og dómsmálaráðuneytinu.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T140126.html"
- },
- {
-  "key": "246ba7ce7960",
-  "speaker": "Njáll Trausti Friðbertsson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "02.11.2026",
-  "claim": "Það að fara úr 1% í 1,5% á tímabilinu 2032–2035, þar liggja þá 25–30 milljarðar.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T140318.html"
- },
- {
-  "key": "f4bef20bcde4",
-  "speaker": "Njáll Trausti Friðbertsson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "02.11.2026",
-  "claim": "Í þessari fjármálaáætlun sem við erum að ræða í dag er þetta um 1% á tímabilinu 2027–2031 sem þetta fer upp í, en það er ljóst að þessi ríkisstjórn ætlar sér að láta næstu ríkisstjórn og jafnvel þá þarnæstu efna þetta loforð við Atlantshafsbandalagið.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T140318.html"
- },
- {
-  "key": "eed6bddf5ff9",
-  "speaker": "Njáll Trausti Friðbertsson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "02.11.2026",
-  "claim": "Það tók eitt ár að koma með svar til fjárlaganefndar opinberlega um hvað væri mikið að renna inn í 1,5%, raunar til að efla áfallaþol og viðnámsþrótt íslensks samfélags, 0,92%.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T140318.html"
- },
- {
-  "key": "ac02ef40e39a",
-  "speaker": "Kristrún Frostadóttir",
-  "party": "Samfylkingin",
-  "date": "02.11.2026",
-  "claim": "Við erum að horfa upp á það að lönd sem eru í allt annarri velferðar- og fjárhagsstöðu en við eru að greiða um 5% á ári hverju, en þessi 1,5%, svo það sé alveg skýrt, miðast við að við séum komin upp í það 2035.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T140443.html"
- },
- {
-  "key": "4bf2cc70ec27",
-  "speaker": "Kristrún Frostadóttir",
-  "party": "Samfylkingin",
-  "date": "02.11.2026",
-  "claim": "Í dag er þetta í kringum 0,9% og við erum að skríða þarna upp og erum að bæta verulega í en erum einmitt að leita leiða, eins og hv.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T140443.html"
- },
- {
   "key": "9bc7d5d6f6bc",
   "speaker": "Sigurður Ingi Jóhannsson",
   "party": "Framsókn",
   "date": "02.11.2026",
   "claim": "fjármálaráðherra að útskýra fyrir okkur hérna í þingheimi hvernig 5 milljarðar, sem er sama upphæð og öll sveitarfélögin á starfssvæði SASS frá Hornafirði, Vestmannaeyjum og öllu Suðurlandi fá í tekjur af ferðaþjónustunni, hvernig 5 milljarðar sem eru teknir út úr einu sveitarfélagi á einum stað hafa annars vegar engin áhrif og eru hins vegar lykilatriði til þess að dreifa ferðamönnum um landið.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T140618.html"
- },
- {
-  "key": "64eee1836642",
-  "speaker": "Sigurður Ingi Jóhannsson",
-  "party": "Framsókn",
-  "date": "02.11.2026",
-  "claim": "Hafa 5 milljarðar engin áhrif á eftirspurnina, hæstv.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T141102.html"
- },
- {
-  "key": "5e75c9d51e83",
-  "speaker": "Sigurður Ingi Jóhannsson",
-  "party": "Framsókn",
-  "date": "02.11.2026",
-  "claim": "Hefur það engin áhrif að hækka skatta á tiltekið svæði um 5 milljarða, án þess að það hafi nein áhrif á eftirspurn þess svæðis?",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T141102.html"
- },
- {
-  "key": "d8e150476d35",
-  "speaker": "Eiríkur Björn Björgvinsson",
-  "party": "Viðreisn",
-  "date": "02.11.2026",
-  "claim": "Ef losun heldur áfram að aukast þá hækka líkurnar í allt að 70%.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T142358.html"
- },
- {
-  "key": "def956abd3f4",
-  "speaker": "Jóhann Páll Jóhannsson",
-  "party": "Samfylkingin",
-  "date": "02.11.2026",
-  "claim": "Þar voru loftslagslíkön keyrð langt fram yfir árið 2100 og niðurstöðurnar benda til þess að ef losun heldur áfram að aukast geti hringrásin veikst mikið eða hrunið jafnvel í 70% tilvika.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T142923.html"
- },
- {
-  "key": "1fa9d6d50ad7",
-  "speaker": "Jóhann Páll Jóhannsson",
-  "party": "Samfylkingin",
-  "date": "02.11.2026",
-  "claim": "Jafnvel þótt líkurnar á hruninu væru ekki nema 1% eða 10% eru þetta þannig vísbendingar að okkur ber að taka þær alvarlega.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T142923.html"
- },
- {
-  "key": "a8bbbfadb617",
-  "speaker": "Jóhann Páll Jóhannsson",
-  "party": "Samfylkingin",
-  "date": "02.11.2026",
-  "claim": "Og jafnvel þótt dregið verði hratt úr losun gerist það í 25% tilvika samkvæmt þessum útreikningum.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T142923.html"
- },
- {
-  "key": "13d22f78ffcd",
-  "speaker": "Jóhann Páll Jóhannsson",
-  "party": "Samfylkingin",
-  "date": "02.11.2026",
-  "claim": "Ef verkfræðingar segðu okkur að í 25% útreikninga kæmist flugvél ekki á leiðarenda held ég að ekkert okkar myndi stíga um borð í flugvélina, hvað þá senda börnin okkar eða barnabörn í flugið.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T142923.html"
- },
- {
-  "key": "5cd70daefa68",
-  "speaker": "Sigurjón Þórðarson",
-  "party": "Flokkur fólksins",
-  "date": "02.11.2026",
-  "claim": "Árleg losun gróðurhúsalofttegunda frá Íslandi nemur aðeins um 0,01% af losun heimsins og hlutur Íslands er því afar lítill í heildarmyndinni.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T143942.html"
- },
- {
-  "key": "abfb18c74257",
-  "speaker": "Njáll Trausti Friðbertsson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "02.11.2026",
-  "claim": "þegar maður lærði þetta í menntaskóla fyrir 40 árum þá var talað um að Golfstraumurinn væri kannski að leiða um 50% af hitaorkunni upp að Íslandsströndum en lægðagangurinn væri síðan með hin 50% og þetta væri það sem mótaði okkar veðurfar.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T144723.html"
- },
- {
-  "key": "a4536a6b0796",
-  "speaker": "Jóhann Páll Jóhannsson",
-  "party": "Samfylkingin",
-  "date": "02.11.2026",
-  "claim": "ekki upp í flugvél jafnvel þótt það séu ekki nema 1% líkur á að hún hrynji.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T145944.html"
  },
  {
   "key": "f8cced060383",
@@ -5048,52 +4744,12 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T160521.html"
  },
  {
-  "key": "3ed7a2e59ab3",
-  "speaker": "Eyjólfur Ármannsson",
-  "party": "Flokkur fólksins",
-  "date": "02.11.2026",
-  "claim": "Lagt er til að gjald fyrir jarðstöðvar fyrir almenn fjarskiptanet verði hækkað talsvert eða úr 25.100 kr.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T161757.html"
- },
- {
-  "key": "296d6c9bc093",
-  "speaker": "Njáll Trausti Friðbertsson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "02.11.2026",
-  "claim": "Það er svo sérstakt, herra forseti, að 55–60% af öllum fjárfestingum í gagnaverum í Evrópu í dag eru á Norðurlöndunum þar sem 5% íbúanna búa.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T170830.html"
- },
- {
   "key": "0f2e66096590",
   "speaker": "Eyjólfur Ármannsson",
   "party": "Flokkur fólksins",
   "date": "02.11.2026",
   "claim": "Árið 1906 var Ísland eitt fátækasta ríki Evrópu og við erum núna eitt ríkasta land heims, í 6.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T172344.html"
- },
- {
-  "key": "ce070cfb5a0c",
-  "speaker": "Eyjólfur Ármannsson",
-  "party": "Flokkur fólksins",
-  "date": "02.11.2026",
-  "claim": "Og það er gaman að vita til þess að það eru ekki deilur um þetta í dag eins og var árið 1906.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T172344.html"
- },
- {
-  "key": "9e1e94f334f2",
-  "speaker": "Hanna Katrín Friðriksson",
-  "party": "Viðreisn",
-  "date": "02.11.2026",
-  "claim": "2011/83/ESB um réttindi neytenda en sú tilskipun var innleidd í íslenskan rétt með lögum um neytendasamninga árið 2016.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T173038.html"
- },
- {
-  "key": "54b540b5ffe0",
-  "speaker": "Hanna Katrín Friðriksson",
-  "party": "Viðreisn",
-  "date": "02.11.2026",
-  "claim": "Samkvæmt frumvarpinu geta stjórnvaldssektir numið allt að 4% af veltu atvinnurekanda á síðasta rekstrarári eða allt að jafnvirði 2 milljóna evra í íslenskum krónum, hvort heldur er hærra.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T173038.html"
  },
  {
   "key": "8891ed841ae5",
@@ -5112,124 +4768,12 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261103T150057.html"
  },
  {
-  "key": "2009ec967e4a",
-  "speaker": "Þorbjörg Sigríður Gunnlaugsdóttir",
-  "party": "Viðreisn",
-  "date": "03.11.2026",
-  "claim": "Í öllum þeim málum sem voru til meðferðar og afgreidd hjá lögreglu árið 2020 voru kaupendur karlar og fjórir af hverjum fimm íslenskir ríkisborgarar þannig að vændi er ekki fjarlægur veruleiki á Íslandi.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261103T153915.html"
- },
- {
-  "key": "86a5c8762250",
-  "speaker": "Þorbjörg Sigríður Gunnlaugsdóttir",
-  "party": "Viðreisn",
-  "date": "03.11.2026",
-  "claim": "Þegar kaup á vændi var gert refsivert árið 2009 var markmiðið með því m.a.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261103T153915.html"
- },
- {
-  "key": "c4b6ce29d300",
-  "speaker": "Sandra Sigurðardóttir",
-  "party": "Viðreisn",
-  "date": "03.11.2026",
-  "claim": "80% urðu fyrst fyrir ofbeldi áður en þær náðu 18 ára aldri og helmingurinn hefur enga menntun umfram grunnskóla.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261103T162318.html"
- },
- {
-  "key": "49c7b3c4377e",
-  "speaker": "Sandra Sigurðardóttir",
-  "party": "Viðreisn",
-  "date": "03.11.2026",
-  "claim": "Af þeim sem þangað hafa leitað hafa 60,7% reynt að taka sitt eigið líf.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261103T162318.html"
- },
- {
-  "key": "2bad80d1a349",
-  "speaker": "Sandra Sigurðardóttir",
-  "party": "Viðreisn",
-  "date": "03.11.2026",
-  "claim": "92% hafa orðið fyrir öðru kynferðisofbeldi og þremur af hverjum fjórum þeirra hefur verið nauðgað.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261103T162318.html"
- },
- {
   "key": "eafa939f333a",
   "speaker": "Sandra Sigurðardóttir",
   "party": "Viðreisn",
   "date": "03.11.2026",
   "claim": "Stígamót söfnuðu árið 2024 ummælum karla á netinu um vændiskaup og ein þeirra hljóðar svo, með leyfi forseta: Veit einhver um ungar stelpur sem eru að selja sig eða vilja leika fyrir dóp?",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261103T162318.html"
- },
- {
-  "key": "0bdc8b85a523",
-  "speaker": "Þórunn Sveinbjarnardóttir",
-  "party": "Samfylkingin",
-  "date": "03.11.2026",
-  "claim": "Það gerðist svo árið 2009, í framhaldi af allri þessari umræðu en líka vegna þess að það náðist um það pólitísk samstaða og það var meiri hluti fyrir því á hinu háa Alþingi, að kaup á vændi voru gerð refsiverð.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261103T162938.html"
- },
- {
-  "key": "1a2665ce53a1",
-  "speaker": "Víðir Reynisson",
-  "party": "Samfylkingin",
-  "date": "03.11.2026",
-  "claim": "Árið 2009 tók Alþingi þá afstöðu að vændi væri ekki viðskipti milli jafningja heldur birtingarmynd valdaójafnvægis og ábyrgðin lægi á þeim sem kaupir en ekki þeim sem selur.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261103T163910.html"
- },
- {
-  "key": "a6e8ebd0e733",
-  "speaker": "Ingveldur Anna Sigurðardóttir",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "04.11.2026",
-  "claim": "Árið 1989 var stigið mikilvægt skref þegar Hótel Þóristún var keypt til að koma á fót formlegri heimavist fyrir nemendur.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T141318.html"
- },
- {
-  "key": "67a5e018277a",
-  "speaker": "Ingveldur Anna Sigurðardóttir",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "04.11.2026",
-  "claim": "Árið 2016 rann leigusamningur um húsnæði út og þar með lagðist heimavistin af.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T141318.html"
- },
- {
-  "key": "b52b9acdbaeb",
-  "speaker": "Ingveldur Anna Sigurðardóttir",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "04.11.2026",
-  "claim": "Árið 2020 var samið um afnot af húsnæði Selfoss Hostel þar sem nemendur gátu dvalið yfir skólaárið.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T141318.html"
- },
- {
-  "key": "290ec3ca5841",
-  "speaker": "Ása Berglind Hjálmarsdóttir",
-  "party": "Samfylkingin",
-  "date": "04.11.2026",
-  "claim": "Í fjárlagafrumvarpi fyrir árið 2027 er nefnilega áfram gert ráð fyrir heimild ríkisins til að kaupa eða leigja húsnæði undir heimavist FSu, þ.e.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T143315.html"
- },
- {
-  "key": "6c811a3b8f7c",
-  "speaker": "Guðrún Hafsteinsdóttir",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "04.11.2026",
-  "claim": "Leigusamningur um aðstöðuna á Eyravegi rann út árið 2016.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T144749.html"
- },
- {
-  "key": "b7e0c80e6a46",
-  "speaker": "Karl Gauti Hjaltason",
-  "party": "Miðflokkurinn",
-  "date": "04.11.2026",
-  "claim": "Þar má nefna frönsk lög sem tóku gildi árið 2011, sem kveða á um almennt bann við því að hylja andlit í opinberu rými.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T145513.html"
- },
- {
-  "key": "1c11ecb5326c",
-  "speaker": "Snorri Másson",
-  "party": "Miðflokkurinn",
-  "date": "04.11.2026",
-  "claim": "Við breytum um skoðun frá ári til árs og gildi okkar eru ekkert endilega þau sömu núna árið 2026 og þau voru árið 2016 eða 2006.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T150717.html"
  },
  {
   "key": "6ba6711dcab3",
@@ -5240,110 +4784,6 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T151748.html"
  },
  {
-  "key": "cf0166cf5efe",
-  "speaker": "Guðlaugur Þór Þórðarson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "04.11.2026",
-  "claim": "En þegar forstjóri til 17 ára segir að samskipti ráðherra og Landsvirkjunar utan aðalfundar hafi aukist og það auki áhættuna á að það verði túlkað sem pólitísk afskipti og gæti leitt til þess að fyrirtækið yrði óstarfhæft í framhaldinu talar hæstv.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T162038.html"
- },
- {
-  "key": "e56a778a77cf",
-  "speaker": "Guðmundur Ari Sigurjónsson",
-  "party": "Samfylkingin",
-  "date": "04.11.2026",
-  "claim": "arðgreiðsla í ríkissjóð og uppsafnaður arður vegna rekstrar áranna 2021–2025 er um 110 milljarðar kr.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T165406.html"
- },
- {
-  "key": "9e5e1a568f8d",
-  "speaker": "Guðmundur Ari Sigurjónsson",
-  "party": "Samfylkingin",
-  "date": "04.11.2026",
-  "claim": "Á aðalfundi í apríl 2026 var samþykkt um 20 milljarða kr.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T165406.html"
- },
- {
-  "key": "dbb342d039a2",
-  "speaker": "Pawel Bartoszek",
-  "party": "Viðreisn",
-  "date": "04.11.2026",
-  "claim": "Guðrún Hafsteinsdóttir: Ég tel að það komi vel til greina að selja um 30–40% hlut í Landsvirkjun til lífeyrissjóðanna með skilyrðum.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T170005.html"
- },
- {
-  "key": "a381c065c5a3",
-  "speaker": "Sigurjón Þórðarson",
-  "party": "Flokkur fólksins",
-  "date": "04.11.2026",
-  "claim": "Á móti var lagt til að tekjuskattur, á þá hæst launuðu vel að merkja, yrði lækkaður úr ríflega 46% í 35% og fjármagnstekjuskattur á þeim allra ríkustu yrði lækkaður.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T170824.html"
- },
- {
-  "key": "15c2727732a3",
-  "speaker": "Sigurjón Þórðarson",
-  "party": "Flokkur fólksins",
-  "date": "04.11.2026",
-  "claim": "Í vor lagði forysta Sjálfstæðisflokksins nefnilega til að ríkið seldi eignir að verðmæti 680 milljarðar kr.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T170824.html"
- },
- {
-  "key": "c373753c715a",
-  "speaker": "Þórarinn Ingi Pétursson",
-  "party": "Framsókn",
-  "date": "04.11.2026",
-  "claim": "Árið 1960 er talið að hér séu á bilinu 3.000 og 5.000 fuglar.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T175816.html"
- },
- {
-  "key": "3a21e47b853e",
-  "speaker": "Þórarinn Ingi Pétursson",
-  "party": "Framsókn",
-  "date": "04.11.2026",
-  "claim": "Í síðustu talningu sem við höfum undir höndum árið 2020 eru fuglarnir komnir í 43.000.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T175816.html"
- },
- {
-  "key": "216b9e0b5980",
-  "speaker": "Stefán Vagn Stefánsson",
-  "party": "Framsókn",
-  "date": "04.11.2026",
-  "claim": "Þegar fuglinn var friðaður á sínum tíma, árið 1913, var stofnstærðin milli 3.000 og 5.000.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T192925.html"
- },
- {
-  "key": "cad1808e23c5",
-  "speaker": "Ólafur Adolfsson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "05.11.2026",
-  "claim": "Um fimm ára samning er að ræða sem áætlað er að kosti um 20 milljarða kr.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261105T140045.html"
- },
- {
-  "key": "2105aa66f3d4",
-  "speaker": "Ólafur Adolfsson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "05.11.2026",
-  "claim": "En ég ætla fyrst og fremst að biðja ráðherrann að einbeita sér að því að skila hér skiljanlegu svari varðandi þessa 20 milljarða.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261105T140421.html"
- },
- {
-  "key": "17caa1766b8f",
-  "speaker": "Eyjólfur Ármannsson",
-  "party": "Flokkur fólksins",
-  "date": "05.11.2026",
-  "claim": "Varðandi Kjalarnesveg er Vegagerðin búin að bjóða út, ef ég man rétt, fyrsta áfanga nú þegar og það verða núna 2 milljarðar, held ég að það sé, á ári sem fara í þann veghluta sem er framkvæmd á vegum Vegagerðarinnar en ekki Ganga og brúar.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261105T140548.html"
- },
- {
-  "key": "58f050ec7a44",
-  "speaker": "Dagur B. Eggertsson",
-  "party": "Samfylkingin",
-  "date": "05.11.2026",
-  "claim": "Við styðjum tveggja ríkja lausn, við styðjum sjálfstætt ríki Palestínu og undir forystu Össurar Skarphéðinssonar, þáverandi utanríkisráðherra, náðist mjög breið samstaða um það hér árið 2011.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261105T151136.html"
- },
- {
   "key": "1376804d19d8",
   "speaker": "Guðrún Hafsteinsdóttir",
   "party": "Sjálfstæðisflokkurinn",
@@ -5352,43 +4792,11 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261105T160643.html"
  },
  {
-  "key": "bb02b7754d20",
-  "speaker": "Alma D. Möller",
-  "party": "Samfylkingin",
-  "date": "05.11.2026",
-  "claim": "Eins og áður var nefnt hafa meðferðarbærir erfðabreytileikar verið kortlagðir hér á landi og eru 4% Íslendinga eru með slíkan breytileika í einhverju þeirra 73 áhættugena sem eru á reglulega uppfærðum lista bandarísku samtakanna American College of Medical Genetics and Genomics.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261105T162914.html"
- },
- {
-  "key": "e02a42214509",
-  "speaker": "Alma D. Möller",
-  "party": "Samfylkingin",
-  "date": "05.11.2026",
-  "claim": "Slíkt kallast meðferðarbærir erfðabreytileikar og benda rannsóknir til að 4% landsmanna beri slíkan breytileika.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261105T162914.html"
- },
- {
   "key": "684899081945",
   "speaker": "Bergþór Ólason",
   "party": "Miðflokkurinn",
   "date": "09.11.2026",
   "claim": "ráðherra fram gögn sem miða að því að Sundabraut kosti á núvirði 105 milljarða, Hvalfjarðargöngin í námunda við 25, sem sagt samanlagt 130 milljarða.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T140411.html"
- },
- {
-  "key": "d135ad201521",
-  "speaker": "Bergþór Ólason",
-  "party": "Miðflokkurinn",
-  "date": "09.11.2026",
-  "claim": "Núna mætir forstjóri hins nýja félags í viðtal og segir að þetta muni kosta öðrum hvorum megin við 200 milljarða.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T140411.html"
- },
- {
-  "key": "45dfa781474b",
-  "speaker": "Bergþór Ólason",
-  "party": "Miðflokkurinn",
-  "date": "09.11.2026",
-  "claim": "Kostnaður við þessi tvö verk hefur farið upp um 50% á fimm mánuðum.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T140411.html"
  },
  {
@@ -5408,43 +4816,11 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T140945.html"
  },
  {
-  "key": "a5b00da7af98",
-  "speaker": "Eyjólfur Ármannsson",
-  "party": "Flokkur fólksins",
-  "date": "09.11.2026",
-  "claim": "Hvaðan hann fær þessar tölur, ég veit ekki hvar hann fær 130 milljarða.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T140945.html"
- },
- {
-  "key": "50758db3b57a",
-  "speaker": "Eyjólfur Ármannsson",
-  "party": "Flokkur fólksins",
-  "date": "09.11.2026",
-  "claim": "En guð minn góður, ef ég hef nefnt 130 milljarða þá er það spurning um það hvort þetta séu göng eða brú.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T140945.html"
- },
- {
-  "key": "ac1f8cb50ba9",
-  "speaker": "Eyjólfur Ármannsson",
-  "party": "Flokkur fólksins",
-  "date": "09.11.2026",
-  "claim": "Þá erum við komin í kringum 200 milljarða af því að 30 + 160 = 190 milljarðar.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T142107.html"
- },
- {
   "key": "fbf16e49d1c5",
   "speaker": "Eyjólfur Ármannsson",
   "party": "Flokkur fólksins",
   "date": "09.11.2026",
   "claim": "Varðandi þær tölur sem hefur hér verið rætt um er framkvæmdakostnaður Sundabrautar áætlaður á bilinu 140–160 milljarðar eftir því hvort það sé brú eða göng.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T142107.html"
- },
- {
-  "key": "839aa269d674",
-  "speaker": "Eyjólfur Ármannsson",
-  "party": "Flokkur fólksins",
-  "date": "09.11.2026",
-  "claim": "Hvalfjörður er áætlaður, eða sem sagt það sem ég best veit, um 30 milljarðar, Hvalfjörður 2.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T142107.html"
  },
  {
@@ -5454,22 +4830,6 @@
   "date": "09.11.2026",
   "claim": "Svo er líka farið í innviðafélagið, framkvæmd upp á 21 milljarð.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T142107.html"
- },
- {
-  "key": "924ca1da3de0",
-  "speaker": "Nanna Margrét Gunnlaugsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "09.11.2026",
-  "claim": "ráðherra því að verkefnin muni kosta 130 milljarða og núna segir Göng og brú að þau kosti 200.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T142654.html"
- },
- {
-  "key": "2ba3ef9c8047",
-  "speaker": "Nanna Margrét Gunnlaugsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "09.11.2026",
-  "claim": "Við getum ekki bara sagt að þetta sé okkur óviðkomandi ef félagið áætlar að kostnaðurinn fari upp um 70 milljarða á tveimur mánuðum fyrir sömu verkefni.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T142654.html"
  },
  {
   "key": "abe8a1b30fdb",
@@ -5509,22 +4869,6 @@
   "party": "Sjálfstæðisflokkurinn",
   "date": "09.11.2026",
   "claim": "Það er fagnaðarefni, ætla ég að leyfa mér að segja, að meiri hlutinn hafi ákveðið að lækka sektirnar eða veltutengt sektarhámark úr 4% í 2%.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T152028.html"
- },
- {
-  "key": "6604ebecbf87",
-  "speaker": "Ólafur Adolfsson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "09.11.2026",
-  "claim": "Mér fannst það koma alveg skýrt fram hjá fulltrúum atvinnulífsins að mönnum fyndist þetta hátt, þessi 4%.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T152028.html"
- },
- {
-  "key": "12eb54c81558",
-  "speaker": "Ólafur Adolfsson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "09.11.2026",
-  "claim": "Ég svo sem get ekki sagt nákvæmlega til um það hvernig menn ákváðu þá að þetta yrði 2% af veltu en það er alla vega verið að gera að einhverju leyti tilraun til þess að koma til móts við þessar athugasemdir.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T152028.html"
  },
  {
@@ -5568,14 +4912,6 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T172208.html"
  },
  {
-  "key": "9b78bd52cc8c",
-  "speaker": "Njáll Trausti Friðbertsson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "09.11.2026",
-  "claim": "Síðan eftir Úkraínustríðið leið ekki langur tími þangað til jarðhræringar hófust á Reykjanesi sem er nú kannski eitt stærsta inngrip sem hefur orðið hér síðan í Vestmannaeyjagosinu, þar sem 1% þjóðarinnar þurfti að flytja vegna þeirra jarðhræringa.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T172208.html"
- },
- {
   "key": "f35a77faea03",
   "speaker": "Þorbjörg Sigríður Gunnlaugsdóttir",
   "party": "Viðreisn",
@@ -5616,76 +4952,12 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T190355.html"
  },
  {
-  "key": "98db1eec4036",
-  "speaker": "Kolbrún Áslaugar Baldursdóttir",
-  "party": "Flokkur fólksins",
-  "date": "10.11.2026",
-  "claim": "Mikið hefur verið rætt um börn með fjölþættan vanda sem ríkið er nú að taka við af sveitarfélögunum og um 4,5 milljarðar renna á næsta ári til barna með fjölþættan vanda, þar af 3 milljarðar kr.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T143756.html"
- },
- {
   "key": "fe026065644b",
   "speaker": "Kolbrún Áslaugar Baldursdóttir",
   "party": "Flokkur fólksins",
   "date": "10.11.2026",
   "claim": "Í minnisblaði frá ráðuneytinu kom fram að með breytingum á almennum hegningarlögum árið 2012 hefði nýju ákvæði verið bætt við þar sem lögð væri refsing við því að ráða barn til þátttöku í nektar- eða klámsýningu, skipuleggja slíka þátttöku, valda þátttöku með öðrum hætti eða hafa af henni ávinning.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T143756.html"
- },
- {
-  "key": "ebd2d8b54685",
-  "speaker": "Rósa Guðbjartsdóttir",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "10.11.2026",
-  "claim": "Í kjölfar dómanna var ráðist í umtalsverðar breytingar á kerfinu þar ytra, auk þess sem fjölskipaður hæstiréttur Noregs brást við með þremur stefnumarkandi dómum árið 2020.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T151441.html"
- },
- {
-  "key": "f44963700b41",
-  "speaker": "Kolbrún Áslaugar Baldursdóttir",
-  "party": "Flokkur fólksins",
-  "date": "10.11.2026",
-  "claim": "Við erum búin að ræða um þessa 4,5 milljarða sem fara til barna með fjölþættan vanda og þar af er 800 millj.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T164849.html"
- },
- {
-  "key": "56c4bfeede5f",
-  "speaker": "Kolbrún Áslaugar Baldursdóttir",
-  "party": "Flokkur fólksins",
-  "date": "10.11.2026",
-  "claim": "Þá fjallaði nefndin um fjármögnun innleiðingar farsældarlaganna í ljósi athugasemda umsagnaraðila við fyrirhugaða skerðingu á fjárframlagi til sveitarfélaga í fjárlagafrumvarpi fyrir árið 2027.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T164849.html"
- },
- {
-  "key": "c64d88153d97",
-  "speaker": "Kolbrún Áslaugar Baldursdóttir",
-  "party": "Flokkur fólksins",
-  "date": "10.11.2026",
-  "claim": "Farsældarlögin tóku gildi árið 2022 og markmiðið með þeim var að börn og fjölskyldur þeirra þyrftu ekki að ganga milli stofnana eftir þjónustu.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T164849.html"
- },
- {
-  "key": "03afe0dcbd36",
-  "speaker": "Kolbrún Áslaugar Baldursdóttir",
-  "party": "Flokkur fólksins",
-  "date": "10.11.2026",
-  "claim": "Ég veit að það var búin að vera mikil umræða um þennan 1,1 milljarð, ég þarf ekki að útskýra það frekar, en það voru þessar greiðslur til sveitarfélaganna sem eru ekki lengur og sveitarfélögin voru mjög ósátt með að það kæmi ekki þessi greiðsla núna.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T164849.html"
- },
- {
-  "key": "18f10788b74f",
-  "speaker": "Rósa Guðbjartsdóttir",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "10.11.2026",
-  "claim": "Vegna þess að þessi 1,1 milljarður sem vantar inn í að klára innleiðinguna — innleiðingin hefur sannarlega tekið lengri tíma en búist var við og það var talað um fimm ár í því sambandi en hún er að taka lengri tíma.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T170957.html"
- },
- {
-  "key": "e01c7564ad5d",
-  "speaker": "Rósa Guðbjartsdóttir",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "10.11.2026",
-  "claim": "En í nefndarálitinu segir, með leyfi forseta: „Umsagnaraðilar hafa bent á að samkvæmt frumvarpi til fjárlaga fyrir árið 2027 munu fjárframlög vegna innleiðingar laga um samþættingu þjónustu í þágu farsældar barna, nr.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T170957.html"
  },
  {
   "key": "5ce096d89b89",
@@ -5702,14 +4974,6 @@
   "date": "10.11.2026",
   "claim": "sem eru ætlaðar til svæðisstöðva íþróttahéraða og síðan eru rúmlega 300 milljónir sem eru þá til annarra aðgerða en, virðulegur forseti, ef við deilum því nú niður á þessi ár sem hér er um rætt eru það rétt rúmlega 200 millj.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T173737.html"
- },
- {
-  "key": "8beb380459cc",
-  "speaker": "Pawel Bartoszek",
-  "party": "Viðreisn",
-  "date": "10.11.2026",
-  "claim": "Það eru til lönd sem eru kannski enn þá meira jaðardæmi þar sem kannski 10–20% allra íbúa eru með ríkisborgararétt í landinu og hin eru alltaf eitthvert tímabundið aðflutt vinnuafl sem nýtur ekki fullra pólitískra réttinda, talar ekki tungumálið o.s.frv.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T180420.html"
  },
  {
   "key": "ed19b225c8f2",
@@ -5752,14 +5016,6 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T185843.html"
  },
  {
-  "key": "acf554d76f59",
-  "speaker": "Njáll Trausti Friðbertsson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "10.11.2026",
-  "claim": "13% er mun lægri tala heldur en ég hélt þegar hún kemur fram þegar það var búið að skoða þetta miðað við annars vegar neysluvísitölu og hækkun á Loftbrúnni.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T185843.html"
- },
- {
   "key": "32d8aafaba64",
   "speaker": "Njáll Trausti Friðbertsson",
   "party": "Sjálfstæðisflokkurinn",
@@ -5768,36 +5024,12 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T185843.html"
  },
  {
-  "key": "af04ca43df68",
-  "speaker": "Arna Lára Jónsdóttir",
-  "party": "Samfylkingin",
-  "date": "10.11.2026",
-  "claim": "Ég vil velta því upp hvort það sé ekki kominn tími til að við staðsetjum störf og við erum reyndar farin að gera það með sameinuðu sýslumannsembættin þar sem við gerum kröfu um að 65% starfa hjá sýslumönnum verði á landsbyggðinni.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T192813.html"
- },
- {
   "key": "449a04fa4e62",
   "speaker": "Þórarinn Ingi Pétursson",
   "party": "Framsókn",
   "date": "10.11.2026",
   "claim": "Í þessum lið hér, B.10, er ekki neitt kostnaðarmat eða áætlun um þennan þátt en aftur á móti í lið B.11, sem snýr að matvælaöryggi, nýsköpun og nýliðun í matvælaframleiðslu, er heildarframlag af byggðaáætlun 35 milljónir.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T195642.html"
- },
- {
-  "key": "623b06d9c142",
-  "speaker": "Ingveldur Anna Sigurðardóttir",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "10.11.2026",
-  "claim": "í skattfrádrátt og lægra skattþrep fyrir tekjuskatt einstaklinga er 18,5% en 22% annars staðar í Noregi.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T202959.html"
- },
- {
-  "key": "64fd904cfb11",
-  "speaker": "Ingveldur Anna Sigurðardóttir",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "10.11.2026",
-  "claim": "Arna Lára Jónsdóttir, að mig minnir, inn á sameiningu sýslumanna og þar er tryggt að 60% stöðugilda séu á landsbyggðinni.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T202959.html"
  },
  {
   "key": "8e6560eedfe2",
@@ -5816,27 +5048,11 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T202959.html"
  },
  {
-  "key": "16a0bf7fbcbf",
-  "speaker": "Ólafur Adolfsson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "10.11.2026",
-  "claim": "innviðaráðherra hérna enn þá langar mig kannski til að nefna að ég sakna þess aðeins úr þessari tillögu til þingsályktunar að við séum ekki hér að ávarpa 5,3% pottinn.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T211922.html"
- },
- {
   "key": "881f6390e430",
   "speaker": "Njáll Trausti Friðbertsson",
   "party": "Sjálfstæðisflokkurinn",
   "date": "10.11.2026",
   "claim": "Þá var hlutfall Hvítár-Hvítársvæðisins 84–85% og restin af landinu var um 15%.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T215349.html"
- },
- {
-  "key": "fa2f736fc384",
-  "speaker": "Njáll Trausti Friðbertsson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "10.11.2026",
-  "claim": "Ætli verðgildi hans í dag, ef hann væri uppfærður, sé ekki um 10 milljarðar og það hefur margkomið upp og sá sem hér stendur hefur rætt það í þingsal að það þyrfti kannski að leggja 35 milljónir í vetrarþjónustuna til að opna hann og tengja bæði upp að Dettifossi úr Kelduhverfi og svo af þjóðvegi 1 niður að Dettifossi.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T215349.html"
  },
  {
@@ -5862,46 +5078,6 @@
   "date": "10.11.2026",
   "claim": "Varðandi fjármögnunina þá vil ég ítreka það sem ég sagði í ræðu minni að samkvæmt fjárlagafrumvarpi fyrir næsta ár og fjármálaáætlun sem er til ársins 2031 er gert ráð fyrir að heildarframlög til málaflokksins, byggðamála, nemi rúmum 9,1 milljarði kr.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T223814.html"
- },
- {
-  "key": "62a71356491b",
-  "speaker": "Inga Sæland",
-  "party": "Flokkur fólksins",
-  "date": "11.11.2026",
-  "claim": "Lágmarkskrafa að okkar leyti er sú að viðurkenna að það er algerlega glórulaust að ímynda sér það að í einum skóla séu 56% nemenda sem fá A á meðan í öðrum skóla ekki einn einasti nemandi og að við skulum gefa þessum einstaklingum í þessum skóla forgang inn í framhaldsskólann okkar þar sem þeirra fyrsta val verður ofan á á meðan aðrir eru látnir sitja eftir.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261111T135447.html"
- },
- {
-  "key": "a33029420e09",
-  "speaker": "Árni Helgason",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "11.11.2026",
-  "claim": "Verktakar reka sig á 11–12% vöxtum, hafa þurft að verja stórfé í kostnað til að fá lóðir o.s.frv.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261111T140111.html"
- },
- {
-  "key": "31c390e765e8",
-  "speaker": "Jón Pétur Zimsen",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "11.11.2026",
-  "claim": "Ég hef sérstakar áhyggjur af þeim börnum sem eru ekki með sterkt bakland, það eru 30–40% sem eru ekki með sterkt bakland, og þegar ábyrgðin liggur alfarið á þeirra foreldrum og þá foreldrum annarra hef ég áhyggjur af þessum nemendahópi og af þessum barnahópi þar sem foreldrarnir eru ekki tilbúnir í það hlutverk að sjá til þess að börnin séu ekki á samfélagsmiðlum.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261111T163208.html"
- },
- {
-  "key": "9fd5a1011db6",
-  "speaker": "Inga Sæland",
-  "party": "Flokkur fólksins",
-  "date": "11.11.2026",
-  "claim": "Ég segi: Hverjir þurfa meira á þessum stuðningi að halda; þeir sem eru með árslaun upp á 4–5 milljónir og börnin sín eða hinir sem eru með 20 og allt upp í 44 milljónir í árstekjur?",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261111T175718.html"
- },
- {
-  "key": "6ee55babbf08",
-  "speaker": "Inga Sæland",
-  "party": "Flokkur fólksins",
-  "date": "11.11.2026",
-  "claim": "Þessi fátækt hefur einungis vaxið og er núna á bilinu 11–15%.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261111T175718.html"
  },
  {
   "key": "6e6273cce0d9",
@@ -5936,100 +5112,12 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T135926.html"
  },
  {
-  "key": "d0e58f152710",
-  "speaker": "Jón Pétur Zimsen",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "16.11.2026",
-  "claim": "Erum við að taka upp það kerfi sem almenningur heldur að verið sé að taka upp, hlutfallskvarðann 1–10?",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T135926.html"
- },
- {
   "key": "bdd5ed666d18",
   "speaker": "Inga Sæland",
   "party": "Flokkur fólksins",
   "date": "16.11.2026",
   "claim": "Hér hafa tæplega 70% allra skóla eftir skoðanakönnun sem var gerð við grunnskólana okkar lýst því yfir að þeir skilji mjög vel hvað hér fer fram.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T140143.html"
- },
- {
-  "key": "9cd5158b2c20",
-  "speaker": "Inga Sæland",
-  "party": "Flokkur fólksins",
-  "date": "16.11.2026",
-  "claim": "að einhver einn skóli geti haft 56% nemenda sinna með A á meðan skóli einhvers staðar annars staðar úti á landi er ekki með einn einasta nemanda sinn með einkunnina A.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T140143.html"
- },
- {
-  "key": "53a9bebfbb0c",
-  "speaker": "Inga Sæland",
-  "party": "Flokkur fólksins",
-  "date": "16.11.2026",
-  "claim": "þingmaður sé hérna að láta sópa að sér í einhverjum pólitískum tilgangi er varðar börnin okkar þá er hann 100% sammála þeirri vegferð sem við erum á hér og nú.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T140525.html"
- },
- {
-  "key": "16b5884071e7",
-  "speaker": "Guðlaugur Þór Þórðarson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "16.11.2026",
-  "claim": "Við sjáum það að uppfærslan sýndi að þetta hækkaði gríðarlega mikið eða úr 120 milljörðum í 311 milljarða.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T142441.html"
- },
- {
-  "key": "ddf48da2ff30",
-  "speaker": "Sigurður Ingi Jóhannsson",
-  "party": "Framsókn",
-  "date": "16.11.2026",
-  "claim": "Það var einfaldlega ekki hægt að koma þeim öllum fyrir innan samgönguáætlunar vegna þeirra krafna um að nú væri komið að höfuðborgarsvæðinu því það hefði verið gerður samningur við ríkisstjórnina 2009–2013 um að gera ekkert í tíu ár og setja 1 milljarð í almenningssamgöngur í staðinn, ekkert í tíu ár.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T144048.html"
- },
- {
-  "key": "35a0f55a5551",
-  "speaker": "Sigurður Örn Hilmarsson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "16.11.2026",
-  "claim": "50 milljarðar eiga að koma af sölu Keldnalands en borgarstjóri segir að sú áætlun geti aldrei gengið eftir.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T144531.html"
- },
- {
-  "key": "368482149edb",
-  "speaker": "Sigurður Örn Hilmarsson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "16.11.2026",
-  "claim": "Þar er bara komin hola sem mér reiknast til að sé upp á 27 milljarða samkvæmt útreikningum sjálfs fjármálaráðherra.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T144531.html"
- },
- {
-  "key": "8f22f0a723a8",
-  "speaker": "Ásthildur Lóa Þórsdóttir",
-  "party": "Flokkur fólksins",
-  "date": "16.11.2026",
-  "claim": "Sáttmálinn er að stórum hluta þeirra eigið afkvæmi enda sat Sjálfstæðisflokkurinn beggja vegna borðsins, bæði í ríkisstjórn og í sveitarstjórnum, þegar hann var undirritaður árið 2019 og uppfærður í ágúst 2024.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T144810.html"
- },
- {
-  "key": "a0369474074e",
-  "speaker": "Ásthildur Lóa Þórsdóttir",
-  "party": "Flokkur fólksins",
-  "date": "16.11.2026",
-  "claim": "hagnaði á síðasta ári og færir ríkissjóði um 19 milljarða kr.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T144810.html"
- },
- {
-  "key": "4c2e5568a261",
-  "speaker": "Ásthildur Lóa Þórsdóttir",
-  "party": "Flokkur fólksins",
-  "date": "16.11.2026",
-  "claim": "í arð á þessu ári ofan á 19 milljarða í skattgreiðslur.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T144810.html"
- },
- {
-  "key": "59dce2bc1ea0",
-  "speaker": "Eyjólfur Ármannsson",
-  "party": "Flokkur fólksins",
-  "date": "16.11.2026",
-  "claim": "Frá því að sáttmálinn var samþykktur árið 2019 og við uppfærslu hans sumarið 2024 hefur verið skýrt kveðið á um fjármögnun hans.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T150247.html"
  },
  {
   "key": "9a97a20f1e5a",
@@ -6064,22 +5152,6 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T153213.html"
  },
  {
-  "key": "5524dd8a64bf",
-  "speaker": "Árni Helgason",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "16.11.2026",
-  "claim": "um 1.000 íbúðir inn í Bjarg og óráðstafað eigið fé upp á einhverja 35–36 milljarða, samkvæmt nýjasta ársreikningi, þannig að þetta kerfi hefur verið keyrt upp mjög hratt undanfarin ár.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T160551.html"
- },
- {
-  "key": "69dc58a59428",
-  "speaker": "Árni Helgason",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "16.11.2026",
-  "claim": "18–20 milljónir held ég að hafi verið nefndar hér sem dæmi um 100 m² íbúð í Reykjavík.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T160551.html"
- },
- {
   "key": "4d8c3cea5ef7",
   "speaker": "Árni Helgason",
   "party": "Sjálfstæðisflokkurinn",
@@ -6110,14 +5182,6 @@
   "date": "16.11.2026",
   "claim": "Þetta finnst ekki hérna en í öllu falli liggur fyrir í þessu að frumvarpið varðar hátt í 12 milljarða.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T171405.html"
- },
- {
-  "key": "ed1c94458556",
-  "speaker": "Arna Lára Jónsdóttir",
-  "party": "Samfylkingin",
-  "date": "16.11.2026",
-  "claim": "Algengt er að miða við 10% af heildareignum en með hliðsjón af smæð íslenska markaðarins og til að tryggja öfluga vernd minnihlutahluthafa kveður 3.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T182844.html"
  },
  {
   "key": "1ec5c5db83b2",
@@ -6152,36 +5216,12 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T183843.html"
  },
  {
-  "key": "2fc8dadf8274",
-  "speaker": "Nanna Margrét Gunnlaugsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "16.11.2026",
-  "claim": "Í greinargerðinni sjálfri segir að algengast sé að miða við 10% af heildareignum en frumvarpið miðar við 5%.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T183843.html"
- },
- {
-  "key": "15fc98457d52",
-  "speaker": "Nanna Margrét Gunnlaugsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "16.11.2026",
-  "claim": "Skráðum félögum í evrópskum kauphöllum hefur fækkað ár frá ári og sambandið samþykkti árið 2024 nýjar reglur til að draga úr reglubyrði skráðra félaga.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T183843.html"
- },
- {
   "key": "e942d5d784f2",
   "speaker": "Sigurður Örn Hilmarsson",
   "party": "Sjálfstæðisflokkurinn",
   "date": "16.11.2026",
   "claim": "Þá eru mörkin færð niður í 5% af heildareignum og markaðsvirði á meðan algengara er 10% viðmið í Evrópu.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T191352.html"
- },
- {
-  "key": "fb82d97b12a1",
-  "speaker": "Arna Lára Jónsdóttir",
-  "party": "Samfylkingin",
-  "date": "16.11.2026",
-  "claim": "Þá áréttar meiri hlutinn mikilvægi þeirrar grundvallarhugsunar sem lá að baki því fyrirkomulagi að fela Hagstofunni þetta hlutverk árið 2009 þar sem leitast var við að undirstrika mikilvægi þess að sú efnahagsspá sem notuð er af stjórnvöldum hverju sinni sé unnin af sjálfstæðum og óháðum aðila.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T192741.html"
  },
  {
   "key": "9ecd9905b52c",
@@ -6224,148 +5264,12 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261119T210413.html"
  },
  {
-  "key": "78c53cf2ba82",
-  "speaker": "Ingibjörg Davíðsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "19.11.2026",
-  "claim": "Ég tel að ferðaþjónustan sé í mótvindi og sá mótvindur sé hreinlega í boði stjórnvalda vegna þess að samanlögð skattaáhrif fjárlaganna á ferðaþjónustu nema 10–11 milljörðum króna á árinu 2027.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261119T210929.html"
- },
- {
-  "key": "0f1402d3a001",
-  "speaker": "Ingibjörg Davíðsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "19.11.2026",
-  "claim": "Bara til að minna á þá var heildarafkoma greinarinnar árið 2024 20 milljarðar þannig að þessar skattahækkanir á ferðaþjónustuna jafngilda því um helmingi allrar afkomu greinarinnar 2024.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261119T210929.html"
- },
- {
   "key": "7230edcc2724",
   "speaker": "Ingibjörg Davíðsdóttir",
   "party": "Miðflokkurinn",
   "date": "19.11.2026",
   "claim": "Lagt er til að viðmiðið lækki úr 1% í 0,5% til næstu fimm ára og verði tímabundið 0% árið 2027.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261119T212416.html"
- },
- {
-  "key": "529d4b50a685",
-  "speaker": "Ingibjörg Davíðsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "19.11.2026",
-  "claim": "á móti 1 milljarði frá ríkinu mætti laða að um 100.000 ferðamenn til viðbótar og skapa rúmlega 8 milljarða kr.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261119T212416.html"
- },
- {
-  "key": "2b8449aa0989",
-  "speaker": "Ingibjörg Davíðsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "19.11.2026",
-  "claim": "Enn eitt dæmi: Lækkun á endurgreiðslu virðisaukaskatts vegna vinnu við íbúðarhúsnæði úr 35% í 20%.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261119T212416.html"
- },
- {
-  "key": "dafddc932b47",
-  "speaker": "Ingibjörg Davíðsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "19.11.2026",
-  "claim": "Nú ári síðar er síðan lagt til að hækka kílómetraskattinn um tæp 16% til að afla ríkissjóði 4 milljarða kr.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261119T212416.html"
- },
- {
-  "key": "ec6125fb1db5",
-  "speaker": "Berglind Harpa Svavarsdóttir",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "19.11.2026",
-  "claim": "10–11 milljarðar, sem eru um helmingur afkomu greinarinnar, eru ansi stór biti og þá er verið að gera ráð fyrir engri fækkun ferðamanna eða nokkru.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261119T211149.html"
- },
- {
-  "key": "6d8b2f3771e0",
-  "speaker": "Berglind Harpa Svavarsdóttir",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "19.11.2026",
-  "claim": "Strax sáum við áhrifin varðandi þessa hækkun á virðisaukaskatti úr 11% í 24%.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261119T211149.html"
- },
- {
-  "key": "6557e5992ea3",
-  "speaker": "Ingveldur Anna Sigurðardóttir",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "19.11.2026",
-  "claim": "Að mínu mati liggja ekki fyrir nægjanlegar greiningar um það og ég tel að þessir 7 milljarðar muni bara alls ekki skila sér.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261119T214732.html"
- },
- {
-  "key": "1d84b4776eae",
-  "speaker": "Ingibjörg Davíðsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "19.11.2026",
-  "claim": "Ef 30% ferðamanna myndu dvelja einni nótt lengur á Íslandi gæti það skilað 6 milljörðum.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261119T215656.html"
- },
- {
-  "key": "c1d23f2ffdb4",
-  "speaker": "Ingibjörg Davíðsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "19.11.2026",
-  "claim": "Ég ætla að byrja á síðustu tillögunni, sem ég held að sé bara mjög vel framkvæmanleg, sem er að ef 30% ferðamanna dveldu einni nótt lengur á Íslandi gæti það skilað um 6 millj.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261119T220055.html"
- },
- {
-  "key": "b7e2b887a918",
-  "speaker": "Ingibjörg Davíðsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "19.11.2026",
-  "claim": "Síðan er hægt að styrkja heilsársferðaþjónustuna með því að auka nýtingu utan háannar um 10% og skapa þannig 8,3 millj.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261119T220055.html"
- },
- {
-  "key": "8998578ccfc6",
-  "speaker": "Ingibjörg Davíðsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "19.11.2026",
-  "claim": "Það þýðir að það mun gefa 3,8–5,7 milljarða en ef það á að vera sjálfbær vöxtur er ekki hægt að skattleggja ferðaþjónustuna í drep.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261119T220055.html"
- },
- {
-  "key": "57850969f8f1",
-  "speaker": "Stefán Vagn Stefánsson",
-  "party": "Framsókn",
-  "date": "19.11.2026",
-  "claim": "En það er því miður þannig að í fjárlögum og fjármálaáætlun sjást þess ekki merki að þær auknu tekjur sem við ætlum að ná út úr þessum skatti, þessir 6,5 milljarðar árið 2028 — við náum því nú ekki 2027 þar sem þetta kemur nú ekki inn fyrr en í maí ef ég man rétt.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261119T220232.html"
- },
- {
-  "key": "7dfe497de498",
-  "speaker": "Stefán Vagn Stefánsson",
-  "party": "Framsókn",
-  "date": "19.11.2026",
-  "claim": "Það er aftur svolítið sérstakt að miða við 6 milljarða aukningu, 5–6 milljarða kr.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261119T220232.html"
- },
- {
-  "key": "3d441d4119a7",
-  "speaker": "Stefán Vagn Stefánsson",
-  "party": "Framsókn",
-  "date": "19.11.2026",
-  "claim": "Það er vegna þess að það er afskaplega ólíklegt að menn ætli í raun og veru að fara hér í innviðauppbyggingu á þessu svæði fyrir 6–6,5 milljarða á ári næstu árin.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261119T220232.html"
- },
- {
-  "key": "240314cb94e7",
-  "speaker": "Stefán Vagn Stefánsson",
-  "party": "Framsókn",
-  "date": "19.11.2026",
-  "claim": "Skattarnir sem nú eru að leggjast á ferðaþjónustuna, bara greinina í heild, hafa kannski verið metnir á 11 milljarða, sem er um helmingurinn af hagnaði greinarinnar árið 2025.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261119T220232.html"
- },
- {
-  "key": "3ebc9ada5c09",
-  "speaker": "Jens Garðar Helgason",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "19.11.2026",
-  "claim": "Ekki er það heilbrigðisþjónustan, tryggingarnar borga hana, 200 milljarðar í skatta og gjöld og núna eru 13,5 milljarðar, baðskattur, innviðagjaldið og allt heila klabbið, og svo bætist við kílómetragjaldið á bílaleigurnar en það er bara verið að setja 1,3 milljarða í innviði og það er lækkun frá 2025.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261119T221757.html"
  },
  {
   "key": "4141f683629f",
@@ -6400,38 +5304,6 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261120T143759.html"
  },
  {
-  "key": "a86f941002c3",
-  "speaker": "Guðlaugur Þór Þórðarson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "20.11.2026",
-  "claim": "Þegar ég horfi á þetta frumvarp eru áhyggjur mínar þessar, svo að ég einfaldi það bara: Ef ráðuneytið setur inn í frumvarpið að tekjur ríkis og sveitarfélaga muni hækka um 450 milljónir þá verðum við að vita hvað það þýðir.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261120T143759.html"
- },
- {
-  "key": "4cfaa426aee5",
-  "speaker": "Guðlaugur Þór Þórðarson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "20.11.2026",
-  "claim": "Ef þetta er skattalækkun, af hverju skilar þetta þá meiri tekjum í ríkissjóð og til sveitarfélaganna, svo munar 450 milljónum?",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261120T143759.html"
- },
- {
-  "key": "6c7a13ff31e7",
-  "speaker": "Guðlaugur Þór Þórðarson",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "20.11.2026",
-  "claim": "Ég myndi ætla að þann hóp sem þarna er tilgreindur myndi muna um að greiða 450 milljónum meira á ári í skatta.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261120T143759.html"
- },
- {
-  "key": "fb9a0312de3f",
-  "speaker": "Nanna Margrét Gunnlaugsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "20.11.2026",
-  "claim": "Spurningin mín í seinni umferð er sú: Er ekki mjög mikilvægt að við í efnahags- og viðskiptanefnd og kannski fjárlaganefnd líka, þetta kemur inn á þeirra borð, fáum þetta áhrifamat og greiningu á því hvernig þessar 450 milljónir urðu til?",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261120T145704.html"
- },
- {
   "key": "eb804a04ae77",
   "speaker": "Guðlaugur Þór Þórðarson",
   "party": "Sjálfstæðisflokkurinn",
@@ -6448,52 +5320,12 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261120T145829.html"
  },
  {
-  "key": "e5cdec7e8017",
-  "speaker": "Sigurður Ingi Jóhannsson",
-  "party": "Framsókn",
-  "date": "23.11.2026",
-  "claim": "Beinar tekjur af ferðamönnum eru, fyrir utan þessa 200 milljarða plús sem koma með óbeinum hætti, upp á eitthvað á annan tug milljarða.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261123T141014.html"
- },
- {
   "key": "23a1b10fb649",
   "speaker": "Jens Garðar Helgason",
   "party": "Sjálfstæðisflokkurinn",
   "date": "23.11.2026",
   "claim": "Í b- og c-lið erum við að tala um að í b-lið fari upphæðin úr 50 milljónum í 65 og í c-lið úr 100 í 130 milljónir.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261123T141748.html"
- },
- {
-  "key": "4e509e0e5881",
-  "speaker": "Jens Garðar Helgason",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "23.11.2026",
-  "claim": "Hér er aftur á ferðinni sérstök grein þar sem talað er um að fyrirtæki sem er með heildareignir upp á 200 milljónir megi ekki nota hnappinn svokallaða.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261123T142301.html"
- },
- {
-  "key": "57a5297d7d64",
-  "speaker": "Jens Garðar Helgason",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "23.11.2026",
-  "claim": "200 milljónir geta verið ein fasteign sem í rauninni verður til þess að viðkomandi fyrirtæki getur ekki nýtt hnappinn.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261123T142301.html"
- },
- {
-  "key": "ea7c2eb651d6",
-  "speaker": "Nanna Margrét Gunnlaugsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "23.11.2026",
-  "claim": "En samkvæmt frumvarpinu missa minnstu fyrirtækin líka réttinn, þegar eignirnar fara yfir 200 milljónir, til að skila einföldum ársreikningi þannig að fyrst meiri hlutinn vill ekki fella þá reglu brott leggjum við til að miðað verði við skuldir en ekki eignir.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261123T142526.html"
- },
- {
-  "key": "12ebd4e1604a",
-  "speaker": "Nanna Margrét Gunnlaugsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "23.11.2026",
-  "claim": "Örfélög, sem sagt, með eignir yfir 200 milljónir, missa réttinn til að skila einföldum ársreikningi.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261123T142744.html"
  },
  {
   "key": "9e6b7732ffc0",
@@ -6512,68 +5344,12 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261123T142944.html"
  },
  {
-  "key": "d8c3ac00de05",
-  "speaker": "Nanna Margrét Gunnlaugsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "23.11.2026",
-  "claim": "Samkvæmt frumvarpinu þarf félag með eignir yfir 1,5 milljarða að kaupa fulla endurskoðun, sama hver veltan er og hversu margir vinna þar.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261123T143328.html"
- },
- {
-  "key": "2b79c3637239",
-  "speaker": "Jens Garðar Helgason",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "23.11.2026",
-  "claim": "miðað við 1,5 milljarða í skuldir frekar en 1,5 milljarða í eignir — það verði tekið tillit til hennar.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261123T143835.html"
- },
- {
-  "key": "3aa7cd4d3009",
-  "speaker": "Jens Garðar Helgason",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "23.11.2026",
-  "claim": "Hér er á ferðinni, varðandi 1,5 milljarða í eignir, íslensk gullhúðun.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261123T143835.html"
- },
- {
-  "key": "bef311714d2e",
-  "speaker": "Jens Garðar Helgason",
-  "party": "Sjálfstæðisflokkurinn",
-  "date": "23.11.2026",
-  "claim": "Þótt þú getir fundið einhver slík dæmi annars staðar í heiminum réttlætir það ekki eða breytir því ekki að þú ert að gullhúða málið með því að hafa 1,5 milljarða í eignir.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261123T143835.html"
- },
- {
   "key": "20787ce2ba53",
   "speaker": "Jens Garðar Helgason",
   "party": "Sjálfstæðisflokkurinn",
   "date": "23.11.2026",
   "claim": "Lögin eiga að taka gildi fyrir reikningsárið 2026 sem senn er á enda þannig að félög hefðu þurft að vera að halda aðalfund, skipa endurskoðunarnefnd og ýmislegt.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261123T144727.html"
- },
- {
-  "key": "b346c1c58bf0",
-  "speaker": "Nanna Margrét Gunnlaugsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "23.11.2026",
-  "claim": "Í öðru lagi að réttur félags til að fá nafn, heimilisfang og netfang hluthafa nái aðeins til þeirra sem eiga 0,5% eða meira eins og tilskipunin leyfir.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261123T151332.html"
- },
- {
-  "key": "069cf5951ab6",
-  "speaker": "Nanna Margrét Gunnlaugsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "23.11.2026",
-  "claim": "Í ofanálag er 0,5% heimildin ekki nýtt og reglugerðarheimildin er víðari en þörf er á.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261123T151655.html"
- },
- {
-  "key": "16a38e176df3",
-  "speaker": "Nanna Margrét Gunnlaugsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "23.11.2026",
-  "claim": "Samkvæmt greinargerð frumvarpsins sjálfs er algengast að í EES-ríkjunum, varðandi viðskipti við tengda aðila, þurfi samþykki stjórnar og opinbera tilkynningu þegar þau ná 10% af heildareignum félagsins.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261123T152021.html"
  },
  {
   "key": "f94c2b550a09",
@@ -6616,14 +5392,6 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261123T160027.html"
  },
  {
-  "key": "7385f37c82e4",
-  "speaker": "Grímur Grímsson",
-  "party": "Viðreisn",
-  "date": "23.11.2026",
-  "claim": "En það er hins vegar þannig að á alþjóðlega flugvöllinn á Keflavíkurflugvelli koma, held ég megi segja, 95% af þeim sem koma til Íslands.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261123T160253.html"
- },
- {
   "key": "9d139691ee38",
   "speaker": "Þórunn Sveinbjarnardóttir",
   "party": "Samfylkingin",
@@ -6648,14 +5416,6 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261208T133033.html"
  },
  {
-  "key": "0ab46dd81337",
-  "speaker": "Alma D. Möller",
-  "party": "Samfylkingin",
-  "date": "08.12.2026",
-  "claim": "Viðbótin á næsta ári er 800 milljónir í þennan lyfjaflokk og mér er til efs að það dugi til, en það hefur verið bætt í þennan flokk inni í fjárauka því að það er auðvitað öllum ljóst hversu mikilvægt þetta er.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261208T134427.html"
- },
- {
   "key": "261cecab4731",
   "speaker": "Guðrún Hafsteinsdóttir",
   "party": "Sjálfstæðisflokkurinn",
@@ -6664,139 +5424,11 @@
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261208T134643.html"
  },
  {
-  "key": "f0c128fc6fdf",
-  "speaker": "Alma D. Möller",
-  "party": "Samfylkingin",
-  "date": "08.12.2026",
-  "claim": "Þetta er það sem hefur fengist samþykkt, 800 milljónir.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261208T134815.html"
- },
- {
-  "key": "973c7722992d",
-  "speaker": "Sigríður Á. Andersen",
-  "party": "Miðflokkurinn",
-  "date": "08.12.2026",
-  "claim": "Og ljúki þannig málinu með yfirlýsingu um að öllum afritum af þessum gögnum hafi verið eytt þannig að þessir einstaklingar sem þarna um ræðir, sem hafa margir hverjir þurft að sæta óréttmætum rannsóknum, jafnvel að ófyrirsynju, fái einhverjar lyktir í þetta mál og samskipti sín við ríkisvaldið sem að mörgu leyti hefur farið langt út fyrir sínar valdheimildir eftir fjármálahrunið árið 2008.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261208T135442.html"
- },
- {
-  "key": "13f94ce9e747",
-  "speaker": "Stefán Vagn Stefánsson",
-  "party": "Framsókn",
-  "date": "08.12.2026",
-  "claim": "Miðað við þennan útreikning, ef þetta eru um 16–18 milljarðar, gefum okkur 16, þá þýðir það væntanlega, virðulegur forseti, að með breytingum á hagvexti úr 1,8% niður í 1,2% þá eru þetta 9,6 milljarðar.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261208T135952.html"
- },
- {
-  "key": "5a02952e4a7e",
-  "speaker": "Arna Lára Jónsdóttir",
-  "party": "Samfylkingin",
-  "date": "08.12.2026",
-  "claim": "10/152, var sett markmið um að tekjur ríkissjóðs af ökutækjum og eldsneyti næðu um 1,7% af vergri landsframleiðslu að nýju, líkt og var að meðaltali á árunum 2010–2017.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261208T141749.html"
- },
- {
-  "key": "aa6824058ce6",
-  "speaker": "Arna Lára Jónsdóttir",
-  "party": "Samfylkingin",
-  "date": "08.12.2026",
-  "claim": "100/2025, þess efnis að kílómetragjaldið hækki um 5,2%, sem nemur verðlagshækkun, auk 4 milljarða kr.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261208T141749.html"
- },
- {
-  "key": "35b37cf03299",
-  "speaker": "Arna Lára Jónsdóttir",
-  "party": "Samfylkingin",
-  "date": "08.12.2026",
-  "claim": "Árið 2011 var lagt á viðbótargjaldhlutfall sem hækkaði gjaldhlutfallið í 0,1285% fyrir árin 2012 og 2013.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261208T141749.html"
- },
- {
   "key": "ea2c9feaad1e",
   "speaker": "Arna Lára Jónsdóttir",
   "party": "Samfylkingin",
   "date": "08.12.2026",
   "claim": "Jafnframt var í umsögnum vísað til þess að kílómetragjald tiltekinnar vörubifreiðar með eftirvagn gæti hækkað um 27,5% milli áranna 2026 og 2027.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261208T141749.html"
- },
- {
-  "key": "13c518456859",
-  "speaker": "Nanna Margrét Gunnlaugsdóttir",
-  "party": "Miðflokkurinn",
-  "date": "08.12.2026",
-  "claim": "Ég vil líka vekja athygli á því að þegar skattur á ferðaþjónustu var hækkaður úr 0 í 11% á sínum tíma, hann átti að taka gildi með skömmum fyrirvara, þá var það efnahags- og viðskiptanefnd þess tíma sem tók tillit til umsagna ferðaþjónustunnar og setti skattinn á ári síðar.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261208T145102.html"
- },
- {
-  "key": "56ff517aceaa",
-  "speaker": "Stefán Vagn Stefánsson",
-  "party": "Framsókn",
-  "date": "08.12.2026",
-  "claim": "Það segir í frumvarpinu að þetta séu einskiptisvaxtabætur í upphafi árs 2028 upp á 1,3–3 milljarða, aðeins ef ársverðbólga ársins verður yfir 3,8% en það er gert ráð fyrir að hún verði 3,6% í frumvarpinu.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261208T145341.html"
- },
- {
-  "key": "8f66c237621a",
-  "speaker": "Stefán Vagn Stefánsson",
-  "party": "Framsókn",
-  "date": "08.12.2026",
-  "claim": "Spurningin er þessi: Miðað við það sem kemur fram í frumvarpinu um einskiptisvaxtabætur í upphafi ársins 2028 upp á 1,3–3 milljarða, ef ársverðbólga fer yfir 3,8%, þá á að greiða þennan vaxtaauka út.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261208T145607.html"
- },
- {
-  "key": "c826493d395c",
-  "speaker": "Stefán Vagn Stefánsson",
-  "party": "Framsókn",
-  "date": "08.12.2026",
-  "claim": "Ef verðbólgan verður eins og frumvarpið segir, 3,6%, þá verður þessi vaxtaauki ekki greiddur út.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261208T145607.html"
- },
- {
-  "key": "7b83c301c450",
-  "speaker": "Stefán Vagn Stefánsson",
-  "party": "Framsókn",
-  "date": "08.12.2026",
-  "claim": "Ef frumvarpið gengur eftir með 3,6% verðbólgu þá verður þessi einskiptisvaxtaauki ekki greiddur út.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261208T145607.html"
- },
- {
-  "key": "82ad5cad25b4",
-  "speaker": "Arna Lára Jónsdóttir",
-  "party": "Samfylkingin",
-  "date": "08.12.2026",
-  "claim": "Það er auðvitað verið að gera ráð fyrir að verðbólga lækki á næsta ári og verði komin undir 3% í lok árs samkvæmt spám helstu greiningaraðila.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261208T145721.html"
- },
- {
-  "key": "879ccaa685cc",
-  "speaker": "Arna Lára Jónsdóttir",
-  "party": "Samfylkingin",
-  "date": "08.12.2026",
-  "claim": "Þessi hækkun úr 11% upp í 24% sem þeir ferðamenn greiða sem borga sig ofan í þessi baðlón — þetta er einn kaffibolli af dýrari gerðinni.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261208T145953.html"
- },
- {
-  "key": "7aaacd94f9de",
-  "speaker": "Arna Lára Jónsdóttir",
-  "party": "Samfylkingin",
-  "date": "08.12.2026",
-  "claim": "þingmanni að það var einmitt ríkisstjórn Sjálfstæðisflokksins, Viðreisnar og Bjartrar framtíðar, minnir mig að það hafi verið, sem lagði til að öll ferðaþjónustan færi upp í 24% árið 2017.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261208T150304.html"
- },
- {
-  "key": "b48198a65391",
-  "speaker": "Arna Lára Jónsdóttir",
-  "party": "Samfylkingin",
-  "date": "08.12.2026",
-  "claim": "Hér erum við að taka einn anga af ferðaþjónustunni og færa upp í 24%, ekki alla ferðaþjónustuna eins og hennar flokkur ætlaði sér að gera ekki alls fyrir löngu þannig að ég vil bara minna á það.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261208T150304.html"
- },
- {
-  "key": "ee5497142748",
-  "speaker": "Arna Lára Jónsdóttir",
-  "party": "Samfylkingin",
-  "date": "08.12.2026",
-  "claim": "En til að koma til móts við það settum við inn afslátt 2026, 60% af fjárhæð, og 80% 2027.",
-  "speech": "https://www.althingi.is/altext/raeda/158/rad20261208T150537.html"
  }
 ]
