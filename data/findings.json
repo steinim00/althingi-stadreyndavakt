@@ -16592,5 +16592,317 @@
    }
   ],
   "checked": "2026-12-10"
+ },
+ {
+  "key": "7470b646addf",
+  "status": "ok",
+  "title": "Upphaflega áætlaður 15 milljarða halli 2026",
+  "claim": "Fjárlög þessa árs áttu að vera með 15 milljarða kr.",
+  "speaker": "Jens Garðar Helgason",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "09.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261209T133149.html",
+  "facts": "Í fjárlagafrumvarpi 2026 var áætlaður um 15 milljarða kr. halli á ríkissjóði. Samþykkt fjárlög gerðu hins vegar ráð fyrir 28,1 milljarðs kr. halla.",
+  "sources": [
+   {
+    "title": "Frumvarp til fjárlaga fyrir árið 2026",
+    "url": "https://www.stjornarradid.is/library/03-Verkefni/Efnahagsmal-og-opinber-fjarmal/Fjarlagafrumvarp-fyrir-2026/Fj%C3%A1rlagafrumvarp%20fyrir%20%C3%A1ri%C3%B0%202026.pdf"
+   },
+   {
+    "title": "Frumvarp til fjárlaga fyrir árið 2027 (þskj. 1, 158. þing)",
+    "url": "https://www.althingi.is/altext/pdf/158/s/0001.pdf"
+   }
+  ],
+  "checked": "2026-12-10"
+ },
+ {
+  "key": "c0051d78d779",
+  "status": "open",
+  "title": "Hækkun almannatrygginga um áramót",
+  "claim": "Samkvæmt fjárlagafrumvarpi sem nú liggur fyrir munu fjárhæðir og frítekjumörk almannatrygginga hækka um 7% um næstu áramót.",
+  "speaker": "Lilja Rafney Magnúsdóttir",
+  "party": "Flokkur fólksins",
+  "date": "09.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261209T133412.html",
+  "facts": "ÖBÍ og Landssamband eldri borgara segja lífeyri hækka um 7,3%. Samkvæmt LEB hækkar almenna frítekjumark ellilífeyris þó mun meira, úr 43.658 kr. í 52.210 kr. á mánuði. Opinber heimild um 7% hækkun bæði fjárhæða og frítekjumarka var ekki sannreynd.",
+  "sources": [
+   {
+    "title": "Umsögn LEB um fjárlagafrumvarp 2027",
+    "url": "https://www.leb.is/um-leb/frettir/umsgn-leb-um-fjrlagafrumvarp-2027"
+   },
+   {
+    "title": "ÖBÍ: umsögn um fjárlög 2027",
+    "url": "https://www.obi.is/umsogn/fjarlog-2027/"
+   }
+  ],
+  "checked": "2026-12-10"
+ },
+ {
+  "key": "581ffe6228b6",
+  "status": "open",
+  "title": "Tapaðar skatttekjur vegna hrunsins",
+  "claim": "Ef við bara uppreiknum tapaðar skatttekjur vegna hrunsins erum við að tala um einhvers staðar á milli 1.000 og 2.000 milljarða kr.",
+  "speaker": "Guðmundur Ingi Kristinsson",
+  "party": "utan þingflokka",
+  "date": "09.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261209T133632.html",
+  "facts": "Þetta er gróft eigið mat ræðumanns („einhvers staðar á milli“) á uppreiknuðum tekjum og forsendur þess liggja ekki fyrir.",
+  "sources": [
+   {
+    "title": "Ræðan á vef Alþingis",
+    "url": "https://www.althingi.is/altext/raeda/158/rad20261209T133632.html"
+   }
+  ],
+  "checked": "2026-12-10"
+ },
+ {
+  "key": "99b0cba2b29a",
+  "status": "ok",
+  "title": "Tæp 74% luku námi ef foreldri var háskólamenntað",
+  "claim": "Samkvæmt tölum sem Hagstofan birti í júlí í fyrra höfðu tæp 74% framhaldsskólanema sem áttu a.m.k.",
+  "speaker": "Kolbrún Áslaugar Baldursdóttir",
+  "party": "Flokkur fólksins",
+  "date": "09.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261209T134723.html",
+  "facts": "Samkvæmt Hagstofunni höfðu tæp 74% nýnema ársins 2019 sem áttu a.m.k. eitt háskólamenntað foreldri brautskráðst árið 2023.",
+  "sources": [
+   {
+    "title": "Hagstofan: brautskráning og brotthvarf úr framhaldsskólum (júlí 2025)",
+    "url": "https://old.statice.is/publications/news-archive/education/completion-rate-and-dropout-from-upper-secondary-education-2023/"
+   }
+  ],
+  "checked": "2026-12-10"
+ },
+ {
+  "key": "7b6f6edb1d14",
+  "status": "ok",
+  "title": "Rúm 41% luku námi án framhaldsmenntaðs foreldris",
+  "claim": "eitt háskólamenntað foreldri lokið námi innan fjögurra ára, samanborið við rúm 41% þeirra sem áttu foreldra sem hvorugt hafði lokið framhaldsnámi.",
+  "speaker": "Kolbrún Áslaugar Baldursdóttir",
+  "party": "Flokkur fólksins",
+  "date": "09.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261209T134723.html",
+  "facts": "Samkvæmt Hagstofunni höfðu rúm 41% nýnema ársins 2019 brautskráðst árið 2023 þegar hvorugt foreldri hafði lokið framhaldsskólastigi.",
+  "sources": [
+   {
+    "title": "Hagstofan: brautskráning og brotthvarf úr framhaldsskólum (júlí 2025)",
+    "url": "https://old.statice.is/publications/news-archive/education/completion-rate-and-dropout-from-upper-secondary-education-2023/"
+   }
+  ],
+  "checked": "2026-12-10"
+ },
+ {
+  "key": "eca3d6fc366e",
+  "status": "open",
+  "title": "Tillögur um að falla frá 20–30 milljarða tekjum",
+  "claim": "Þetta tal hjá stjórnarandstöðunni í gær, sem mér fannst algjörlega ábyrgðarlaust, þar sem var verið að leggja til að falla frá tekjuráðstöfunum upp á 20–30 milljarða.",
+  "speaker": "Arna Lára Jónsdóttir",
+  "party": "Samfylkingin",
+  "date": "09.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261209T134941.html",
+  "facts": "Ekki fundust breytingartillögur eða nefndarálit sem sýna samanlagða fjárhæð tillagna stjórnarandstöðunnar. Mat á ábyrgðarleysi er skoðun.",
+  "sources": [
+   {
+    "title": "Ræðan á vef Alþingis",
+    "url": "https://www.althingi.is/altext/raeda/158/rad20261209T134941.html"
+   }
+  ],
+  "checked": "2026-12-10"
+ },
+ {
+  "key": "e7041519303a",
+  "status": "open",
+  "title": "4% stýrivextir sem ræðumaður leiðrétti",
+  "claim": "Seðlabankinn er að spá því að við verðum komin í 4% stýrivexti um mitt næsta ár.",
+  "speaker": "Arna Lára Jónsdóttir",
+  "party": "Samfylkingin",
+  "date": "09.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261209T134941.html",
+  "facts": "Ræðumaður leiðrétti sig strax á eftir og sagðist eiga við verðbólgu en ekki stýrivexti. Ummælin eru því metin sem mismæli.",
+  "sources": [
+   {
+    "title": "Seðlabanki Íslands: Peningamál 2026/4",
+    "url": "https://sedlabanki.is/frettir-og-utgefid-efni/grein/peningamal-2026-4"
+   }
+  ],
+  "checked": "2026-12-10"
+ },
+ {
+  "key": "2e2692b87e5c",
+  "status": "ok",
+  "title": "Verðbólga um 4% um mitt ár 2027",
+  "claim": "Allir markaðsaðilar gera því skóna að — nei, þarna mismælti ég mig; stýrivextir verða ekki 4% um mitt næsta ár heldur verður það verðbólgan, sem skiptir auðvitað gríðarlega miklu máli.",
+  "speaker": "Arna Lára Jónsdóttir",
+  "party": "Samfylkingin",
+  "date": "09.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261209T134941.html",
+  "facts": "Seðlabankinn spáir því að verðbólga verði komin undir 4% um mitt næsta ár.",
+  "sources": [
+   {
+    "title": "Seðlabanki Íslands: Peningamál 2026/4",
+    "url": "https://sedlabanki.is/frettir-og-utgefid-efni/grein/peningamal-2026-4"
+   }
+  ],
+  "checked": "2026-12-10"
+ },
+ {
+  "key": "9b5d1a4b8205",
+  "status": "open",
+  "title": "Verðbólga „niður í 3%“ undir lok 2025",
+  "claim": "Undir lok árs 2025 hafði verðbólgan farið niður í 3% en ytri áföll hafa síðan sett strik í reikninginn eins og við þekkjum öll og ekki er það í fyrsta skipti.",
+  "speaker": "María Rut Kristinsdóttir",
+  "party": "Viðreisn",
+  "date": "09.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261209T135200.html",
+  "facts": "Ársverðbólga mældist 4,3% í október, 3,7% í nóvember og 4,5% í desember 2025. Án húsnæðis var hún þó 2,7% í nóvember, svo niðurstaðan veltur á því við hvaða mælikvarða er átt.",
+  "sources": [
+   {
+    "title": "Hagstofan: vísitala neysluverðs í nóvember 2025",
+    "url": "https://old.statice.is/publications/news-archive/prices/consumer-price-index-in-november-2025/"
+   },
+   {
+    "title": "Hagstofan: vísitala neysluverðs í október 2025",
+    "url": "https://old.statice.is/publications/news-archive/prices/consumer-price-index-in-october-2025/"
+   },
+   {
+    "title": "Landsbankinn: Mánaðamót janúar 2026 (vaxtaákvarðanir og verðbólga)",
+    "url": "https://www.landsbankinn.is/uploads/documents/frettabref/2026-01-manadamot.pdf"
+   }
+  ],
+  "checked": "2026-12-10"
+ },
+ {
+  "key": "9a88b15cd809",
+  "status": "ok",
+  "title": "Seðlabankinn spáir 3% verðbólgu í lok 2027",
+  "claim": "Jákvæðu fréttirnar eru þær að Seðlabankinn gerir ráð fyrir því að verðbólgan verði aftur komin niður í 3% árið 2027.",
+  "speaker": "María Rut Kristinsdóttir",
+  "party": "Viðreisn",
+  "date": "09.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261209T135200.html",
+  "facts": "Í Peningamálum 2026/4 er því spáð að verðbólga verði komin undir 4% um mitt næsta ár og í 3% undir lok þess.",
+  "sources": [
+   {
+    "title": "Seðlabanki Íslands: Peningamál 2026/4",
+    "url": "https://sedlabanki.is/frettir-og-utgefid-efni/grein/peningamal-2026-4"
+   }
+  ],
+  "checked": "2026-12-10"
+ },
+ {
+  "key": "805f8232c389",
+  "status": "wrong",
+  "title": "Stýrivextir við stjórnarskiptin voru 8,5%, ekki 9%",
+  "claim": "Þegar þessi ríkisstjórn tók við voru stýrivextir í 9% og verðbólgan hafði farið í tveggja stafa tölu á síðasta kjörtímabili.",
+  "speaker": "María Rut Kristinsdóttir",
+  "party": "Viðreisn",
+  "date": "09.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261209T135200.html",
+  "facts": "Ríkisstjórnin tók við 21. desember 2024. Þá voru stýrivextir 8,5%, eftir lækkun Seðlabankans úr 9% hinn 20. nóvember 2024. Síðari hlutinn, að verðbólga hafi farið í tveggja stafa tölu á síðasta kjörtímabili, var ekki metinn rangur.",
+  "sources": [
+   {
+    "title": "Seðlabankinn: yfirlýsing peningastefnunefndar 20. nóvember 2024",
+    "url": "https://sedlabanki.is/library/Skraarsafn/Peningamal/2024/november-2024/PM24_4_yfirlysing.pdf"
+   },
+   {
+    "title": "Stjórnarráðið: ný ríkisstjórn tók við 21. desember 2024",
+    "url": "https://www.stjornarradid.is/frettir/grein/2024-12-21-New-Icelandic-Government-takes-office"
+   },
+   {
+    "title": "Landsbankinn: Mánaðamót janúar 2026 (vaxtaákvarðanir og verðbólga)",
+    "url": "https://www.landsbankinn.is/uploads/documents/frettabref/2026-01-manadamot.pdf"
+   }
+  ],
+  "checked": "2026-12-10"
+ },
+ {
+  "key": "a50f306056ab",
+  "status": "ok",
+  "title": "Verðbólga 5,8%",
+  "claim": "Við eigum ekki að sætta okkur við 5,8% verðbólgu eða háa vexti en við náum ekki betri niðurstöðu með því að hverfa aftur til þeirrar efnahagsstefnu sem kom okkur í þessa stöðu.",
+  "speaker": "María Rut Kristinsdóttir",
+  "party": "Viðreisn",
+  "date": "09.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261209T135200.html",
+  "facts": "Ársverðbólga mældist 5,8% í nóvember 2026 samkvæmt Hagstofunni. Annað í ummælunum er pólitískt mat.",
+  "sources": [
+   {
+    "title": "Hagstofan: vísitala neysluverðs í nóvember 2026",
+    "url": "https://hagstofa.is/utgafur/frettasafn/verdlag/visitala-neysluverds-i-november-2026/"
+   }
+  ],
+  "checked": "2026-12-10"
+ },
+ {
+  "key": "f6dceee4f007",
+  "status": "open",
+  "title": "Vísun í 1,7% markmið fyrri ríkisstjórnar",
+  "claim": "Hér hafa fyrirsvarsmenn stjórnarflokkanna varðandi bandorminn talað um hið mikilvæga markmið að tekjur af akstri og ökutækjum verði 1,7% af vergri landsframleiðslu og vísa þar í áform fyrri ríkisstjórnar.",
+  "speaker": "Bergþór Ólason",
+  "party": "Miðflokkurinn",
+  "date": "09.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261209T135637.html",
+  "facts": "Markmið um að tekjur af ökutækjum og eldsneyti nái 1,7% af VLF kemur fram í greinargerð stjórnarfrumvarps um kílómetragjald. Ekki var sannreynt að það sé komið úr áformum fyrri ríkisstjórnar.",
+  "sources": [
+   {
+    "title": "Stjórnarfrumvarp um kílómetragjald (afrit á vef Sambands íslenskra sveitarfélaga)",
+    "url": "https://www.samband.is/api/document/fuZRObHn3UeAVq2YhlY9ZQ"
+   }
+  ],
+  "checked": "2026-12-10"
+ },
+ {
+  "key": "ba212bb04db0",
+  "status": "open",
+  "title": "Hvort veggjöld falli undir 1,7% markmiðið",
+  "claim": "Það kom fram hér í andsvörum í gær að stjórnarliðar hafa til að mynda ekki hugmynd um það hvort þessi 1,7% af vergri landsframleiðslu, það háheilaga markmið, innifeli tekjur sem Göng og brú mun innheimta eða hvað bætist þar ofan á.",
+  "speaker": "Bergþór Ólason",
+  "party": "Miðflokkurinn",
+  "date": "09.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261209T135637.html",
+  "facts": "Fullyrðingin snýst um hvað stjórnarliðar viti og vísar til andsvara. Engin heimild fannst sem sker úr um hvort tekjur Ganga og brúar teljist með.",
+  "sources": [
+   {
+    "title": "Ræðan á vef Alþingis",
+    "url": "https://www.althingi.is/altext/raeda/158/rad20261209T135637.html"
+   }
+  ],
+  "checked": "2026-12-10"
+ },
+ {
+  "key": "6ed4c9abcc9f",
+  "status": "open",
+  "title": "Hvort virðisaukaskattur falli undir 1,7%",
+  "claim": "Stjórnarliðar virðast ekki heldur vita hvort virðisaukaskattur falli undir þetta 1,7% frá þeim aðilum sem ekki njóta innskattsréttinda.",
+  "speaker": "Bergþór Ólason",
+  "party": "Miðflokkurinn",
+  "date": "09.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261209T135637.html",
+  "facts": "Þetta er mat ræðumanns á því hvað stjórnarliðar viti. Engin heimild fannst um hvort virðisaukaskatturinn teljist með.",
+  "sources": [
+   {
+    "title": "Ræðan á vef Alþingis",
+    "url": "https://www.althingi.is/altext/raeda/158/rad20261209T135637.html"
+   }
+  ],
+  "checked": "2026-12-10"
+ },
+ {
+  "key": "bc96500d3ce8",
+  "status": "open",
+  "title": "99% þátttaka ríkisins í varnarmannvirkjum",
+  "claim": "Ég vil þakka fyrir það og sömuleiðis undirstrika mikilvægi þess að við erum núna að taka betur á þessum málaflokki og sérstaklega fagna því að nú eigi að tryggja þátttöku ríkisins um 99% þegar kemur að uppbyggingu varnarmannvirkja um allt land.",
+  "speaker": "María Rut Kristinsdóttir",
+  "party": "Viðreisn",
+  "date": "09.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261209T140815.html",
+  "facts": "Samkvæmt Stjórnarráðinu greiðir ríkið eftir lagabreytinguna allt að 99% af kostnaði við viðhald varnarmannvirkja í stað 60%. Fréttin nefnir ekki 99% hlutfall fyrir uppbyggingu, sem ræðumaður talar um.",
+  "sources": [
+   {
+    "title": "Stjórnarráðið: sterkari lagaumgjörð ofanflóðavarna samþykkt á þingi",
+    "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-12-10-sterkari-lagaumgjord-ofanflodavarna-samthykkt-a-thingi/"
+   }
+  ],
+  "checked": "2026-12-10"
  }
 ]
