@@ -435,6 +435,12 @@ footer { display: block; border-radius: 12px; margin-top: 44px; border-top: 0; }
 .summary { display: flex; flex-wrap: nowrap; justify-content: center; gap: 12px; }
 .summary .tile { flex: 1 1 0; min-width: 0; max-width: 260px; }
 .hero-stats { grid-template-columns: repeat(2, 1fr); }
+.hero-stats button { font: inherit; color: inherit; text-align: center; cursor: pointer; background: none; border: 1px solid var(--line); border-radius: 8px; padding: 8px 6px; }
+.hero-stats button b, .hero-stats button span { display: block; }
+.hero-stats button:hover { border-color: var(--accent); }
+.hero-stats button[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 2px var(--accent); }
+.hero-stats button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+#hero-status { scroll-margin-top: 16px; }
 
 /* Dagblaðshaus yfir allan skjáinn */
 @font-face { font-family: "Chomsky"; font-display: swap; src: url("fonts/Chomsky.woff2") format("woff2"); }
@@ -14988,8 +14994,37 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
 <script>
 (function () {
   var tabs = document.querySelectorAll('.chip[data-tab]');
+  var stats = document.querySelectorAll('.hero-stats button');
+  var cards = document.querySelectorAll('#rangt .card');
+  var box = document.getElementById('hero-status'), reset = document.getElementById('hero-reset');
+
+  // Tölurnar efst sía listann „Líklega rangt“ eftir hópi og tegund; null sýnir allt.
+  function show(btn) {
+    var n = 0;
+    cards.forEach(function (c) {
+      var ok = !btn || (c.getAttribute('data-g') === btn.getAttribute('data-g')
+        && c.hasAttribute('data-confirmed') === (btn.getAttribute('data-k') === 'c'));
+      c.classList.toggle('hidden', !ok);
+      if (ok) n++;
+    });
+    stats.forEach(function (x) { x.setAttribute('aria-pressed', x === btn ? 'true' : 'false'); });
+    if (!box) return;
+    box.classList.toggle('hidden', !btn);
+    box.firstElementChild.textContent = btn ? 'Sýni ' + n + ': ' + btn.querySelector('span').textContent + ', '
+      + (btn.getAttribute('data-g') === 'gov' ? 'stjórnarflokkar.' : 'Sjálfstæðisflokkurinn.') : '';
+  }
+  stats.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var on = b.getAttribute('aria-pressed') !== 'true';
+      show(on ? b : null);
+      if (on && box) box.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
+    });
+  });
+  if (reset) reset.addEventListener('click', function () { show(null); });
+
   tabs.forEach(function (t) {
     t.addEventListener('click', function () {
+      show(null);
       tabs.forEach(function (x) {
         var on = x === t;
         x.setAttribute('aria-selected', on ? 'true' : 'false');

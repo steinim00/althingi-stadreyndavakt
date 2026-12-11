@@ -127,15 +127,20 @@ GOV_ORDER = ("Viðreisn", "Flokkur fólksins", "Samfylkingin")
 # Mynstrið (ART) er nú í template.html og nær yfir alla síðuna.
 
 
-def _hero_stats(subset: list) -> str:
+def _hero_stats(pid: str, subset: list) -> str:
     """Aðeins fréttnæmt á forsíðunni: óstaðfest og rétt sjást á niðurstöðusíðunni."""
     wrong = [f for f in subset if f["status"] == "wrong"]
     c = sum(1 for f in wrong if f.get("confirmed"))
-    return (
-        '<div class="hero-stats">'
-        f'<div class="c"><b>{c}</b><span>staðfest rangt</span></div>'
-        f'<div class="w"><b>{len(wrong) - c}</b><span>líklega rangt</span></div></div>'
-    )
+
+    def stat(cls: str, n: int, label: str) -> str:
+        inner = f"<b>{n}</b><span>{label}</span>"
+        if not n:  # ekkert að sýna: ekki hnappur
+            return f'<div class="{cls}">{inner}</div>'
+        return (f'<button type="button" class="{cls}" data-g="{pid}" data-k="{cls}" '
+                f'aria-pressed="false" aria-controls="rangt">{inner}</button>')
+
+    return (f'<div class="hero-stats">{stat("c", c, "staðfest rangt")}'
+            f'{stat("w", len(wrong) - c, "líklega rangt")}</div>')
 
 
 def _hero_panel(pid: str, label: str, subset: list, active: bool) -> str:
@@ -153,7 +158,7 @@ def _hero_panel(pid: str, label: str, subset: list, active: bool) -> str:
         body = '<p class="hero-none">Engin fullyrðing metin líklega röng.</p>'
     return (
         f'<div class="hero-panel{"" if active else " hidden"}" role="tabpanel" id="hp-{pid}" aria-labelledby="ht-{pid}">'
-        f'{body}{_hero_stats(subset)}</div>'
+        f'{body}{_hero_stats(pid, subset)}</div>'
     )
 
 
@@ -381,7 +386,16 @@ def render(root: Path) -> None:
         '<div class="empty hidden" id="empty">Ekkert passar. <button type="button" id="reset">Hreinsa síur</button></div>'
     )
     wrong = _wrong_sorted([f for f in findings if f["status"] == "wrong"])
-    wrong_block = (_head("wrong", "Líklega rangt") + '\n<div class="results">\n' + "\n\n".join(card(f) for f in wrong) + "\n</div>") if wrong else ""
+    def front_card(f: dict) -> str:  # data-g: hópurinn sem tölurnar efst á forsíðunni sía eftir
+        g = "gov" if f["party"] in GOVERNMENT else "d" if f["party"] == OPPOSITION_FOCUS else ""
+        return card(f).replace("<article", f'<article data-g="{g}"', 1)
+
+    wrong_block = (
+        _head("wrong", "Líklega rangt")
+        + '\n<p class="status hidden" id="hero-status"><span role="status"></span> '
+          '<button type="button" class="more-btn" id="hero-reset">Sýna allt</button></p>'
+        + '\n<div class="results" id="rangt">\n' + "\n\n".join(front_card(f) for f in wrong) + "\n</div>"
+    ) if wrong else ""
     uq_p = data / "oundirbunar.json"
     uq = json.loads(uq_p.read_text(encoding="utf-8")) if uq_p.exists() else []
     hidden_n = sum(max(0, sum(1 for f in findings if f["status"] == st) - NEW_VISIBLE) for st in ("open", "ok")) + max(0, len(cands) - NEW_VISIBLE)

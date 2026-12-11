@@ -435,6 +435,12 @@ footer { display: block; border-radius: 12px; margin-top: 44px; border-top: 0; }
 .summary { display: flex; flex-wrap: nowrap; justify-content: center; gap: 12px; }
 .summary .tile { flex: 1 1 0; min-width: 0; max-width: 260px; }
 .hero-stats { grid-template-columns: repeat(2, 1fr); }
+.hero-stats button { font: inherit; color: inherit; text-align: center; cursor: pointer; background: none; border: 1px solid var(--line); border-radius: 8px; padding: 8px 6px; }
+.hero-stats button b, .hero-stats button span { display: block; }
+.hero-stats button:hover { border-color: var(--accent); }
+.hero-stats button[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 2px var(--accent); }
+.hero-stats button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+#hero-status { scroll-margin-top: 16px; }
 
 /* Dagblaðshaus yfir allan skjáinn */
 @font-face { font-family: "Chomsky"; font-display: swap; src: url("fonts/Chomsky.woff2") format("woff2"); }
@@ -568,7 +574,7 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
 <div class="hero">
 <section class="hero-main" aria-label="Líklega rangar fullyrðingar">
 <div class="chips" role="tablist" aria-label="Velja hóp"><button type="button" role="tab" class="chip chip-logo" id="ht-gov" data-tab="gov" aria-controls="hp-gov" aria-label="Stjórnarflokkar: Viðreisn, Flokkur fólksins, Samfylkingin" aria-selected="true"><span class="pbadge" role="img" aria-label="Viðreisn" title="Viðreisn" style="color:#ff9a3c">xC</span><span class="pbadge" role="img" aria-label="Flokkur fólksins" title="Flokkur fólksins" style="color:#ffd43b">xF</span><span class="pbadge" role="img" aria-label="Samfylkingin" title="Samfylkingin" style="color:#ff4d5d">xS</span></button><button type="button" role="tab" class="chip chip-logo" id="ht-d" data-tab="d" aria-controls="hp-d" aria-label="Sjálfstæðisflokkurinn" aria-selected="false"><span class="pbadge" role="img" aria-label="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" style="color:#29b6f6">xD</span></button></div>
-<div class="hero-panel" role="tabpanel" id="hp-gov" aria-labelledby="ht-gov"><article class="hero-item"><img class="plogo" src="flokkar/vidreisn.png" alt="Viðreisn" title="Viðreisn" loading="lazy"><span class="pill wrong confirmed">Staðfest rangt</span><p class="hero-date">30. nóvember · Þorgerður Katrín Gunnarsdóttir · Viðreisn</p><h3>„14.000 íbúar Bláskógabyggðar“</h3><p class="more"><a href="nidurstodur.html#d4df4a5c18ef">Lesa meira →</a></p></article><div class="hero-stats"><div class="c"><b>2</b><span>staðfest rangt</span></div><div class="w"><b>3</b><span>líklega rangt</span></div></div></div><div class="hero-panel hidden" role="tabpanel" id="hp-d" aria-labelledby="ht-d"><article class="hero-item"><img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><p class="hero-date">24. september · Jón Pétur Zimsen · Sjálfstæðisflokkurinn</p><h3>Hlutfallinu snúið við: 28% ná grunnhæfni</h3><p class="more"><a href="nidurstodur.html#9e6dc2a21de8">Lesa meira →</a></p></article><div class="hero-stats"><div class="c"><b>0</b><span>staðfest rangt</span></div><div class="w"><b>3</b><span>líklega rangt</span></div></div></div>
+<div class="hero-panel" role="tabpanel" id="hp-gov" aria-labelledby="ht-gov"><article class="hero-item"><img class="plogo" src="flokkar/vidreisn.png" alt="Viðreisn" title="Viðreisn" loading="lazy"><span class="pill wrong confirmed">Staðfest rangt</span><p class="hero-date">30. nóvember · Þorgerður Katrín Gunnarsdóttir · Viðreisn</p><h3>„14.000 íbúar Bláskógabyggðar“</h3><p class="more"><a href="nidurstodur.html#d4df4a5c18ef">Lesa meira →</a></p></article><div class="hero-stats"><button type="button" class="c" data-g="gov" data-k="c" aria-pressed="false" aria-controls="rangt"><b>2</b><span>staðfest rangt</span></button><button type="button" class="w" data-g="gov" data-k="w" aria-pressed="false" aria-controls="rangt"><b>3</b><span>líklega rangt</span></button></div></div><div class="hero-panel hidden" role="tabpanel" id="hp-d" aria-labelledby="ht-d"><article class="hero-item"><img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><p class="hero-date">24. september · Jón Pétur Zimsen · Sjálfstæðisflokkurinn</p><h3>Hlutfallinu snúið við: 28% ná grunnhæfni</h3><p class="more"><a href="nidurstodur.html#9e6dc2a21de8">Lesa meira →</a></p></article><div class="hero-stats"><div class="c"><b>0</b><span>staðfest rangt</span></div><button type="button" class="w" data-g="d" data-k="w" aria-pressed="false" aria-controls="rangt"><b>3</b><span>líklega rangt</span></button></div></div>
 <p class="more"><a href="nidurstodur.html#f=wrong">Allt líklega rangt →</a></p>
 </section>
 <section class="agenda" id="dagskra" data-date="2026-12-11" aria-labelledby="ag-h">
@@ -589,8 +595,9 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
 <div class="sec-head" data-sec="wrong">
 <h2>Líklega rangt</h2>
 </div>
-<div class="results">
-<article class="card" id="d4df4a5c18ef" data-s="wrong" data-confirmed data-party="Viðreisn" data-search="þorgerður katrín gunnarsdóttir viðreisn „14.000 íbúar bláskógabyggðar“ mér finnst miður að heyra það að á fundum þá er sjálfstæðisflokkurinn ítrekað að reyna að telja fólki trú um það, hvort sem er í bláskógabyggð eða annars staðar, að þetta snúist um eitthvað allt annað, þetta sé bein skattlagning á 14.000 íbúa bláskógabyggðar. íbúar bláskógabyggðar voru 1.453 þann 1. janúar 2026 (1.362 árið áður), samkvæmt ársreikningi sveitarfélagsins og tölum hagstofunnar. talan 14.000 er því um tífalt of há. hún stendur svona í ræðuskrá alþingis og gæti verið ritvilla; ekki var kannað hvort sjálfstæðisflokkurinn hafi nefnt þessa tölu.">
+<p class="status hidden" id="hero-status"><span role="status"></span> <button type="button" class="more-btn" id="hero-reset">Sýna allt</button></p>
+<div class="results" id="rangt">
+<article data-g="gov" class="card" id="d4df4a5c18ef" data-s="wrong" data-confirmed data-party="Viðreisn" data-search="þorgerður katrín gunnarsdóttir viðreisn „14.000 íbúar bláskógabyggðar“ mér finnst miður að heyra það að á fundum þá er sjálfstæðisflokkurinn ítrekað að reyna að telja fólki trú um það, hvort sem er í bláskógabyggð eða annars staðar, að þetta snúist um eitthvað allt annað, þetta sé bein skattlagning á 14.000 íbúa bláskógabyggðar. íbúar bláskógabyggðar voru 1.453 þann 1. janúar 2026 (1.362 árið áður), samkvæmt ársreikningi sveitarfélagsins og tölum hagstofunnar. talan 14.000 er því um tífalt of há. hún stendur svona í ræðuskrá alþingis og gæti verið ritvilla; ekki var kannað hvort sjálfstæðisflokkurinn hafi nefnt þessa tölu.">
   <img class="plogo" src="flokkar/vidreisn.png" alt="Viðreisn" title="Viðreisn" loading="lazy"><span class="pill wrong confirmed">Staðfest rangt</span>
   <h3>Þorgerður Katrín Gunnarsdóttir</h3>
   <p class="who">Viðreisn · 30. nóvember <a class="permalink" href="#d4df4a5c18ef" aria-label="Tengill á þessa fullyrðingu">#</a></p>
@@ -600,7 +607,7 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
   <p class="facts">Íbúar Bláskógabyggðar voru 1.453 þann 1. janúar 2026 (1.362 árið áður), samkvæmt ársreikningi sveitarfélagsins og tölum Hagstofunnar. <details><summary>Nánar</summary>Talan 14.000 er því um tífalt of há. Hún stendur svona í ræðuskrá Alþingis og gæti verið ritvilla; ekki var kannað hvort Sjálfstæðisflokkurinn hafi nefnt þessa tölu.</details></p>
 </article>
 
-<article class="card" id="seed-1" data-s="wrong" data-confirmed data-party="Viðreisn" data-search="þorgerður katrín gunnarsdóttir viðreisn vextir „enn 1% lægri“ en við valdatöku við erum enn með 1% lægri vexti heldur en þeir voru þegar þessi ríkisstjórn tók við. stýrivextir eru 8% eftir ákvörðun 18. nóvember. þeir voru 8,5% eftir ákvörðun 20. nóvember 2024. munurinn er 0,5 prósentustig. miðað er við að ríkisstjórnin hafi tekið við í lok desember 2024 og að vextir hafi þá verið óbreyttir; það var ekki flett upp sérstaklega.">
+<article data-g="gov" class="card" id="seed-1" data-s="wrong" data-confirmed data-party="Viðreisn" data-search="þorgerður katrín gunnarsdóttir viðreisn vextir „enn 1% lægri“ en við valdatöku við erum enn með 1% lægri vexti heldur en þeir voru þegar þessi ríkisstjórn tók við. stýrivextir eru 8% eftir ákvörðun 18. nóvember. þeir voru 8,5% eftir ákvörðun 20. nóvember 2024. munurinn er 0,5 prósentustig. miðað er við að ríkisstjórnin hafi tekið við í lok desember 2024 og að vextir hafi þá verið óbreyttir; það var ekki flett upp sérstaklega.">
   <img class="plogo" src="flokkar/vidreisn.png" alt="Viðreisn" title="Viðreisn" loading="lazy"><span class="pill wrong confirmed">Staðfest rangt</span>
   <h3>Þorgerður Katrín Gunnarsdóttir</h3>
   <p class="who">Viðreisn · 18. nóvember <a class="permalink" href="#seed-1" aria-label="Tengill á þessa fullyrðingu">#</a></p>
@@ -610,7 +617,7 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
   <p class="facts">Stýrivextir eru 8% eftir ákvörðun 18. nóvember. <details><summary>Nánar</summary>Þeir voru 8,5% eftir ákvörðun 20. nóvember 2024. Munurinn er 0,5 prósentustig. Miðað er við að ríkisstjórnin hafi tekið við í lok desember 2024 og að vextir hafi þá verið óbreyttir; það var ekki flett upp sérstaklega.</details></p>
 </article>
 
-<article class="card" id="805f8232c389" data-s="wrong" data-party="Viðreisn" data-search="maría rut kristinsdóttir viðreisn stýrivextir við stjórnarskiptin voru 8,5%, ekki 9% þegar þessi ríkisstjórn tók við voru stýrivextir í 9% og verðbólgan hafði farið í tveggja stafa tölu á síðasta kjörtímabili. ríkisstjórnin tók við 21. desember 2024. þá voru stýrivextir 8,5%, eftir lækkun seðlabankans úr 9% hinn 20. nóvember 2024. síðari hlutinn, að verðbólga hafi farið í tveggja stafa tölu á síðasta kjörtímabili, var ekki metinn rangur.">
+<article data-g="gov" class="card" id="805f8232c389" data-s="wrong" data-party="Viðreisn" data-search="maría rut kristinsdóttir viðreisn stýrivextir við stjórnarskiptin voru 8,5%, ekki 9% þegar þessi ríkisstjórn tók við voru stýrivextir í 9% og verðbólgan hafði farið í tveggja stafa tölu á síðasta kjörtímabili. ríkisstjórnin tók við 21. desember 2024. þá voru stýrivextir 8,5%, eftir lækkun seðlabankans úr 9% hinn 20. nóvember 2024. síðari hlutinn, að verðbólga hafi farið í tveggja stafa tölu á síðasta kjörtímabili, var ekki metinn rangur.">
   <img class="plogo" src="flokkar/vidreisn.png" alt="Viðreisn" title="Viðreisn" loading="lazy"><span class="pill wrong">Líklega rangt</span>
   <h3>María Rut Kristinsdóttir</h3>
   <p class="who">Viðreisn · 9. desember <a class="permalink" href="#805f8232c389" aria-label="Tengill á þessa fullyrðingu">#</a></p>
@@ -620,7 +627,7 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
   <p class="facts">Ríkisstjórnin tók við 21. desember 2024. Þá voru stýrivextir 8,5%, eftir lækkun Seðlabankans úr 9% hinn 20. <details><summary>Nánar</summary>nóvember 2024. Síðari hlutinn, að verðbólga hafi farið í tveggja stafa tölu á síðasta kjörtímabili, var ekki metinn rangur.</details></p>
 </article>
 
-<article class="card" id="5718e227cc13" data-s="wrong" data-party="Framsókn" data-search="stefán vagn stefánsson framsókn halli ársins 2026 „um 90 milljarðar“ halla sitja núna hljóðir þegar fyrir liggur að hallinn verður um 90 milljarðar. fjárlagafrumvarp 2027 metur halla ársins 2026 um 67 ma.kr. (−1,3% af landsframleiðslu), rúmlega 39 ma.kr. umfram fjárlög (28 ma.kr.). talan 90 ma.kr. kemur hvergi fram í frumvarpinu og er um 23 ma.kr. hærri en opinbera matið.">
+<article data-g="" class="card" id="5718e227cc13" data-s="wrong" data-party="Framsókn" data-search="stefán vagn stefánsson framsókn halli ársins 2026 „um 90 milljarðar“ halla sitja núna hljóðir þegar fyrir liggur að hallinn verður um 90 milljarðar. fjárlagafrumvarp 2027 metur halla ársins 2026 um 67 ma.kr. (−1,3% af landsframleiðslu), rúmlega 39 ma.kr. umfram fjárlög (28 ma.kr.). talan 90 ma.kr. kemur hvergi fram í frumvarpinu og er um 23 ma.kr. hærri en opinbera matið.">
   <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><span class="pill wrong">Líklega rangt</span>
   <h3>Stefán Vagn Stefánsson</h3>
   <p class="who">Framsókn · 19. nóvember <a class="permalink" href="#5718e227cc13" aria-label="Tengill á þessa fullyrðingu">#</a></p>
@@ -630,7 +637,7 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
   <p class="facts">Fjárlagafrumvarp 2027 metur halla ársins 2026 um 67 ma.kr. <details><summary>Nánar</summary>(−1,3% af landsframleiðslu), rúmlega 39 ma.kr. umfram fjárlög (28 ma.kr.). Talan 90 ma.kr. kemur hvergi fram í frumvarpinu og er um 23 ma.kr. hærri en opinbera matið.</details></p>
 </article>
 
-<article class="card" id="seed-2" data-s="wrong" data-party="Framsókn" data-search="stefán vagn stefánsson framsókn halli ársins 2026 „úr 28 milljörðum í 90“ hallinn á fjárlögum fyrir árið 2026 hefur farið úr 28 milljörðum í 90. talan 28 milljarðar er rétt: fjárlög 2026 gerðu ráð fyrir rúmlega 28 ma.kr. halla. en talan 90 stenst ekki: samkvæmt fjárlagafrumvarpi 2027 er halli ársins 2026 áætlaður um 67 ma.kr. (−1,3% af landsframleiðslu), það er rúmlega 39 ma.kr. umfram fjárlög.">
+<article data-g="" class="card" id="seed-2" data-s="wrong" data-party="Framsókn" data-search="stefán vagn stefánsson framsókn halli ársins 2026 „úr 28 milljörðum í 90“ hallinn á fjárlögum fyrir árið 2026 hefur farið úr 28 milljörðum í 90. talan 28 milljarðar er rétt: fjárlög 2026 gerðu ráð fyrir rúmlega 28 ma.kr. halla. en talan 90 stenst ekki: samkvæmt fjárlagafrumvarpi 2027 er halli ársins 2026 áætlaður um 67 ma.kr. (−1,3% af landsframleiðslu), það er rúmlega 39 ma.kr. umfram fjárlög.">
   <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><span class="pill wrong">Líklega rangt</span>
   <h3>Stefán Vagn Stefánsson</h3>
   <p class="who">Framsókn · 18. nóvember <a class="permalink" href="#seed-2" aria-label="Tengill á þessa fullyrðingu">#</a></p>
@@ -640,7 +647,7 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
   <p class="facts">Talan 28 milljarðar er rétt: fjárlög 2026 gerðu ráð fyrir rúmlega 28 ma.kr. <details><summary>Nánar</summary>halla. En talan 90 stenst ekki: samkvæmt fjárlagafrumvarpi 2027 er halli ársins 2026 áætlaður um 67 ma.kr. (−1,3% af landsframleiðslu), það er rúmlega 39 ma.kr. umfram fjárlög.</details></p>
 </article>
 
-<article class="card" id="a4ab174b0e2e" data-s="wrong" data-party="Framsókn" data-search="þórarinn ingi pétursson framsókn útlán byggðastofnunar til landbúnaðar ef ég fer rétt með, frú forseti, eru útlán byggðastofnunar í dag til landbúnaðar eitthvað um 30 milljarðar og byggðastofnun er algjör lykilstofnun í því að nýliðun og kynslóðaskipti geti átt sér stað í landbúnaði. samkvæmt ársskýrslu byggðastofnunar námu útlán til landbúnaðar rúmlega 16,4 milljörðum króna í lok árs 2025, eða 56% af lánasafninu. öll útlán stofnunarinnar voru um 29,1 milljarður 30. júní 2026, svo talan um 30 milljarða á nær við lánasafnið í heild.">
+<article data-g="" class="card" id="a4ab174b0e2e" data-s="wrong" data-party="Framsókn" data-search="þórarinn ingi pétursson framsókn útlán byggðastofnunar til landbúnaðar ef ég fer rétt með, frú forseti, eru útlán byggðastofnunar í dag til landbúnaðar eitthvað um 30 milljarðar og byggðastofnun er algjör lykilstofnun í því að nýliðun og kynslóðaskipti geti átt sér stað í landbúnaði. samkvæmt ársskýrslu byggðastofnunar námu útlán til landbúnaðar rúmlega 16,4 milljörðum króna í lok árs 2025, eða 56% af lánasafninu. öll útlán stofnunarinnar voru um 29,1 milljarður 30. júní 2026, svo talan um 30 milljarða á nær við lánasafnið í heild.">
   <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><span class="pill wrong">Líklega rangt</span>
   <h3>Þórarinn Ingi Pétursson</h3>
   <p class="who">Framsókn · 10. nóvember <a class="permalink" href="#a4ab174b0e2e" aria-label="Tengill á þessa fullyrðingu">#</a></p>
@@ -650,7 +657,7 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
   <p class="facts">Samkvæmt ársskýrslu Byggðastofnunar námu útlán til landbúnaðar rúmlega 16,4 milljörðum króna í lok árs 2025, eða 56% af lánasafninu. <details><summary>Nánar</summary>Öll útlán stofnunarinnar voru um 29,1 milljarður 30. júní 2026, svo talan um 30 milljarða á nær við lánasafnið í heild.</details></p>
 </article>
 
-<article class="card" id="9e6dc2a21de8" data-s="wrong" data-party="Sjálfstæðisflokkurinn" data-search="jón pétur zimsen sjálfstæðisflokkurinn hlutfallinu snúið við: 28% ná grunnhæfni staðan er að 28% nemenda af erlendum uppruna ná ekki grunnfærni í lesskilningi í dag. samkvæmt pisa 2025 búa 28% nemenda af erlendum uppruna yfir grunnhæfni í lesskilningi, þannig að um 72% ná henni ekki, en ekki 28%. líklega er um mismæli að ræða, því sami þingmaður orðaði þetta rétt í annarri ræðu sama dag.">
+<article data-g="d" class="card" id="9e6dc2a21de8" data-s="wrong" data-party="Sjálfstæðisflokkurinn" data-search="jón pétur zimsen sjálfstæðisflokkurinn hlutfallinu snúið við: 28% ná grunnhæfni staðan er að 28% nemenda af erlendum uppruna ná ekki grunnfærni í lesskilningi í dag. samkvæmt pisa 2025 búa 28% nemenda af erlendum uppruna yfir grunnhæfni í lesskilningi, þannig að um 72% ná henni ekki, en ekki 28%. líklega er um mismæli að ræða, því sami þingmaður orðaði þetta rétt í annarri ræðu sama dag.">
   <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><span class="pill wrong">Líklega rangt</span>
   <h3>Jón Pétur Zimsen</h3>
   <p class="who">Sjálfstæðisflokkurinn · 24. september <a class="permalink" href="#9e6dc2a21de8" aria-label="Tengill á þessa fullyrðingu">#</a></p>
@@ -660,7 +667,7 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
   <p class="facts">Samkvæmt PISA 2025 búa 28% nemenda af erlendum uppruna yfir grunnhæfni í lesskilningi, þannig að um 72% ná henni ekki, en ekki 28%. <details><summary>Nánar</summary>Líklega er um mismæli að ræða, því sami þingmaður orðaði þetta rétt í annarri ræðu sama dag.</details></p>
 </article>
 
-<article class="card" id="fcc1e091ca82" data-s="wrong" data-party="utan þingflokka" data-search="jón gnarr utan þingflokka hlutfall innflytjenda af íbúum samkvæmt tölum frá hagstofu eru innflytjendur á íslandi nú rúmlega 18% íbúa og langfjölmennastir eru innflytjendur frá póllandi. samkvæmt hagstofunni voru innflytjendur 19,6% íbúa 1. janúar 2026, eða 77.226 manns, ekki rúmlega 18%. hlutfallið 18,2% átti við árið 2024 og árið 2025 var það 18,9%. rétt er að fólk fætt í póllandi var langfjölmennasti hópurinn.">
+<article data-g="" class="card" id="fcc1e091ca82" data-s="wrong" data-party="utan þingflokka" data-search="jón gnarr utan þingflokka hlutfall innflytjenda af íbúum samkvæmt tölum frá hagstofu eru innflytjendur á íslandi nú rúmlega 18% íbúa og langfjölmennastir eru innflytjendur frá póllandi. samkvæmt hagstofunni voru innflytjendur 19,6% íbúa 1. janúar 2026, eða 77.226 manns, ekki rúmlega 18%. hlutfallið 18,2% átti við árið 2024 og árið 2025 var það 18,9%. rétt er að fólk fætt í póllandi var langfjölmennasti hópurinn.">
   <span class="pill wrong">Líklega rangt</span>
   <h3>Jón Gnarr</h3>
   <p class="who">utan þingflokka · 17. september <a class="permalink" href="#fcc1e091ca82" aria-label="Tengill á þessa fullyrðingu">#</a></p>
@@ -670,7 +677,7 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
   <p class="facts">Samkvæmt Hagstofunni voru innflytjendur 19,6% íbúa 1. <details><summary>Nánar</summary>janúar 2026, eða 77.226 manns, ekki rúmlega 18%. Hlutfallið 18,2% átti við árið 2024 og árið 2025 var það 18,9%. Rétt er að fólk fætt í Póllandi var langfjölmennasti hópurinn.</details></p>
 </article>
 
-<article class="card" id="dc3fc9a504a5" data-s="wrong" data-party="Miðflokkurinn" data-search="bergþór ólason miðflokkurinn aldursmörk útvarpsgjalds eru ekki 16–67 ára þessi sjálfvirki tjakkur sem útvarpsgjaldið lýtur, eins og nú er, þar sem krónutalan er sífellt vísitölubætt en allir sem uppfylla skilyrðin, á milli 16 og 67 ára, með þeim fyrirvörum sem þar eru, og síðan öll skráð fyrirtæki, þurfa að greiða útvarpsgjaldið. útvarpsgjald er lagt á einstaklinga sem eru 16 ára til og með 69 ára á tekjuárinu og eru yfir tekjumörkum, ekki aðeins á fólk til 67 ára aldurs. innlendir lögaðilar greiða það einnig, með tilteknum undantekningum.">
+<article data-g="" class="card" id="dc3fc9a504a5" data-s="wrong" data-party="Miðflokkurinn" data-search="bergþór ólason miðflokkurinn aldursmörk útvarpsgjalds eru ekki 16–67 ára þessi sjálfvirki tjakkur sem útvarpsgjaldið lýtur, eins og nú er, þar sem krónutalan er sífellt vísitölubætt en allir sem uppfylla skilyrðin, á milli 16 og 67 ára, með þeim fyrirvörum sem þar eru, og síðan öll skráð fyrirtæki, þurfa að greiða útvarpsgjaldið. útvarpsgjald er lagt á einstaklinga sem eru 16 ára til og með 69 ára á tekjuárinu og eru yfir tekjumörkum, ekki aðeins á fólk til 67 ára aldurs. innlendir lögaðilar greiða það einnig, með tilteknum undantekningum.">
   <img class="plogo" src="flokkar/midflokkurinn.png" alt="Miðflokkurinn" title="Miðflokkurinn" loading="lazy"><span class="pill wrong">Líklega rangt</span>
   <h3>Bergþór Ólason</h3>
   <p class="who">Miðflokkurinn · 17. september <a class="permalink" href="#dc3fc9a504a5" aria-label="Tengill á þessa fullyrðingu">#</a></p>
@@ -680,7 +687,7 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
   <p class="facts">Útvarpsgjald er lagt á einstaklinga sem eru 16 ára til og með 69 ára á tekjuárinu og eru yfir tekjumörkum, ekki aðeins á fólk til 67 ára aldurs. <details><summary>Nánar</summary>Innlendir lögaðilar greiða það einnig, með tilteknum undantekningum.</details></p>
 </article>
 
-<article class="card" id="46fe8a43f612" data-s="wrong" data-party="Sjálfstæðisflokkurinn" data-search="bryndís haraldsdóttir sjálfstæðisflokkurinn síðasta hækkun krónutölugjalda var 3,7%, ekki 3,5% það er nefnilega ekki þannig að aðilar á markaði séu að spá 5,2% verðbólgu á næsta ári, sem betur fer, heldur er ríkisstjórnin hér að ná í aukapeninga frá fólkinu í landinu með því að hækka krónutölugjöldin um 5,2%, þrátt fyrir að verðbólgan eigi að vera minni vegna þess að þau hækkuðu bara um 3,5% síðast. krónutölugjöld hækkuðu um 3,7% um áramótin 2025–2026, sem var síðasta hækkun fyrir ræðuna. 3,5% hækkunin var um áramótin 2023–2024. matið nær aðeins til þessarar tölu, ekki röksemdarinnar um frumvarpið 2027.">
+<article data-g="d" class="card" id="46fe8a43f612" data-s="wrong" data-party="Sjálfstæðisflokkurinn" data-search="bryndís haraldsdóttir sjálfstæðisflokkurinn síðasta hækkun krónutölugjalda var 3,7%, ekki 3,5% það er nefnilega ekki þannig að aðilar á markaði séu að spá 5,2% verðbólgu á næsta ári, sem betur fer, heldur er ríkisstjórnin hér að ná í aukapeninga frá fólkinu í landinu með því að hækka krónutölugjöldin um 5,2%, þrátt fyrir að verðbólgan eigi að vera minni vegna þess að þau hækkuðu bara um 3,5% síðast. krónutölugjöld hækkuðu um 3,7% um áramótin 2025–2026, sem var síðasta hækkun fyrir ræðuna. 3,5% hækkunin var um áramótin 2023–2024. matið nær aðeins til þessarar tölu, ekki röksemdarinnar um frumvarpið 2027.">
   <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><span class="pill wrong">Líklega rangt</span>
   <h3>Bryndís Haraldsdóttir</h3>
   <p class="who">Sjálfstæðisflokkurinn · 14. september <a class="permalink" href="#46fe8a43f612" aria-label="Tengill á þessa fullyrðingu">#</a></p>
@@ -690,7 +697,7 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
   <p class="facts">Krónutölugjöld hækkuðu um 3,7% um áramótin 2025–2026, sem var síðasta hækkun fyrir ræðuna. <details><summary>Nánar</summary>3,5% hækkunin var um áramótin 2023–2024. Matið nær aðeins til þessarar tölu, ekki röksemdarinnar um frumvarpið 2027.</details></p>
 </article>
 
-<article class="card" id="553ee2fa61a4" data-s="wrong" data-party="Samfylkingin" data-search="ragna sigurðardóttir samfylkingin hvenær var síðast lagt fram frumvarp með afgangi? síðast var lagt fram fjárlagafrumvarp með afgangi árið 2017 fyrir árið 2018 og nú förum við loksins úr mínus í plús, fyrr en áætlað var af fyrri ríkisstjórn. fjárlagafrumvarpið fyrir 2019, sem var kynnt í september 2018, gerði ráð fyrir um 29 ma.kr. afgangi, eða 1% af vlf. það er því ekki rétt að frumvarp með afgangi hafi síðast verið lagt fram 2017 fyrir árið 2018 (það frumvarp gerði ráð fyrir tæplega 44 ma.kr. afgangi).">
+<article data-g="gov" class="card" id="553ee2fa61a4" data-s="wrong" data-party="Samfylkingin" data-search="ragna sigurðardóttir samfylkingin hvenær var síðast lagt fram frumvarp með afgangi? síðast var lagt fram fjárlagafrumvarp með afgangi árið 2017 fyrir árið 2018 og nú förum við loksins úr mínus í plús, fyrr en áætlað var af fyrri ríkisstjórn. fjárlagafrumvarpið fyrir 2019, sem var kynnt í september 2018, gerði ráð fyrir um 29 ma.kr. afgangi, eða 1% af vlf. það er því ekki rétt að frumvarp með afgangi hafi síðast verið lagt fram 2017 fyrir árið 2018 (það frumvarp gerði ráð fyrir tæplega 44 ma.kr. afgangi).">
   <img class="plogo" src="flokkar/samfylkingin.png" alt="Samfylkingin" title="Samfylkingin" loading="lazy"><span class="pill wrong">Líklega rangt</span>
   <h3>Ragna Sigurðardóttir</h3>
   <p class="who">Samfylkingin · 11. september <a class="permalink" href="#553ee2fa61a4" aria-label="Tengill á þessa fullyrðingu">#</a></p>
@@ -700,7 +707,7 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
   <p class="facts">Fjárlagafrumvarpið fyrir 2019, sem var kynnt í september 2018, gerði ráð fyrir um 29 ma.kr. <details><summary>Nánar</summary>afgangi, eða 1% af VLF. Það er því ekki rétt að frumvarp með afgangi hafi síðast verið lagt fram 2017 fyrir árið 2018 (það frumvarp gerði ráð fyrir tæplega 44 ma.kr. afgangi).</details></p>
 </article>
 
-<article class="card" id="1cc43ef6ce69" data-s="wrong" data-party="Sjálfstæðisflokkurinn" data-search="árni helgason sjálfstæðisflokkurinn baðlón: almennt þrep er 24%, ekki 25% það á að taka þennan afmarkaða geira og hækka hann sérstaklega úr 11% upp í 25% virðisaukaskatt. frumvarpið leggur til að baðlón færist úr 11% þrepi virðisaukaskatts í almenna þrepið. almenna þrepið er 24%, ekki 25%. mögulega er um mismæli að ræða.">
+<article data-g="d" class="card" id="1cc43ef6ce69" data-s="wrong" data-party="Sjálfstæðisflokkurinn" data-search="árni helgason sjálfstæðisflokkurinn baðlón: almennt þrep er 24%, ekki 25% það á að taka þennan afmarkaða geira og hækka hann sérstaklega úr 11% upp í 25% virðisaukaskatt. frumvarpið leggur til að baðlón færist úr 11% þrepi virðisaukaskatts í almenna þrepið. almenna þrepið er 24%, ekki 25%. mögulega er um mismæli að ræða.">
   <img class="plogo" src="flokkar/sjalfstaedisflokkurinn.png" alt="Sjálfstæðisflokkurinn" title="Sjálfstæðisflokkurinn" loading="lazy"><span class="pill wrong">Líklega rangt</span>
   <h3>Árni Helgason</h3>
   <p class="who">Sjálfstæðisflokkurinn · 10. september <a class="permalink" href="#1cc43ef6ce69" aria-label="Tengill á þessa fullyrðingu">#</a></p>
@@ -710,7 +717,7 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
   <p class="facts">Frumvarpið leggur til að baðlón færist úr 11% þrepi virðisaukaskatts í almenna þrepið. Almenna þrepið er 24%, ekki 25%. Mögulega er um mismæli að ræða.</p>
 </article>
 
-<article class="card" id="1c6265466603" data-s="wrong" data-party="Viðreisn" data-search="þorgerður katrín gunnarsdóttir viðreisn tímasetning leiðtogafundar nato eins og kunnugt er stefnir ríkisstjórnin að því að ísland verji 1,5% af vergri landsframleiðslu til varnartengdra innviða og verkefna eigi síðar en árið 2035 og jafnvel fyrr eins og ákveðið var á leiðtogafundi atlantshafsbandalagsins í júlí í fyrra og er hér um að ræða vörðu á þeirri vegferð. leiðtogafundur atlantshafsbandalagsins í haag, þar sem samið var um viðmiðið, var haldinn í júní 2025 en ekki í júlí. yfirlýsing fundarins er dagsett 25. júní 2025. þar er gert ráð fyrir að allt að 1,5% af landsframleiðslu geti farið í varnartengd verkefni og innviði sem hluti af 5% markmiði fyrir 2035. skekkjan snýr aðeins að mánuðinum.">
+<article data-g="gov" class="card" id="1c6265466603" data-s="wrong" data-party="Viðreisn" data-search="þorgerður katrín gunnarsdóttir viðreisn tímasetning leiðtogafundar nato eins og kunnugt er stefnir ríkisstjórnin að því að ísland verji 1,5% af vergri landsframleiðslu til varnartengdra innviða og verkefna eigi síðar en árið 2035 og jafnvel fyrr eins og ákveðið var á leiðtogafundi atlantshafsbandalagsins í júlí í fyrra og er hér um að ræða vörðu á þeirri vegferð. leiðtogafundur atlantshafsbandalagsins í haag, þar sem samið var um viðmiðið, var haldinn í júní 2025 en ekki í júlí. yfirlýsing fundarins er dagsett 25. júní 2025. þar er gert ráð fyrir að allt að 1,5% af landsframleiðslu geti farið í varnartengd verkefni og innviði sem hluti af 5% markmiði fyrir 2035. skekkjan snýr aðeins að mánuðinum.">
   <img class="plogo" src="flokkar/vidreisn.png" alt="Viðreisn" title="Viðreisn" loading="lazy"><span class="pill wrong">Líklega rangt</span>
   <h3>Þorgerður Katrín Gunnarsdóttir</h3>
   <p class="who">Viðreisn · 10. september <a class="permalink" href="#1c6265466603" aria-label="Tengill á þessa fullyrðingu">#</a></p>
@@ -720,7 +727,7 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
   <p class="facts">Leiðtogafundur Atlantshafsbandalagsins í Haag, þar sem samið var um viðmiðið, var haldinn í júní 2025 en ekki í júlí. <details><summary>Nánar</summary>Yfirlýsing fundarins er dagsett 25. júní 2025. Þar er gert ráð fyrir að allt að 1,5% af landsframleiðslu geti farið í varnartengd verkefni og innviði sem hluti af 5% markmiði fyrir 2035. Skekkjan snýr aðeins að mánuðinum.</details></p>
 </article>
 
-<article class="card" id="fde5bfdea958" data-s="wrong" data-party="Framsókn" data-search="stefán vagn stefánsson framsókn hækkun krónutölugjalda 2026 þar dró ríkisstjórnin vagninn í síðustu fjárlögum með 3,2% hækkun krónutölugjalda og bætir nú í með 5,2% hækkun sömu gjalda. krónutölugjöld hækkuðu um 3,7% um áramótin 2025–2026 samkvæmt stjórnarráðinu, ekki 3,2%. sama hlutfall átti við um bifreiðagjald og útvarpsgjald. í frumvarpi 2027 er lögð til 5,2% hækkun. (í frumvarpi 2026 var 3,2% hins vegar verðbólguspá fyrir 2026.)">
+<article data-g="" class="card" id="fde5bfdea958" data-s="wrong" data-party="Framsókn" data-search="stefán vagn stefánsson framsókn hækkun krónutölugjalda 2026 þar dró ríkisstjórnin vagninn í síðustu fjárlögum með 3,2% hækkun krónutölugjalda og bætir nú í með 5,2% hækkun sömu gjalda. krónutölugjöld hækkuðu um 3,7% um áramótin 2025–2026 samkvæmt stjórnarráðinu, ekki 3,2%. sama hlutfall átti við um bifreiðagjald og útvarpsgjald. í frumvarpi 2027 er lögð til 5,2% hækkun. (í frumvarpi 2026 var 3,2% hins vegar verðbólguspá fyrir 2026.)">
   <img class="plogo" src="flokkar/framsoknarflokkurinn.png" alt="Framsókn" title="Framsókn" loading="lazy"><span class="pill wrong">Líklega rangt</span>
   <h3>Stefán Vagn Stefánsson</h3>
   <p class="who">Framsókn · 9. september <a class="permalink" href="#fde5bfdea958" aria-label="Tengill á þessa fullyrðingu">#</a></p>
@@ -832,8 +839,37 @@ h1, h2, h3, .np-title, .tile b, .hero-stats b, .ag-date b { text-shadow: 0 0 .7p
 <script>
 (function () {
   var tabs = document.querySelectorAll('.chip[data-tab]');
+  var stats = document.querySelectorAll('.hero-stats button');
+  var cards = document.querySelectorAll('#rangt .card');
+  var box = document.getElementById('hero-status'), reset = document.getElementById('hero-reset');
+
+  // Tölurnar efst sía listann „Líklega rangt“ eftir hópi og tegund; null sýnir allt.
+  function show(btn) {
+    var n = 0;
+    cards.forEach(function (c) {
+      var ok = !btn || (c.getAttribute('data-g') === btn.getAttribute('data-g')
+        && c.hasAttribute('data-confirmed') === (btn.getAttribute('data-k') === 'c'));
+      c.classList.toggle('hidden', !ok);
+      if (ok) n++;
+    });
+    stats.forEach(function (x) { x.setAttribute('aria-pressed', x === btn ? 'true' : 'false'); });
+    if (!box) return;
+    box.classList.toggle('hidden', !btn);
+    box.firstElementChild.textContent = btn ? 'Sýni ' + n + ': ' + btn.querySelector('span').textContent + ', '
+      + (btn.getAttribute('data-g') === 'gov' ? 'stjórnarflokkar.' : 'Sjálfstæðisflokkurinn.') : '';
+  }
+  stats.forEach(function (b) {
+    b.addEventListener('click', function () {
+      var on = b.getAttribute('aria-pressed') !== 'true';
+      show(on ? b : null);
+      if (on && box) box.scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start'});
+    });
+  });
+  if (reset) reset.addEventListener('click', function () { show(null); });
+
   tabs.forEach(function (t) {
     t.addEventListener('click', function () {
+      show(null);
       tabs.forEach(function (x) {
         var on = x === t;
         x.setAttribute('aria-selected', on ? 'true' : 'false');
