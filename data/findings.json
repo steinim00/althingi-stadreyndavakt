@@ -27761,5 +27761,2727 @@
    }
   ],
   "checked": "2026-12-12"
+ },
+ {
+  "key": "013d7fdb1591",
+  "status": "open",
+  "title": "Hækkun upp í rúm 0,25% fögnuð",
+  "claim": "En hækkun upp í rúm 0,25% er vissulega skref í rétta átt, sem ég fagna.",
+  "speaker": "Ásthildur Lóa Þórsdóttir",
+  "party": "Flokkur fólksins",
+  "date": "10.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260910T182711.html",
+  "facts": "Mat þingmannsins á hækkun; án samhengis sést ekki um hvaða hækkun er að ræða og ræðan var ekki lesin.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "1d6ec7a26634",
+  "status": "open",
+  "title": "Fjárhæð á einstakling og fjölskyldu",
+  "claim": "á hvern einstakling eða nær 2 milljónir á eina fjögurra manna fjölskyldu.",
+  "speaker": "Ásthildur Lóa Þórsdóttir",
+  "party": "Flokkur fólksins",
+  "date": "10.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260910T183149.html",
+  "facts": "Brot úr setningu; án samhengis sést ekki hvaða fjárhæð er deilt á einstaklinga og því var ekki hægt að sannreyna hana.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "d62a92328f8f",
+  "status": "open",
+  "title": "140 af 300 milljörðum á tveimur árum",
+  "claim": "Af þeim 300 milljörðum á fimm árum á ríkisstjórn Kristrúnar Frostadóttur tæpa 140 milljarða á tveimur árum, svo að það sé nú sagt.",
+  "speaker": "Sigurður Ingi Jóhannsson",
+  "party": "Framsókn",
+  "date": "10.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260910T183422.html",
+  "facts": "Án samhengis er óljóst til hvaða 300 og tæpu 140 milljarða er vísað. Engin opinber heimild fannst eða var lesin um tölurnar.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "370e242a3d33",
+  "status": "open",
+  "title": "Greiðslur vegna ökutækja 2027: 7,5 eða 4 milljarðar",
+  "claim": "Síðasta ríkisstjórn var hér búin að leggja fram fjármálaáætlun þar sem hún gerði ráð fyrir því að á árinu 2027 yrðu sérstakar greiðslur vegna ökutækja 7,5 milljarðar, ekki þeir 4 milljarðar sem við erum að leggja til.",
+  "speaker": "Kristrún Frostadóttir",
+  "party": "Samfylkingin",
+  "date": "10.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260910T184732.html",
+  "facts": "Fjárlagafrumvarp 2027 sýnir 4,0 ma.kr. tekjuáhrif kílómetragjalds, en 7,5 ma.kr. fyrir árið 2027 fannst ekki í fyrri áætlun. Í þeim hlutum fjármálaáætlunar 2025–2029 sem voru lesnir á 7,5 ma.kr. við orkuskiptastyrki 2024–2025; aðeins hluti skjalsins var lesinn.",
+  "sources": [
+   {
+    "title": "Fjárlög 2027, greinargerð, 4. kafli: Tekjur A1-hluta ríkissjóðs",
+    "url": "https://www.stjornarradid.is/verkefni/opinber-fjarmal/fjarlog/fjarlog-fyrir-arid-2027/greinargerd/kafli/4-tekjur-a1-hluta-rikissjods/"
+   },
+   {
+    "title": "Fjármálaáætlun 2025–2029",
+    "url": "https://www.stjornarradid.is/library/03-Verkefni/Efnahagsmal-og-opinber-fjarmal/FjarmalaaAetlun-2024/Fjarmalaaaetlun_2025-2029.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "70e2b8c47adf",
+  "status": "open",
+  "title": "Utanríkisráðherra kynnir sín málefnasvið",
+  "claim": "Ég ætla að gera stuttlega grein fyrir þeim hluta fjárlagafrumvarpsins fyrir árið 2027 sem snýr að málefnasviðum sem undir mig heyra sem utanríkisráðherra.",
+  "speaker": "Þorgerður Katrín Gunnarsdóttir",
+  "party": "Viðreisn",
+  "date": "10.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260910T190515.html",
+  "facts": "Yfirlýsing um efni ræðunnar en ekki staðreynd sem þarf sannprófun.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "14bfb8d7f43f",
+  "status": "open",
+  "title": "43 milljarðar sem samstarfsverkefni ráðuneyta",
+  "claim": "Varðandi 43 milljarðana þá er þetta samstarfsverkefni á milli fjármálaráðuneytisins og utanríkisráðuneytisins.",
+  "speaker": "Þorgerður Katrín Gunnarsdóttir",
+  "party": "Viðreisn",
+  "date": "10.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260910T195129.html",
+  "facts": "Ekki tókst að lesa opinbera heimild um 43 milljarðana eða verkaskiptingu fjármála- og utanríkisráðuneytisins um þá.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "faad226bcae7",
+  "status": "open",
+  "title": "Upplýsingar um 43 milljarða og fjárlaganefnd",
+  "claim": "Þetta eru miklar fréttir varðandi 43 milljarðana því að fjármálaráðuneytið hefur sagt að utanríkisráðuneytið sitji á þessum upplýsingum og vilji ekki að nefndin fái þær.",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "10.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260910T195337.html",
+  "facts": "Engin opinber heimild var lesin sem sýnir hvað fjármálaráðuneytið sagði nefndinni um upplýsingar utanríkisráðuneytisins.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "c26503adf9e2",
+  "status": "open",
+  "title": "Nefndir upplýstar um 1,5% greiningu",
+  "claim": "Utanríkismálanefnd og fjárlaganefnd voru upplýstar um greiningu fjármála- og utanríkisráðuneytisins á þeim grunnramma sem liggur undir 1,5% af vergri landsframleiðslu til varnartengdra verkefna.",
+  "speaker": "Þorgerður Katrín Gunnarsdóttir",
+  "party": "Viðreisn",
+  "date": "10.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260910T195528.html",
+  "facts": "Ekki tókst að lesa fundargerðir eða minnisblað sem staðfesta að báðar nefndirnar hafi verið upplýstar um greininguna.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "83231aef2826",
+  "status": "open",
+  "title": "Fundarboð til fjárlaganefndar um 1,5% greiningu",
+  "claim": "Fjárlaganefnd hefur verið boðinn fundur um 1,5% greininguna og það var gert í kjölfar þess að sameiginlegt minnisblað var lagt inn í nefndina í vor.",
+  "speaker": "Þorgerður Katrín Gunnarsdóttir",
+  "party": "Viðreisn",
+  "date": "10.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260910T195528.html",
+  "facts": "Ekki tókst að lesa fundargerðir eða minnisblað sem staðfesta fundarboðið eða minnisblaðið frá í vor.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "2d14d913be74",
+  "status": "open",
+  "title": "Tæp 90% komin í ferli",
+  "claim": "Tæp 90% af þeim eru komin í ferli þannig að við munum ekki láta deigan síga.",
+  "speaker": "Inga Sæland",
+  "party": "Flokkur fólksins",
+  "date": "10.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260910T202802.html",
+  "facts": "Án samhengis er óljóst hvaða aðgerðir eða mál er átt við og því var ekki hægt að sannreyna hlutfallið.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "bcdaa55735fe",
+  "status": "open",
+  "title": "Samanburður við heildarafkomu atvinnugreinar 2024",
+  "claim": "Þessar tölur líta þannig út í dag að það samsvarar um helmingi heildarafkomu greinarinnar árið 2024.",
+  "speaker": "Bergþór Ólason",
+  "party": "Miðflokkurinn",
+  "date": "10.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260910T214018.html",
+  "facts": "Án samhengis er óljóst hvaða tölur og hvaða atvinnugrein er átt við.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "985e08b3e803",
+  "status": "open",
+  "title": "Framlag sagt standa í stað",
+  "claim": "Hann stendur í stað núna að frádregnu tímabundnu fjármagni sem kom inn í hann í fyrra, 50 milljónum, einhverju svoleiðis.",
+  "speaker": "Logi Einarsson",
+  "party": "Samfylkingin",
+  "date": "11.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260911T112240.html",
+  "facts": "Án samhengis er óljóst um hvaða sjóð eða lið er rætt, og þingmaðurinn nefnir upphæðina með fyrirvara.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "45d0548a425e",
+  "status": "open",
+  "title": "Fyrri umræða 2024 og í fyrra",
+  "claim": "Þessi umræða átti sér stað fyrir tveimur árum, árið 2024, og í fyrra líka.",
+  "speaker": "Eyjólfur Ármannsson",
+  "party": "Flokkur fólksins",
+  "date": "11.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260911T115914.html",
+  "facts": "Án samhengis er óljóst til hvaða umræðu er vísað.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "694f7fa3a6d0",
+  "status": "open",
+  "title": "Viðmið sem má sveiflast um 3–4%",
+  "claim": "Þetta má sveiflast, það er eitthvert viðmið og svo má það sveiflast upp eða niður um 3–4% og þá er greitt meira eða minna eftir atvikum.",
+  "speaker": "Alma D. Möller",
+  "party": "Samfylkingin",
+  "date": "11.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260911T154909.html",
+  "facts": "Án samhengis er óljóst um hvaða viðmið eða samning er rætt og engin heimild um 3–4% vikmörkin var lesin.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "5f7fe4685679",
+  "status": "open",
+  "title": "Tekjur af ökutækjum og vegafé sem hlutfall VLF",
+  "claim": "eða um 1,6% af vergri landsframleiðslu, en fjárveitingar til vegaframkvæmda tæp 0,7% af vergri landsframleiðslu.",
+  "speaker": "Ólafur Adolfsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "14.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260914T134520.html",
+  "facts": "Fjárlagafrumvarp 2027 áætlar tekjur af ökutækjum og eldsneyti um 89 ma.kr., eða 1,6% af VLF. Hlutfallið tæp 0,7% fyrir fjárveitingar til vegaframkvæmda fannst ekki í þeim heimildum sem voru lesnar.",
+  "sources": [
+   {
+    "title": "Fjárlög 2027, greinargerð, 4. kafli: Tekjur A1-hluta ríkissjóðs",
+    "url": "https://www.stjornarradid.is/verkefni/opinber-fjarmal/fjarlog/fjarlog-fyrir-arid-2027/greinargerd/kafli/4-tekjur-a1-hluta-rikissjods/"
+   },
+   {
+    "title": "Frumvarp til fjárlaga fyrir árið 2027",
+    "url": "https://www.stjornarradid.is/library/?itemid=6d41488b-6385-438f-8ae7-0eedddffe8fe"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "52590079c585",
+  "status": "ok",
+  "title": "Tekjur af ökutækjum 1,7% af VLF 2010–2017",
+  "claim": "Tekjur af bifreiðum og samgöngum í ríkissjóð hafa verið á tímabilinu 2010–2017 1,7% af þjóðarframleiðslu, VLF.",
+  "speaker": "Eyjólfur Ármannsson",
+  "party": "Flokkur fólksins",
+  "date": "14.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260914T134633.html",
+  "facts": "Fjármálaáætlun 2025–2029 segir að tekjur af ökutækjum og eldsneyti hafi að meðaltali verið 1,7% af VLF á árunum 2010–2017.",
+  "sources": [
+   {
+    "title": "Fjármálaáætlun 2025–2029",
+    "url": "https://www.stjornarradid.is/library/03-Verkefni/Efnahagsmal-og-opinber-fjarmal/FjarmalaaAetlun-2024/Fjarmalaaaetlun_2025-2029.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "ac52d950b291",
+  "status": "open",
+  "title": "337 milljarða greiðslur ríkissjóðs",
+  "claim": "En eins og þetta horfir við mér í dag í þessu fjárlagafrumvarpi má segja að í grófum dráttum verði ríkisstjórnin að gera ráð fyrir að ríkissjóður þurfi að greiða út 337 milljarða kr.",
+  "speaker": "Sigríður Á. Andersen",
+  "party": "Miðflokkurinn",
+  "date": "14.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260914T143023.html",
+  "facts": "Án samhengis er óljóst hvaða greiðslur er átt við og talan 337 ma.kr. fannst ekki í þeim hlutum fjárlagafrumvarpsins sem voru lesnir.",
+  "sources": [
+   {
+    "title": "Frumvarp til fjárlaga fyrir árið 2027",
+    "url": "https://www.stjornarradid.is/library/?itemid=6d41488b-6385-438f-8ae7-0eedddffe8fe"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "5675cd27c51e",
+  "status": "open",
+  "title": "Um 9% raunlækkun á tveimur árum",
+  "claim": "Yfir tveggja ára tímabil er um 9% raunlækkun að ræða.",
+  "speaker": "Sigurður Örn Hilmarsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "14.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260914T145542.html",
+  "facts": "Án samhengis er óljóst hvaða fjárveiting eða liður á að hafa lækkað að raungildi.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "0c711f755f67",
+  "status": "open",
+  "title": "Þjónustugjöld í þjóðgörðum sögð 2,2 milljarðar",
+  "claim": "Við erum að innheimta í þjónustugjöld 2,2 milljarða í þjóðgörðum og á friðlýstum svæðum — þetta hefur aukist gríðarlega á síðustu árum — af ferðamönnum og fyrirtækjum sem eru að fara með ferðamenn.",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "14.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260914T155858.html",
+  "facts": "Engin opinber heimild sem var lesin gefur heildartekjur af þjónustugjöldum í þjóðgörðum og á friðlýstum svæðum. Fjárlagafrumvarpið nefnir 319 m.kr. hækkun sértekjuáætlunar Náttúruverndarstofnunar en ekki heildartöluna.",
+  "sources": [
+   {
+    "title": "Frumvarp til fjárlaga fyrir árið 2027",
+    "url": "https://www.stjornarradid.is/library/?itemid=6d41488b-6385-438f-8ae7-0eedddffe8fe"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "f821d2ca4a65",
+  "status": "open",
+  "title": "Tilvitnun í forsætisráðherra og 5,2%",
+  "claim": "forsætisráðherra hafi sagt í viðtölum fyrir ekki svo löngu: „Já, kannski fórum við of geyst.“ Ég velti fyrir mér: Hvar eru þau varúðarorð núna þegar verið er að horfa á 5,2%?",
+  "speaker": "Bryndís Haraldsdóttir",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "14.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260914T185234.html",
+  "facts": "Viðtalið með tilvitnuðu orðunum fannst ekki og án samhengis er óljóst hvað talan 5,2% mælir.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "5e3611e250ea",
+  "status": "open",
+  "title": "Útgjaldaaukning fjárlagaársins 2025",
+  "claim": "Þau fyrstu, árið 2025, fengu þau í arf frá fyrri ríkisstjórn og þessi ríkisstjórn skilaði því ári með tugmilljarða útgjaldaaukningu.",
+  "speaker": "Nanna Margrét Gunnlaugsdóttir",
+  "party": "Miðflokkurinn",
+  "date": "15.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260915T133318.html",
+  "facts": "Óljóst er við hvað aukningin er miðuð. Frumvarp til staðfestingar ríkisreiknings 2025 sýnir gjöld umfram rekstrartekjur 1.543 ma.kr., 31 ma.kr. innan heildarfjárheimilda, en samanburður við upphafleg fjárlög fékkst ekki.",
+  "sources": [
+   {
+    "title": "Þingskjal 74, 158. þing: ríkisreikningur 2025",
+    "url": "https://www.althingi.is/altext/pdf/158/s/0074.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "fcd41a23e6c6",
+  "status": "open",
+  "title": "PISA: 422 gegn 545 stigum, 2% gegn 21%",
+  "claim": "Við erum að tala um 422 stig gegn 545, 2% gegn 21%.",
+  "speaker": "Jón Pétur Zimsen",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "15.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260915T133534.html",
+  "facts": "OECD staðfestir 422 stig Íslands í lesskilningi í PISA 2025 og 2% afburðanemendur, en 545 stig fundust ekki í opinberri heimild. Í grein Jóns Péturs sjálfs er 21% afburðahlutfall ónefnds íslensks skóla árið 2015, sem ekki var hægt að sannreyna.",
+  "sources": [
+   {
+    "title": "OECD Education GPS: Ísland, PISA 2025",
+    "url": "https://gpseducation.oecd.org/CountryProfile?primaryCountry=ISL&treshold=10&topic=PI"
+   },
+   {
+    "title": "OECD: PISA 2025 landsskýrsla Íslands",
+    "url": "https://www.oecd.org/en/publications/pisa-2025-results-volume-i-country-notes_2d4ff9ea-en/iceland_1ca66d16-en.html"
+   },
+   {
+    "title": "Jón Pétur Zimsen: 21% þá, 2% nú",
+    "url": "https://xd.is/2026/09/24/21-tha-2-nu/"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "92841cc35899",
+  "status": "open",
+  "title": "PISA-árangur ónefnds grunnskóla fyrir tíu árum",
+  "claim": "Fyrir tíu árum mældist hins vegar stór íslenskur skóli með 545 PISA-stig, einn ódýrasti skóli landsins, með fjölbreyttan nemendahóp, um 15% nemenda sem ekki voru í skólahverfinu og rákust ekki annars staðar.",
+  "speaker": "Jón Pétur Zimsen",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "15.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260915T133534.html",
+  "facts": "Skólinn er ekki nafngreindur og engin opinber heimild fannst um 545 PISA-stig einstaks skóla, kostnað hans eða hlutfall nemenda utan skólahverfis.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "17b7e1c9c06b",
+  "status": "open",
+  "title": "Ábending Skipulagsstofnunar um áhættumat á strandsvæðum",
+  "claim": "Í öðru lagi benti þáverandi Skipulagsstofnun árið 2024 á að móta þyrfti skýran ramma um áhættumat vegna náttúruvár á strandsvæðum.",
+  "speaker": "Halla Hrund Logadóttir",
+  "party": "Framsókn",
+  "date": "15.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260915T133801.html",
+  "facts": "Ábending Skipulagsstofnunar frá 2024 fannst ekki í heimild sem hægt var að lesa. Leit skilaði þingsvari um efnið (260/158), en althingi.is var lokað við prófunina.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "f1cf21a458b4",
+  "status": "open",
+  "title": "Færniviðmið í lestri og endurtekning bekkjar",
+  "claim": "Hafi barnið ekki náð ákveðnum færniviðmiðum í lestri þá færist það ekki upp í fjórða bekk heldur fer aftur í þann þriðja og þetta á við um 6–10% barna í ríkinu.",
+  "speaker": "Rósa Guðbjartsdóttir",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "15.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260915T134331.html",
+  "facts": "Ekki kemur fram í brotinu við hvaða ríki er átt. Engin opinber heimild var lesin sem staðfestir að 6–10% barna endurtaki þriðja bekk.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "681ce2d92be4",
+  "status": "open",
+  "title": "Ástand vegakerfisins við stjórnarskipti",
+  "claim": "Minna en 40% vegakerfisins voru metin í góðu ástandi af Vegagerðinni þegar ríkisstjórnin tók við.",
+  "speaker": "Arna Lára Jónsdóttir",
+  "party": "Samfylkingin",
+  "date": "15.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260915T134757.html",
+  "facts": "Engin opinber tala frá Vegagerðinni um hlutfall vega í góðu ástandi fannst. Ársskýrsla 2024 segir ástandið fara síversnandi, en hún var aðeins lesin að hluta og þar fannst ekkert hlutfall.",
+  "sources": [
+   {
+    "title": "Vegagerðin: Ársskýrsla 2024",
+    "url": "https://www.vegagerdin.is/media/2026/01/arsskyrsla_2024_small-1.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "b838aa0bde65",
+  "status": "open",
+  "title": "Hlutdeild Icelandair í flutningum til landsins",
+  "claim": "Ekki eykur það ferðavilja ferðamanna lengra út á land til þeirra staða sem lengst eru frá miðsvæðinu sem er í kringum millilandaflugið þar sem líklega langflestir koma inn og ég hygg að Icelandair eigi þar um 60%, jafnvel ríflega það, af fólksflutningum til landsins.",
+  "speaker": "Þorgrímur Sigmundsson",
+  "party": "Miðflokkurinn",
+  "date": "15.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260915T135451.html",
+  "facts": "Talan er sett fram sem ágiskun ræðumanns („ég hygg“). Engin opinber heimild með hlutdeild Icelandair var lesin.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "e01abfc1a2f6",
+  "status": "open",
+  "title": "Endurgreiðslur yfir 12 milljarðar 2020–2024",
+  "claim": "Í svarinu kom fram að endurgreiðslurnar voru yfir 12 milljarðar á árunum 2020–2024.",
+  "speaker": "Diljá Mist Einarsdóttir",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "15.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260915T135721.html",
+  "facts": "Ekki kemur fram í brotinu um hvaða endurgreiðslur eða svar er að ræða, og ekki tókst að lesa svarið. Þingskjöl og ræður á althingi.is voru lokuð við prófunina.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "ef74d77ee284",
+  "status": "open",
+  "title": "Erlendir ríkisborgarar með fjárhagsaðstoð í Reykjavík",
+  "claim": "Í minnisblaði Reykjavíkurborgar til þingsins í vor kom fram að tæp 70% þeirra sem fengu fjárhagsaðstoð í febrúar síðastliðnum voru erlendir ríkisborgarar og að hlutfall útlendinga hefði verið að aukast jafnt og þétt.",
+  "speaker": "Diljá Mist Einarsdóttir",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "15.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260915T135721.html",
+  "facts": "Minnisblað Reykjavíkurborgar til þingsins var ekki lesið og engin opinber heimild fannst með hlutfallinu í febrúar 2026. Þingskjöl og ræður á althingi.is voru lokuð við prófunina.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "c067ba5c4687",
+  "status": "open",
+  "title": "Áætlaðir 40 milljarðar til sveitarstjórnarstigsins",
+  "claim": "Hefði frumvarp um það verið samþykkt á þeim tíma má áætla að um 40 milljarðar kr., að teknu tilliti til verðlags, hefðu getað nýst með þessum hætti síðastliðinn fimm ár á sveitarstjórnarstiginu, t.d.",
+  "speaker": "Eyjólfur Ármannsson",
+  "party": "Flokkur fólksins",
+  "date": "15.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260915T185215.html",
+  "facts": "Þetta er áætlun um hvað hefði orðið ef frumvarp hefði verið samþykkt. Brotið segir ekki hvaða frumvarp er átt við og forsendurnar er ekki hægt að sannreyna.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "76516b385864",
+  "status": "open",
+  "title": "Tækifæri til afnáms þegar vextir voru 0,75%",
+  "claim": "Þáverandi ríkisstjórn missti því miður af einstöku tækifæri til að afnema hana því að auðvitað átti að gera það þegar vextir voru í 0,75% og fjölmargir höfðu skipt yfir í óverðtryggð lán.",
+  "speaker": "Ásthildur Lóa Þórsdóttir",
+  "party": "Flokkur fólksins",
+  "date": "16.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260916T134618.html",
+  "facts": "Fullyrðingin er pólitískt mat á því hvað hefði átt að gera. Brotið nefnir heldur ekki hvað átti að afnema.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "3dea51a8a5df",
+  "status": "ok",
+  "title": "Áform um 100 MW gagnaver á Bakka",
+  "claim": "Burt séð frá kjördæmum gleðjast vonandi þingmenn og landsmenn allir með mér yfir fréttum sem bárust frá Bakka við Húsavík þar sem upp eru komin áform um eitt stærsta gagnaver landsins, 100 MW verkefni og fjárfestingu upp á 120 milljarða kr.",
+  "speaker": "Dagbjört Hákonardóttir",
+  "party": "Samfylkingin",
+  "date": "16.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260916T135748.html",
+  "facts": "Norðurþing greindi 16.09.2026 frá áformum um 100 MW gagnaver á Bakka með um 120 milljarða króna fjárfestingu. Verkefnið var þá enn á undirbúningsstigi og endanlegar ákvarðanir óteknar.",
+  "sources": [
+   {
+    "title": "Norðurþing: Uppbygging gagnavers til skoðunar á Bakka",
+    "url": "https://www.nordurthing.is/is/frettir/uppbygging-gagnavers-til-skodunar-a-bakka"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "41a27fbc1786",
+  "status": "open",
+  "title": "Verðmunur í sölu Íslandsbanka",
+  "claim": "Munurinn er um 6,7 milljarðar miðað við dagslokagengið og 8,9 milljarðar miðað við gengið í útboðinu 2022.",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "16.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260916T143422.html",
+  "facts": "Útboðsgengið 2025 var 106,56 kr. en 117 kr. árið 2022, sem á um 850 milljónir hluta gerir um 8,9 milljarða, ef átt er við þetta. Dagslokagengið að baki 6,7 milljörðunum fékkst ekki staðfest og brotið segir ekki hvaða mun er átt við.",
+  "sources": [
+   {
+    "title": "Stjórnarráðið: Kostnaður af sölu á hlut ríkisins í Íslandsbanka",
+    "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/09/25/Kostnadur-af-solu-a-hlut-rikisins-i-Islandsbanka/"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "06e0c6e45b24",
+  "status": "open",
+  "title": "Upphæð upp á 7 eða 9 milljarða 2024",
+  "claim": "Við erum að tala um að árið 2024, ef ég man þetta rétt, voru þetta 7 eða 9 milljarðar kr.",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "16.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260916T143422.html",
+  "facts": "Ræðumaður slær sjálfur varnagla um töluna og brotið segir ekki hvað hún mælir.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "1401d8319fdf",
+  "status": "open",
+  "title": "Afsláttur í útboðum Íslandsbanka",
+  "claim": "Það liggur alveg fyrir að síðasta útboðið er með mun meiri afslátt frá síðasta markaðsaðgangi en við sáum árið 2022.",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "16.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260916T143422.html",
+  "facts": "Árið 2022 var gengið 117 kr. en dagslokagengi 122 kr. (um 4% afsláttur). Engin opinber heimild var lesin um markaðsgengið fyrir útboðið 2025 og því ekki hægt að bera afslættina saman.",
+  "sources": [
+   {
+    "title": "Ríkisendurskoðun: Skýrsla um sölu á hlut í Íslandsbanka 2022 (afrit hjá Vísi)",
+    "url": "https://www.visir.is/static/files/80D62254CC957D753253C9B14D4AF2C1A948D9A82879DD7AA5320389E9FFFE3E.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "97a6901bf8c1",
+  "status": "open",
+  "title": "Ósk fjárlaganefndar um greiningu á 0,92%",
+  "claim": "fjárlaganefnd núna í að verða ár, að fá frekari greiningu á hvað sé innifalið í þessum 0,92% sem Ísland á að vera komið upp í.",
+  "speaker": "Njáll Trausti Friðbertsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "16.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260916T150343.html",
+  "facts": "Brotið er slitið úr samhengi og ekki kemur fram til hvaða hlutfalls vísað er. Ekki var hægt að sannreyna hve lengi nefndin hefur beðið um greiningu.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "8f51da652e59",
+  "status": "ok",
+  "title": "Skipting fjár til fjárfestinga og nýliðunar",
+  "claim": "Þannig er gert ráð fyrir að 30% af þeirri fjárhæð verði nýtt til að auka framlög til fjárfestinga í nautgriparækt, 18% til fjárfestinga í sauðfjárrækt og 52% til nýliðunar samkvæmt rammasamningi um almenn starfsskilyrði landbúnaðarins.",
+  "speaker": "Hanna Katrín Friðriksson",
+  "party": "Viðreisn",
+  "date": "16.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260916T151423.html",
+  "facts": "Í skjali í samráðsgátt er fjárhæðinni skipt þannig að 30% fara til fjárfestinga í nautgriparækt, 18% til fjárfestinga í sauðfjárrækt og 52% til nýliðunar.",
+  "sources": [
+   {
+    "title": "Samráðsgátt: drög um stuðning við landbúnað",
+    "url": "https://samradapi.island.is/api/Documents/573fdc8b-957b-f111-9bda-005056bcce7e"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "4e6b94ca8c10",
+  "status": "ok",
+  "title": "Skýrsla um gullhúðun EES-gerða",
+  "claim": "Mig langar að nefna það aftur að á síðasta kjörtímabili skilaði þáverandi umhverfisráðherra, Guðlaugur Þór Þórðarson, skýrslu um gullhúðun til Alþingis sem sýndi okkur að í yfir 40% tilvika á tíu ára tímabili á hans málefnasviði var um gullhúðun að ræða.",
+  "speaker": "Diljá Mist Einarsdóttir",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "16.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260916T154850.html",
+  "facts": "Skýrsla umhverfisráðherra fann gullhúðun í 11 stjórnarfrumvörpum sem innleiddu tilskipanir, eða 41% tilvika. Athugunin náði til áranna 2010–2022, þ.e. heldur lengra tímabil en tíu ár.",
+  "sources": [
+   {
+    "title": "Stjórnarráðið: Skýrsla um gullhúðun (2024)",
+    "url": "https://www.stjornarradid.is/library/02-Rit--skyrslur-og-skrar/URN/URN_Skyrsla_um_gullhudun_012024.pdf"
+   },
+   {
+    "title": "Stjórnarráðið: Bæta þarf verklag innleiðingarfrumvarpa",
+    "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2024/01/25/Baeta-tharf-verklag-innleidingarfrumvarpa-vegna-EES-gerda/"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "054b4e86f305",
+  "status": "ok",
+  "title": "Aldursfriðun húsa frá 1923 eða fyrr",
+  "claim": "Samkvæmt lögunum eins og þau eru í dag eru öll hús og mannvirki sem voru byggð árið 1923 eða fyrr friðuð á grundvelli aldurs.",
+  "speaker": "Jóhann Páll Jóhannsson",
+  "party": "Samfylkingin",
+  "date": "16.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260916T160110.html",
+  "facts": "Minjastofnun segir öll hús og mannvirki sem byggð voru árið 1923 eða fyrr friðuð, samkvæmt 29. gr. laga nr. 80/2012.",
+  "sources": [
+   {
+    "title": "Minjastofnun: Friðuð hús og mannvirki",
+    "url": "https://www.minjastofnun.is/is/byggingararfur/fridud-hus-og-mannvirki"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "afbe73523080",
+  "status": "ok",
+  "title": "Ofanflóð 2020 og 2023 og lagaumgjörð",
+  "claim": "Atburðirnir á Flateyri og í Súgandafirði árið 2020, skriðuföllin á Seyðisfirði sama ár og snjóflóðin á Austfjörðum árið 2023 hafa til að mynda sýnt okkur að það er löngu tímabært að styrkja lagaumgjörð ofanflóðavarna enn frekar.",
+  "speaker": "Jóhann Páll Jóhannsson",
+  "party": "Samfylkingin",
+  "date": "16.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260916T160842.html",
+  "facts": "Veðurstofan staðfestir snjóflóðin á Flateyri og í Súgandafirði í janúar 2020, skriðurnar á Seyðisfirði í desember 2020 og snjóflóðin á Austfjörðum í mars 2023. Ályktunin um að styrkja þurfi lögin er mat ræðumanns.",
+  "sources": [
+   {
+    "title": "Veðurstofan: Ársskýrsla 2020",
+    "url": "https://vedur.is/media/vedurstofan-utgafa-2022/VI_arsskyrsla_2020_vef.pdf"
+   },
+   {
+    "title": "Veðurstofan: Snjóflóðaannáll 2022–2023",
+    "url": "https://www.vedur.is/media/ads_in_header/snjoflodaannall2022_2023.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "af7aab111ad1",
+  "status": "ok",
+  "title": "Hlutdeild ofanflóðasjóðs hækki í 99%",
+  "claim": "Lagt er til að hlutdeild ofanflóðasjóðs í kostnaði við undirbúning og framkvæmdir við varnarvirki, uppkaup eigna eða eignarnám, svo og í kostnaði við flutning fasteigna hækki úr allt að 90% í allt að 99%.",
+  "speaker": "Jóhann Páll Jóhannsson",
+  "party": "Samfylkingin",
+  "date": "16.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260916T160842.html",
+  "facts": "Frumvarpið hækkar hlutdeild ofanflóðasjóðs í kostnaði við undirbúning og framkvæmdir við varnarvirki og við kaup, eignarnám eða flutning eigna úr 90% í allt að 99%.",
+  "sources": [
+   {
+    "title": "Samráðsgátt: Frumvarp um varnir gegn snjóflóðum og skriðuföllum",
+    "url": "https://samradapi.island.is/api/Documents/a9d47eca-48df-f011-9bd3-005056bcce7e"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "2994d764b375",
+  "status": "open",
+  "title": "Níu sem bíða svars",
+  "claim": "Níu þeirra eru að bíða eftir að fá svar sem þau munu fá innan skamms þannig að þau sem eftir standa, miðað við þá 4,5 milljarða kr.",
+  "speaker": "Inga Sæland",
+  "party": "Flokkur fólksins",
+  "date": "17.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260917T134417.html",
+  "facts": "Brotið er slitið úr samhengi og ekki kemur fram hverjir bíða svars eða hvað 4,5 milljarðarnir eru.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "2b61de254133",
+  "status": "open",
+  "title": "Örorkulífeyrir til erlendra ríkisborgara 2010–2025",
+  "claim": "Örorku- og endurhæfingarlífeyrir frá Tryggingastofnun til erlendra ríkisborgara hefur farið úr 1,3 milljörðum árið 2010 í 16,6 milljarða árið 2025, þ.e.",
+  "speaker": "Snorri Másson",
+  "party": "Miðflokkurinn",
+  "date": "17.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260917T134547.html",
+  "facts": "Engin opinber heimild sem hægt var að lesa fannst með tölunum 1,3 milljarðar (2010) og 16,6 milljarðar (2025). Þingskjöl og ræður á althingi.is voru lokuð við prófunina.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "d5b6078ac03a",
+  "status": "open",
+  "title": "Árekstur meginlanda og myndun fjallgarðs",
+  "claim": "Það tók ekki nema 75 milljón ár áður en þessi tvö meginlönd rákust saman, keyrðu á og til varð gríðarlega mikill fjallgarður.",
+  "speaker": "Sigmundur Davíð Gunnlaugsson",
+  "party": "Miðflokkurinn",
+  "date": "17.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260917T161423.html",
+  "facts": "Brotið segir ekki hvaða meginlönd eða við hvaða upphafspunkt er miðað og því er ekki hægt að meta töluna um 75 milljón ár.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "8ebf17088f56",
+  "status": "open",
+  "title": "Hlutur Norðvesturkjördæmis í útflutningstekjum",
+  "claim": "Það eru allar líkur á því að Austurland með öllum sínum kostum og gæðum — Norðvesturkjördæmi í heild sinni leggur til um 40% af útflutningstekjum þjóðarinnar, mig minnir það — geti risið enn hærra og miklu hraðar en hingað til, bara ef við á Alþingi leggjum ekki stein í götu þess að hægt verði að nýta þau tækifæri sem blasa við.",
+  "speaker": "Bergþór Ólason",
+  "party": "Miðflokkurinn",
+  "date": "17.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260917T163004.html",
+  "facts": "Engin opinber heimild fannst um hlut Norðvesturkjördæmis (eða Austurlands) í útflutningstekjum. Ræðumaðurinn slær sjálfur þann varnagla að hann minni þetta, og samhengi ræðunnar var ekki lesið.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "26cfd73d4e10",
+  "status": "open",
+  "title": "Olíusvæði og 25% hlutur Noregsmegin",
+  "claim": "Samkvæmt rannsóknum Sagex-olíufélagsins frá 2006 er megnið af þeim svæðum sem líklegast er að geymi olíu- og gaslindir innan íslenskrar lögsögu.“ Svo eigum við 25% Noregsmegin ef þeir hefja vinnslu þar og þau 25% bara fáum við án þess að þurfa að gera nokkuð.",
+  "speaker": "Sigmundur Davíð Gunnlaugsson",
+  "party": "Miðflokkurinn",
+  "date": "17.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260917T164039.html",
+  "facts": "Samkomulagið frá 1981 veitir Íslandi rétt til 25% þátttöku norðan markalínunnar, en eftir að vinnanlegur fundur er lýstur ber hvor aðili sinn hluta þróunarkostnaðar. Rétturinn er því til staðar, en orðin „án þess að þurfa að gera nokkuð“ eru túlkunaratriði; upphaf tilvitnunarinnar um Sagex vantar og varð ekki staðfest.",
+  "sources": [
+   {
+    "title": "Samkomulag Íslands og Noregs um landgrunnið við Jan Mayen (1981)",
+    "url": "https://marineregions.org/documents/ISL-NOR1981CS.PDF"
+   },
+   {
+    "title": "Sagex: skýrsla um Jan Mayen-hrygginn",
+    "url": "https://www.stjornarradid.is/media/atvinnuvegaraduneyti-media/media/Acrobat/SAGEX_Project_G-1_Report.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "4ed25f7ed217",
+  "status": "open",
+  "title": "Hlutfall af raforkuframleiðslu landsins",
+  "claim": "4–5% af orkunotkun, þeirri heildarframleiðslu sem við framleiðum af raforku hér á landi.",
+  "speaker": "Halla Hrund Logadóttir",
+  "party": "Framsókn",
+  "date": "17.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260917T165649.html",
+  "facts": "Brotið segir ekki til um hvaða notkun nemur 4–5% af raforkuframleiðslunni. Án samhengis ræðunnar er ekki hægt að meta það.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "25a6dad182ca",
+  "status": "open",
+  "title": "Systkini á sama eða tveimur leikskólum",
+  "claim": "Í 702 tilfellum voru öll systkinin á sama leikskóla en í 207 tilvikum, nær 25%, voru systkinin á tveimur leikskólum.",
+  "speaker": "Dagbjört Hákonardóttir",
+  "party": "Samfylkingin",
+  "date": "17.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260917T171244.html",
+  "facts": "Tölurnar 702 og 207 fundust ekki í þeim gögnum Reykjavíkurborgar sem voru lesin. Hlutfallið 207 af 909 væri um 23%, sem samræmist „nær 25%“ ef tölurnar eru réttar, en óvíst er við hvaða sveitarfélag og ár er átt.",
+  "sources": [
+   {
+    "title": "Reykjavíkurborg: Svar við fyrirspurn um systkinatillit (október 2025)",
+    "url": "https://fundur.reykjavik.is/sites/default/files/agenda-items/302_12.1%20Svar%20vi%C3%B0%20fyrirspurn%20-%20systkinatillit.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "3329aeed02c4",
+  "status": "ok",
+  "title": "Val barna í stóru leikskólaúthlutuninni 2025",
+  "claim": "Í stóru úthlutuninni 2025 fengu 84% barna fyrsta eða annað val sitt.",
+  "speaker": "Dagbjört Hákonardóttir",
+  "party": "Samfylkingin",
+  "date": "17.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260917T171244.html",
+  "facts": "Samkvæmt Reykjavíkurborg fékk um 71% barna með virka umsókn fyrsta val sitt og um 13% annað val í stóru úthlutuninni 2025, samtals 84%.",
+  "sources": [
+   {
+    "title": "Reykjavíkurborg: Leikskólinn í tölum (samantekt, febrúar 2026)",
+    "url": "https://reykjavik.is/sites/default/files/2026-03/Leiksko%CC%81linn%20i%CC%81%20to%CC%88lum%20-%20Samantekt%20kynnt%20i%CC%81%20sko%CC%81la%20og%20fri%CC%81stundara%CC%81%C3%B0i%20i%CC%81%20febru%CC%81ar%202026.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "df54437b4355",
+  "status": "ok",
+  "title": "Samstaða Íslands með Úkraínu frá 2022",
+  "claim": "Frá því að Rússlandsher réðst inn í Úkraínu árið 2022 hafa Íslendingar, líkt og aðrar Evrópuþjóðir, sýnt samstöðu með úkraínsku þjóðinni.",
+  "speaker": "Grímur Grímsson",
+  "party": "Viðreisn",
+  "date": "21.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260921T152627.html",
+  "facts": "Stjórnarráðið staðfestir að Ísland hafi stutt Úkraínu frá innrás Rússlands í febrúar 2022, m.a. með þátttöku í refsiaðgerðum, varnartengdum stuðningi og mannúðar- og efnahagsaðstoð. Heildarstuðningur er talinn 20,9 milljarðar kr. til 16. nóvember 2026.",
+  "sources": [
+   {
+    "title": "Stjórnarráðið: Stríð í Úkraínu – viðbrögð íslenskra stjórnvalda",
+    "url": "https://www.stjornarradid.is/verkefni/utanrikismal/strid-i-ukrainu-vidbrogd-islenskra-stjornvalda/"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "08322ed6882c",
+  "status": "open",
+  "title": "Skýrsla um bankana og lækkun bankaskatts",
+  "claim": "Samkvæmt skýrslu sem þáverandi menningar- og viðskiptaráðherra lét gera árið 2023 kom skýrt fram að lækkunin skilaði sér alls ekki í betri kjörum til almennings.",
+  "speaker": "Ásthildur Lóa Þórsdóttir",
+  "party": "Flokkur fólksins",
+  "date": "22.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260922T134909.html",
+  "facts": "Skýrslan frá 2023 segir að aukin hagkvæmni og lækkun sérstaka bankaskattsins hafi ekki skilað sér í minni vaxtamun. Hún var ekki lesin öll og staðfestir ekki með vissu að lækkunin hafi „alls ekki“ skilað sér í betri kjörum; þá er gert ráð fyrir að „lækkunin“ eigi við bankaskattinn.",
+  "sources": [
+   {
+    "title": "Starfshópur menningar- og viðskiptaráðherra: Gjaldtaka og arðsemi viðskiptabankanna",
+    "url": "https://fm.mfa.is/library/04-Raduneytin/Menningar--og-vidskiptaraduneytid/Gjaldtaka%20og%20ar%c3%b0semi%20vi%c3%b0skiptabankanna.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "7228aa5af3d2",
+  "status": "open",
+  "title": "Þrep í greiðsluþátttöku ríkisins",
+  "claim": "greiðir ríkið 50%, af kostnaði yfir 75.000 greiðir ríkið 75% og af kostnaði yfir tíu milljónum greiðist 90%.",
+  "speaker": "Árni Helgason",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "22.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260922T135827.html",
+  "facts": "Texti reglugerðar nr. 760/2026 fékkst ekki opnaður, svo þrepin (50%, 75% yfir 75.000 og 90% yfir tíu milljónum) urðu ekki sannreynd. Brotið sýnir heldur ekki hvaða kostnað um ræðir.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "dad40b8bfb6b",
+  "status": "open",
+  "title": "Reglugerð 760/2026 og hlutur sjúklinga",
+  "claim": "760/2026, þar sem kveðið er á um að ríkið stígi inn og reyni að mæta þessum hópi en þó þannig að skilið er eftir tiltekið hlutfall fyrir sjúklinginn sjálfan til að bera.",
+  "speaker": "Árni Helgason",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "22.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260922T135827.html",
+  "facts": "Reglugerð nr. 760/2026 fannst í leit á island.is en síðan fékkst ekki opnuð. Efni hennar varð því ekki staðfest.",
+  "sources": [
+   {
+    "title": "Reglugerð nr. 760/2026 (ekki tókst að opna)",
+    "url": "https://island.is/reglugerdir/nr/0760-2026"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "30d162abcb9f",
+  "status": "open",
+  "title": "Eigin áhætta sjúklinga getur orðið milljónir",
+  "claim": "og í tilfelli aðila sem ekki er lífeyrisþegi getur eigin áhætta orðið allt að 3–4 milljónir ef illa fer.",
+  "speaker": "Árni Helgason",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "22.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260922T135827.html",
+  "facts": "Um er að ræða mat á versta tilviki sem ræðst af reglum reglugerðar sem fékkst ekki opnuð. Engin heimild var lesin sem staðfestir 3–4 milljóna króna eigin hlut.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "4bc6cab4669b",
+  "status": "open",
+  "title": "Hlutur íslenskunáms í aðgerðaáætlun",
+  "claim": "Hér í þessari aðgerðaáætlun fara 63% af áætluðum kostnaði af þessum 4 milljörðum einmitt í þetta, íslenskunám og notkun íslensku.",
+  "speaker": "Ragna Sigurðardóttir",
+  "party": "Samfylkingin",
+  "date": "22.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260922T145928.html",
+  "facts": "Kostnaðarmat framkvæmdaáætlunarinnar um innflytjendur fékkst ekki lesið. Drög tillögunnar í samráðsgátt og nefndarálitið sem voru lesin sýna hvorki 4 milljarða heildarkostnað né 63% skiptingu.",
+  "sources": [
+   {
+    "title": "Samráðsgátt: drög að þingsályktunartillögu",
+    "url": "https://samradapi.island.is/api/Documents/0c0c7454-8606-f111-9bd5-005056bcce7e"
+   },
+   {
+    "title": "Nefndarálit, þskj. 554 (158. þing)",
+    "url": "https://www.althingi.is/altext/pdf/158/s/0554.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "fbcd86ecca7f",
+  "status": "open",
+  "title": "Fjórir milljarðar til aðgerða",
+  "claim": "4 milljarðar renni í þær aðgerðir sem farið var yfir hér á undan af hæstv.",
+  "speaker": "Ragna Sigurðardóttir",
+  "party": "Samfylkingin",
+  "date": "22.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260922T145928.html",
+  "facts": "Brotið er ófullgert og engin lesin heimild sýnir 4 milljarða króna fjárveitingu til aðgerðanna.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "470683036cc9",
+  "status": "open",
+  "title": "Kostnaður tillögu upp á milljarð",
+  "claim": "Í því sambandi finnst manni — af því mér sýnist kannski þessi tillaga öll telja hátt í 1 milljarð, ég hef ekki séð hvort það er samantekt hérna á því en þetta er auðvitað kostnaður upp á hátt í 1 milljarð sem dreifist í ýmis verkefni.",
+  "speaker": "Sigríður Á. Andersen",
+  "party": "Miðflokkurinn",
+  "date": "22.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260922T153331.html",
+  "facts": "Ræðumaðurinn setur fram eigið lauslegt mat og tekur fram að hann hafi ekki séð samantekt. Kostnaðarmat tillögunnar fékkst ekki lesið.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "f91c2dc6c07a",
+  "status": "open",
+  "title": "Dreifing smærri fjárhæða á verkefni",
+  "claim": "Þess vegna eru settar 15 milljónir hingað, 100 milljónir þangað, 30 þangað, og þið fáið hérna 20 til að gera þetta.",
+  "speaker": "Karl Gauti Hjaltason",
+  "party": "Miðflokkurinn",
+  "date": "22.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260922T155842.html",
+  "facts": "Þetta er myndlíking um dreifingu fjármuna fremur en sannreynanleg staðhæfing um tilteknar fjárveitingar.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "a7cd03a92334",
+  "status": "open",
+  "title": "Hlutur rafbíla í útleigu bílaleiga",
+  "claim": "Nú hefur komið í ljós að allir þessir styrkir og árangurinn af þessu hefur verið sá að útleiga á rafmagnsbílum hjá bílaleigum hefur farið úr 1% í rúmlega 2%, 2,5% held ég að það hafi verið.",
+  "speaker": "Sigríður Á. Andersen",
+  "party": "Miðflokkurinn",
+  "date": "24.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260924T134711.html",
+  "facts": "Engin opinber heimild um hlutfall rafbíla í útleigu bílaleiga var lesin og ræðumaðurinn er sjálfur óviss um töluna. Samhengi um hvaða tímabil er átt við vantar.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "bdbb0b21ff12",
+  "status": "open",
+  "title": "EES-ákvörðun um losun samþykkt 2020",
+  "claim": "En það sem ég var kannski að vísa þar til er að hér var árið 2020 samþykkt á Alþingi af þingmönnum hvers einasta flokks í þessum sal, líka af þingmönnum Miðflokksins, staðfesting á ákvörðun sameiginlegu EES-nefndarinnar um breytingu á bókun 31 við EES-samninginn þar sem Ísland var að undirgangast skuldbindingar til að draga mjög hratt úr samfélagslosun.",
+  "speaker": "Jóhann Páll Jóhannsson",
+  "party": "Samfylkingin",
+  "date": "24.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260924T135310.html",
+  "facts": "Alþingi samþykkti árið 2020 ákvörðun EES-nefndarinnar um bókun 31 og loftslagsreglur 2021–2030. Hún er nr. 269/2019 (374. mál, 150. þing). Atkvæðaskráin fannst ekki, svo óstaðfest er að þingmenn allra flokka, þar á meðal Miðflokksins, hafi greitt atkvæði með.",
+  "sources": [
+   {
+    "title": "Þingsályktun, þskj. 1080 (150. þing)",
+    "url": "https://www.althingi.is/altext/150/s/1080.html"
+   },
+   {
+    "title": "Nefndarálit utanríkismálanefndar, þskj. 1055",
+    "url": "https://www.althingi.is/altext/150/s/1055.html"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "6e6a2141e3a6",
+  "status": "open",
+  "title": "Tillaga um 200 milljónir til íslenskukennslu",
+  "claim": "Ég hef áhyggjur af því, sem við í Framsókn lögðum reyndar til í fjárlögum síðasta árs, að bæta 200 milljónum ofan á það sem átti að fara til íslenskukennslu.",
+  "speaker": "Sigurður Ingi Jóhannsson",
+  "party": "Framsókn",
+  "date": "24.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260924T144300.html",
+  "facts": "Breytingartillögur við fjárlög 2026 fengust ekki opnaðar, svo ekki varð staðfest að Framsókn hafi lagt til 200 milljóna króna viðbót til íslenskukennslu.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "35658e5057c6",
+  "status": "open",
+  "title": "Árlegur kostnaður miðstöðvar 186 milljónir",
+  "claim": "Miðstöðin verður styrkt í áföngum og er gert ráð fyrir að árlegur kostnaður verði um 186 milljónir þegar miðstöðin er fullmönnuð.",
+  "speaker": "Alma D. Möller",
+  "party": "Samfylkingin",
+  "date": "24.09.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20260924T154429.html",
+  "facts": "Ræðan er úr umræðu um landsáætlun vegna sjaldgæfra sjúkdóma 2027–2031, en tillagan og kostnaðarmat hennar fengust ekki opnuð. Talan 186 milljónir varð ekki staðfest.",
+  "sources": [
+   {
+    "title": "Þskj. 132: landsáætlun vegna sjaldgæfra sjúkdóma (ekki tókst að opna)",
+    "url": "https://www.althingi.is/altext/158/s/0132.html"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "68ddff6af4e0",
+  "status": "open",
+  "title": "Áform fyrri stjórnar um 7,5 milljarða",
+  "claim": "þingmaður sjálf afgreiddi þegar hún var hér við völd í meiri hluta og ráðherra í ríkisstjórn, stóð til að fá út úr þessum lið gjalda 7,5 milljarða.",
+  "speaker": "Kristrún Frostadóttir",
+  "party": "Samfylkingin",
+  "date": "05.10.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261005T133731.html",
+  "facts": "Ræðan og gögn um áform fyrri ríkisstjórnar fengust ekki lesin, og brotið segir ekki um hvaða gjaldalið er rætt. Talan 7,5 milljarðar varð því ekki staðfest.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "0acc0b21d162",
+  "status": "open",
+  "title": "Fjárhæð lækkuð í 4,5 milljarða",
+  "claim": "Ríkisstjórn sem nú er við völd hefur lækkað það niður í 4,5 milljarða.",
+  "speaker": "Kristrún Frostadóttir",
+  "party": "Samfylkingin",
+  "date": "05.10.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261005T133731.html",
+  "facts": "Brotið segir ekki hvaða gjaldalið er átt við og engin opinber heimild var lesin um lækkun hans í 4,5 milljarða.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "4ff7cd9630c3",
+  "status": "open",
+  "title": "Launahækkun til að mæta boðuðum hækkunum",
+  "claim": "En það er mjög mikilvægt að hafa það í huga að bara þær hækkanir sem boðaðar eru í fjárlagafrumvarpinu þýða að það þyrfti rétt tæplega 4% launahækkun hjá þessu fólki sem ég nefndi í mínu fyrra dæmi til þess að ráða við þessa hækkun.",
+  "speaker": "Þórarinn Ingi Pétursson",
+  "party": "Framsókn",
+  "date": "08.10.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261008T143130.html",
+  "facts": "Um er að ræða útreikning ræðumanns á dæmi sem ekki fylgir brotinu. Forsendurnar vantar til að sannreyna töluna tæplega 4%.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "dc24028a0d97",
+  "status": "open",
+  "title": "Krónutöluhækkanir og vísitalan",
+  "claim": "fjármála- og efnahagsráðherra fram og færði rök fyrir því að það ætti ekki og þyrfti ekki að fara með þetta niður í 2,5% vegna þess að þessar krónutöluhækkanir hefðu ekki áhrif inni í vísitöluna.",
+  "speaker": "Stefán Vagn Stefánsson",
+  "party": "Framsókn",
+  "date": "13.10.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261013T135653.html",
+  "facts": "Stefán Vagn endursegir hér rök fjármála- og efnahagsráðherra, en upphafleg orð ráðherrans voru ekki lesin. Brotið eitt og sér nægir ekki til að meta hvort rétt sé haft eftir.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "737effb8b448",
+  "status": "open",
+  "title": "Aukin framlög til einkarekinna fjölmiðla",
+  "claim": "Og til að svara síðustu spurningunni sem ég man: Já, þá er þetta að bætast við og við erum að láta sennilega 120–130% meira til einkarekinna fjölmiðla á næsta ári heldur en ríkisstjórn hv.",
+  "speaker": "Logi Einarsson",
+  "party": "Samfylkingin",
+  "date": "13.10.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261013T140231.html",
+  "facts": "Ekki fannst opinber heimild sem staðfestir eða hrekur 120–130% aukningu, og viðmiðið er óljóst í brotinu. Ráðherrann hefur fyrirvarann „sennilega“; samkvæmt Kvennablaðinu gerir fjárlagafrumvarp 2027 ráð fyrir 300 m.kr. hækkun, en Stjórnarráðið nefnir enga upphæð.",
+  "sources": [
+   {
+    "title": "Stjórnarráðið: Frumvarp um RÚV afgreitt úr ríkisstjórn",
+    "url": "https://www.stjornarradid.is/frettir/grein/2026-11-10-frumvarp-um-ruv-afgreitt-ur-rikisstjorn/"
+   },
+   {
+    "title": "Kvennablaðið: Ríkisframlagið til RÚV lækkar",
+    "url": "https://kvennabladid.is/frettir/191"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "577873d4fd17",
+  "status": "open",
+  "title": "Tilvitnun um mat á kostnaði",
+  "claim": "Á Íslandi kemur þetta jafnframt fram í fjármálaáætlunum ríkisins, ársskýrslum Skattsins og kostnaðarmati sýslumannsembætta.“ En við erum ekkert að tala um einhverja 14 milljarða kr.",
+  "speaker": "Þorgrímur Sigmundsson",
+  "party": "Miðflokkurinn",
+  "date": "14.10.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261014T151252.html",
+  "facts": "Brotið er hluti af tilvitnun og svari við henni og skilst ekki án samhengis. Óljóst er hvaða 14 milljarða er átt við.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "7d415d460c93",
+  "status": "open",
+  "title": "Fimm milljarða heimild til félags",
+  "claim": "En þetta er ekki fjárheimild í þeim skilningi að það sé verið að fara að setja 5 milljarða inn í félagið.",
+  "speaker": "Eyjólfur Ármannsson",
+  "party": "Flokkur fólksins",
+  "date": "15.10.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261015T135750.html",
+  "facts": "Brotið skilst ekki án samhengis. Ekki kemur fram um hvaða félag eða heimild er að ræða og ræðuna var ekki hægt að lesa til að ganga úr skugga um það.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "665d9345e0d9",
+  "status": "open",
+  "title": "Innflutningur sem fellur undir kolefnisjöfnunargjald",
+  "claim": "Það vekur upp þá spurningu að ef umfangsmiklir tollar á talsvert af vöruflokkum sem eru býsna stórir, ég held að mat í greinargerðinni sé að þetta séu um 60 milljarðar í innflutningi á ári hjá okkur — ef þetta er sett inn og flokkað sem umhverfismál en ekki tollamál þá vekur þetta spurningu um það hvað verður um aðgreiningu þarna.",
+  "speaker": "Árni Helgason",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "20.10.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261020T161624.html",
+  "facts": "Greinargerð frumvarpsins tókst ekki að opna og því er talan ekki staðfest úr opinberri heimild. SVÞ (hagsmunasamtök) meta innflutning í CBAM-vöruflokkum um 60 ma.kr. árið 2025, sem kemur heim við töluna en er ekki opinber heimild.",
+  "sources": [
+   {
+    "title": "SVÞ: CBAM getur aukið kostnað íslenskra fyrirtækja",
+    "url": "https://svth.is/cbam-kostnadur-islenskra-fyrirtaekja/"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "db6fae6d51c6",
+  "status": "open",
+  "title": "Heildarfjárhæð til loftslagsmála",
+  "claim": "ráðherra umhverfis-, orku- og loftslagsráðherra um heildarfjárhæð sem hefur farið í loftslagsmál undanfarin ár — ef ég fer rétt með þá held ég að það hafi verið komnir einhverjir 144 milljarðar og töluvert meira sem var gert ráð fyrir að væri fram undan, mælt í milljarðatugum.",
+  "speaker": "Árni Helgason",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "20.10.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261020T161624.html",
+  "facts": "Svar ráðherra tókst ekki að opna og því er talan 144 milljarðar ekki staðfest úr opinberri heimild. Aðsend grein á Vísi segir 144 ma.kr. hafa farið til loftslagsmála 2017–2024 samkvæmt svari ráðherra, en önnur grein þar nefnir 86,4 ma.kr. fyrir sama tímabil.",
+  "sources": [
+   {
+    "title": "Vísir (aðsend grein): Yfir 250 milljarðar út í loftið",
+    "url": "https://www.visir.is/g/20262833097d/yfir-250-milljardar-ut-i-loftid"
+   },
+   {
+    "title": "Vísir (aðsend grein): Ekki nóg að telja milljarðana",
+    "url": "https://www.visir.is/g/20262909198d/ekki-nog-ad-telja-milljardana-arangur-verdur-ad-maelast"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "4fafc3ff106e",
+  "status": "open",
+  "title": "Hlutdeild Evrópu í heimsviðskiptum",
+  "claim": "Þetta verður þá bundið að einhverju leyti meira og minna við Evrópu sem er nú ekki — mig minnir að það séu eitthvað í kringum 17% af heildarviðskiptum í heiminum sem fara fram á þessu svæði, kannski leiðréttir mig einhver með það en þá er alla vega ljóst að við verðum einfaldlega undir í þeirri baráttu þjóðanna ef við náum ekki að fá þjóðir almennt til að flykkja sér á bak við þetta.",
+  "speaker": "Ólafur Adolfsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "20.10.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261020T163042.html",
+  "facts": "Þingmaðurinn setur töluna fram eftir minni og ekki er ljóst við hvaða svæði eða mælikvarða er átt. Hlutdeildin ræðst mjög af því hvort innbyrðis viðskipti svæðisins eru talin með.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "f8e4768ae1e8",
+  "status": "open",
+  "title": "Viðhorf Íslendinga til mikilvægis máls",
+  "claim": "En 80–90% Íslendinga átta sig á því að þetta er mikilvægt.",
+  "speaker": "Dagur B. Eggertsson",
+  "party": "Samfylkingin",
+  "date": "20.10.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261020T164026.html",
+  "facts": "Ekki kemur fram í brotinu hvað 80–90% eiga að telja mikilvægt né á hvaða könnun er byggt. Fullyrðingin er almennt mat sem ekki var hægt að bera saman við tiltekna könnun.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "77025cd0efc7",
+  "status": "ok",
+  "title": "Starfstími embættis sérstaks saksóknara",
+  "claim": "Það hóf störf í febrúar 2009 og starfaði út árið 2015.",
+  "speaker": "Guðrún Hafsteinsdóttir",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "21.10.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261021T141049.html",
+  "facts": "Embætti sérstaks saksóknara tók formlega til starfa 1. febrúar 2009 og var lagt niður í lok árs 2015. Héraðssaksóknari tók við ólokum verkefnum þess 1. janúar 2016.",
+  "sources": [
+   {
+    "title": "Ríkisendurskoðun: Sérstakur saksóknari, skýrsla til Alþingis (nóvember 2016)",
+    "url": "https://www.rikisendurskodun.is/reskjol/files/Skyrslur/2016-Serstakur-saksoknari.pdf"
+   },
+   {
+    "title": "Alþingi, þingskjal 1531 á 145. löggjafarþingi",
+    "url": "https://www.althingi.is/altext/pdf/145/s/1531.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "4763e08a471c",
+  "status": "ok",
+  "title": "Málafjöldi sérstaks saksóknara",
+  "claim": "Ríkisendurskoðun greindi frá því árið 2016 að sérstakur saksóknari hefði tekið við 806 málum á starfstíma sínum.",
+  "speaker": "Guðrún Hafsteinsdóttir",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "21.10.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261021T141049.html",
+  "facts": "Skýrsla Ríkisendurskoðunar frá nóvember 2016 segir embætti sérstaks saksóknara hafa tekið við 806 málum á starfstíma sínum. Af þeim afgreiddi embættið 672 mál en 134 fluttust til héraðssaksóknara.",
+  "sources": [
+   {
+    "title": "Ríkisendurskoðun: Sérstakur saksóknari, skýrsla til Alþingis (nóvember 2016)",
+    "url": "https://www.rikisendurskodun.is/reskjol/files/Skyrslur/2016-Serstakur-saksoknari.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "29c9d727219d",
+  "status": "open",
+  "title": "Fyrri umræða þingmanns í október 2025",
+  "claim": "október í fyrra, árið 2025, tók ég mál þessu tengt upp hér á hv.",
+  "speaker": "Rósa Guðbjartsdóttir",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "21.10.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261021T144426.html",
+  "facts": "Brotið skilst ekki án samhengis. Ekki kemur fram hvaða mál þingmaðurinn tók upp og því var ekki hægt að sannreyna það.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "9bc7d5d6f6bc",
+  "status": "open",
+  "title": "Tekjur sunnlenskra sveitarfélaga af ferðaþjónustu",
+  "claim": "fjármálaráðherra að útskýra fyrir okkur hérna í þingheimi hvernig 5 milljarðar, sem er sama upphæð og öll sveitarfélögin á starfssvæði SASS frá Hornafirði, Vestmannaeyjum og öllu Suðurlandi fá í tekjur af ferðaþjónustunni, hvernig 5 milljarðar sem eru teknir út úr einu sveitarfélagi á einum stað hafa annars vegar engin áhrif og eru hins vegar lykilatriði til þess að dreifa ferðamönnum um landið.",
+  "speaker": "Sigurður Ingi Jóhannsson",
+  "party": "Framsókn",
+  "date": "02.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T140618.html",
+  "facts": "Engin opinber heimild var lesin; Markaðsstofa Suðurlands áætlar beinar skatttekjur sveitarfélaga á Suðurlandi af ferðaþjónustu rúma 5 ma.kr. árið 2024. Talan kemur heim við fullyrðinguna, en samanburðurinn við fjárhæðina sem tekin er úr einu sveitarfélagi og áhrif hennar er að hluta túlkun.",
+  "sources": [
+   {
+    "title": "Markaðsstofa Suðurlands: Hvers virði er ferðaþjónusta í mínu sveitarfélagi?",
+    "url": "https://www.south.is/is/frettir/hvers-virdi-er-ferdathjonusta-i-minu-sveitarfelagi"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "f8cced060383",
+  "status": "open",
+  "title": "Hlutfall af raforkuframleiðslu landsins",
+  "claim": "Það eru um 10% af núverandi raforkuframleiðslu í landinu og þetta skiptir gríðarlegu máli.",
+  "speaker": "Jóhann Páll Jóhannsson",
+  "party": "Samfylkingin",
+  "date": "02.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T160521.html",
+  "facts": "Ekki kemur fram í brotinu hvaða orkumagn er sagt vera um 10% af raforkuframleiðslunni og ræðuna tókst ekki að lesa. Sé átt við 2 TWst sem rammaáætlanir bættu í nýtingarflokk, þá hefur ráðherrann sagt í frétt Stjórnarráðsins að það jafngildi 10% af framleiðslunni.",
+  "sources": [
+   {
+    "title": "Stjórnarráðið: Varanleg vöktun á raforkuöryggi kynnt á Orkudeginum",
+    "url": "https://www.stjornarradid.is/frettir/grein/2026-12-02-varanleg-voktun-a-raforkuoryggi-kynnt-a-orkudeginum/"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "009b39845229",
+  "status": "open",
+  "title": "Breytingar á lögum um umhverfismat",
+  "claim": "Svo eru líka fram undan breytingar, mjög mikilvægar breytingar, á lögum um umhverfismat en það hafa verið gerðar litlar breytingar á þeim lögum og hefur í rauninni ekki mikið gerst í þeim lagabálki síðan árið 2021.",
+  "speaker": "Jóhann Páll Jóhannsson",
+  "party": "Samfylkingin",
+  "date": "02.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T160521.html",
+  "facts": "Mat á því hvort breytingar á lögunum frá 2021 hafi verið „litlar“ er huglægt. Ekki var farið yfir breytingasögu laganna og fullyrðingin um væntanlegar breytingar er fyrirætlun.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "0f2e66096590",
+  "status": "open",
+  "title": "Efnahagsleg staða Íslands 1906 og nú",
+  "claim": "Árið 1906 var Ísland eitt fátækasta ríki Evrópu og við erum núna eitt ríkasta land heims, í 6.",
+  "speaker": "Eyjólfur Ármannsson",
+  "party": "Flokkur fólksins",
+  "date": "02.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261102T172344.html",
+  "facts": "Brotið er ófullgert og ekki kemur fram á hvaða mælikvarða Ísland er í 6. sæti. Staða landsins árið 1906 og röðun nú ráðast af vali á mælikvarða og gögnum.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "8891ed841ae5",
+  "status": "open",
+  "title": "Áætlaður kostnaður samkvæmt þingsályktunartillögu",
+  "claim": "Þetta er talið í þessari þingsályktunartillögu til kostnaðar sem muni geta numið um 150 milljónum.",
+  "speaker": "Sigríður Á. Andersen",
+  "party": "Miðflokkurinn",
+  "date": "03.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261103T150057.html",
+  "facts": "Þingskjalið (159. mál) tókst ekki að opna og því er talan um 150 milljónir ekki staðfest. Ræðan var flutt í umræðu um ákvörðun nr. 283/2026 um breytingu á XX. viðauka EES-samningsins.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "97b04ee42c92",
+  "status": "open",
+  "title": "Áætlaðar lágmarkstekjur samkvæmt greinargerð",
+  "claim": "Höfundar þessarar greinargerðar eru svona svolítið efins um að fullyrða nokkuð um kostnaðinn en þeir telja að það sé alveg óhætt að fullyrða að tekjurnar verði að lágmarki 350 milljónir.",
+  "speaker": "Sigríður Á. Andersen",
+  "party": "Miðflokkurinn",
+  "date": "03.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261103T150057.html",
+  "facts": "Greinargerðina tókst ekki að opna og því er lágmarkstalan 350 milljónir ekki staðfest. Ræðan var flutt í umræðu um ákvörðun nr. 283/2026 um breytingu á XX. viðauka EES-samningsins.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "eafa939f333a",
+  "status": "open",
+  "title": "Ummæli um vændiskaup sem Stígamót söfnuðu",
+  "claim": "Stígamót söfnuðu árið 2024 ummælum karla á netinu um vændiskaup og ein þeirra hljóðar svo, með leyfi forseta: Veit einhver um ungar stelpur sem eru að selja sig eða vilja leika fyrir dóp?",
+  "speaker": "Sandra Sigurðardóttir",
+  "party": "Viðreisn",
+  "date": "03.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261103T162318.html",
+  "facts": "Ekki fannst heimild sem staðfestir að ummælin séu úr söfnun Stígamóta árið 2024. Leit skilaði engu efni frá Stígamótum eða opinberum aðilum með tilvitnuninni.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "538ed2d6a89b",
+  "status": "open",
+  "title": "Fjárhæð miðað við launaþróun",
+  "claim": "en hefðu hins vegar átt að fylgja launaþróun og hefðu þá verið 6,7 milljónir, tvöfalt hærri.",
+  "speaker": "Guðmundur Ingi Kristinsson",
+  "party": "utan þingflokka",
+  "date": "04.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T133405.html",
+  "facts": "Brotið skilst ekki án samhengis. Ekki kemur fram hvaða fjárhæð hefði átt að vera 6,7 milljónir ef hún hefði fylgt launaþróun.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "7020a1673cb8",
+  "status": "open",
+  "title": "Möguleg aukning ríkisútgjalda vegna máls",
+  "claim": "Ég hygg að það séu hátt í 12 milljarðar undir í þessu máli sem myndi leiða til aukinna ríkisútgjalda sem því nemur.",
+  "speaker": "Sigríður Á. Andersen",
+  "party": "Miðflokkurinn",
+  "date": "04.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T135210.html",
+  "facts": "Þingmaðurinn setur töluna fram með fyrirvara og ekki kemur fram um hvaða mál er að ræða. Ekki fannst heimild sem hægt var að tengja við fullyrðinguna.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "6ba6711dcab3",
+  "status": "open",
+  "title": "Fyrri umræða um mál á Alþingi",
+  "claim": "þannig, frú forseti, árið 2010 og 2011, í eina skipti sem þetta mál hefur komið fyrir Alþingi og verið rætt hér að einhverju leyti fyrir 15 árum, að þá voru það einmitt þingkonur núverandi stjórnarflokka sem tóku þátt í umræðunni.",
+  "speaker": "Karl Gauti Hjaltason",
+  "party": "Miðflokkurinn",
+  "date": "04.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261104T151748.html",
+  "facts": "Ekki kemur fram í brotinu um hvaða mál er rætt. Því var ekki hægt að sannreyna umræðuna 2010 og 2011 eða hverjar tóku þátt í henni.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "1376804d19d8",
+  "status": "open",
+  "title": "Gildistaka sérstakrar kæruheimildar",
+  "claim": "Þessi sérstaka kæruheimild á raunar ekki að taka gildi fyrr en árið 2029.",
+  "speaker": "Guðrún Hafsteinsdóttir",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "05.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261105T160643.html",
+  "facts": "Frumvarpið tókst ekki að opna og því er gildistökuárið 2029 ekki staðfest. Ræðan var flutt í umræðu um frumvarp um stafræna heilsu.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "a2daef3a39b7",
+  "status": "open",
+  "title": "Misskilningur um 20 milljarða útboð",
+  "claim": "Varðandi útboðið sem hér var minnst á — já, það er mikilvægt að leiðrétta misskilning sem um er að ræða, 20 milljarða kr.",
+  "speaker": "Eyjólfur Ármannsson",
+  "party": "Flokkur fólksins",
+  "date": "09.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T140638.html",
+  "facts": "Brotið er ófullgert og skilst ekki án samhengis. Ekki kemur fram um hvaða útboð er rætt eða hver leiðréttingin er.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "503ecd286000",
+  "status": "ok",
+  "title": "Samráð og greining vegna almannavarnafrumvarps",
+  "claim": "Frumvarpið byggir á töluvert miklu samráði og greiningarvinnu sem hófst árið 2023 þannig að aðdragandi þessarar lagasmíðar er töluverður.",
+  "speaker": "Þorbjörg Sigríður Gunnlaugsdóttir",
+  "party": "Viðreisn",
+  "date": "09.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T153139.html",
+  "facts": "Greinargerð almannavarnafrumvarpsins segir ráðuneytið hafa staðið fyrir víðtæku samráði og greiningarvinnu frá september 2023. Drög voru birt í samráðsgátt 8. júlí 2025 og 79 umsagnir bárust.",
+  "sources": [
+   {
+    "title": "Þingskjal 332, 158. þing: frumvarp til laga um almannavarnir",
+    "url": "https://www.althingi.is/altext/pdf/158/s/0332.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "19c85c04f0d9",
+  "status": "open",
+  "title": "Hve lengi hættuástand hefur gilt á tíu árum",
+  "claim": "Mér finnst þetta skipta verulegu máli því að hér erum við að færa stjórnvöldum valdheimildir sem þau hafa getað beitt þriðjungi tímans, 30%, undanfarin tíu ár.",
+  "speaker": "Sigurður Örn Hilmarsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "09.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T161852.html",
+  "facts": "Engin opinber heimild fannst um að valdheimildirnar hefðu getað átt við um 30% tímans síðustu tíu ár. Þeir hlutar greinargerðar frumvarpsins sem voru lesnir gefa ekki upp fjölda daga á hættu- eða neyðarstigi.",
+  "sources": [
+   {
+    "title": "Þingskjal 332, 158. þing: frumvarp til laga um almannavarnir",
+    "url": "https://www.althingi.is/altext/pdf/158/s/0332.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "62614c34ee0a",
+  "status": "ok",
+  "title": "Skilyrði um brýna nauðsyn lögfest 2022",
+  "claim": "Nú síðast árið 2022 mælti Alþingi fyrir um það með lögum að þetta kæmi eingöngu til greina ef brýn nauðsyn krefði og önnur vægari úrræði dygðu ekki til.",
+  "speaker": "Sigurður Örn Hilmarsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "09.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T161852.html",
+  "facts": "Með 11. gr. laga nr. 39/2022 bættist við 19. gr. almannavarnalaga að heimildinni skuli ekki beitt nema brýna nauðsyn beri til og önnur vægari úrræði dugi ekki. Ákvæðið snýr að almennri borgaralegri skyldu til starfa á hættustundu.",
+  "sources": [
+   {
+    "title": "Lög um almannavarnir nr. 82/2008 (lagasafn 157c)",
+    "url": "https://www.althingi.is/lagasafn/pdf/157c/2008082.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "fd6a071d97e7",
+  "status": "open",
+  "title": "Um 1.300 daga hættuástand á tíu árum",
+  "claim": "Sigurður Örn Hilmarsson kom inn á áðan, að á undanförnum tíu árum hefði íslenskt samfélag verið í einhvers konar hættuástandi í 1.300 daga eða 35% af tímanum sem er náttúrlega alveg ótrúlega mögnuð tala.",
+  "speaker": "Njáll Trausti Friðbertsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "09.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T172208.html",
+  "facts": "Þingmaðurinn hefur töluna eftir öðrum ræðumanni og engin opinber samantekt fannst um fjölda daga með almannavarnastig síðustu tíu ár. Til samanburðar eru 1.300 dagar um 36% af tíu árum, en það staðfestir ekki dagafjöldann.",
+  "sources": [
+   {
+    "title": "Þingskjal 332, 158. þing: frumvarp til laga um almannavarnir",
+    "url": "https://www.althingi.is/altext/pdf/158/s/0332.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "1aadd356853d",
+  "status": "open",
+  "title": "Hvenær eftirlitsskylda var lögfest",
+  "claim": "Þessi eftirlitsskylda kom inn í lögin árið 2023, minnir mig, í kjölfar umræðna hér í þingsal.",
+  "speaker": "Sigurður Örn Hilmarsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "09.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261109T185014.html",
+  "facts": "Ekki liggur fyrir án samhengis hvaða eftirlitsskyldu eða lög er átt við, og ræðumaðurinn setur fyrirvara um ártalið (\"minnir mig\"). Ekki var hægt að sannreyna fullyrðinguna.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "6edb58bae124",
+  "status": "open",
+  "title": "Framkvæmdakostnaður miðað við áætlun",
+  "claim": "Framkvæmdakostnaður minnir mig að hafi verið á þeim tíma um milljarður en annars hafði hann verið áætlaður 3–4 milljarðar.",
+  "speaker": "Njáll Trausti Friðbertsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "10.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T185843.html",
+  "facts": "Brotið nefnir ekki um hvaða framkvæmd er að ræða og ræðumaðurinn talar eftir minni. Án samhengis er ekki hægt að sannreyna tölurnar.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "881f6390e430",
+  "status": "open",
+  "title": "Hlutur Hvítársvæðisins miðað við aðra landshluta",
+  "claim": "Þá var hlutfall Hvítár-Hvítársvæðisins 84–85% og restin af landinu var um 15%.",
+  "speaker": "Njáll Trausti Friðbertsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "10.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261110T215349.html",
+  "facts": "Brotið segir ekki hvað hlutfallið mælir eða hvaða tímabil er átt við. Án samhengis er ekki hægt að sannreyna það.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "2b62e72b8fcc",
+  "status": "open",
+  "title": "Frumvarp sagt varða um 12 milljarða",
+  "claim": "Þetta eru háar fjárhæðir sem hér um ræðir, 12 milljarðar sirka.",
+  "speaker": "Sigríður Á. Andersen",
+  "party": "Miðflokkurinn",
+  "date": "16.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T171405.html",
+  "facts": "Ekki tókst að staðfesta um hvaða frumvarp er rætt, því ræðan var ekki lesin. Upphæðin var því ekki borin saman við þingskjal.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "2d2597bed489",
+  "status": "open",
+  "title": "Frumvarp sagt varða hátt í 12 milljarða",
+  "claim": "Þetta finnst ekki hérna en í öllu falli liggur fyrir í þessu að frumvarpið varðar hátt í 12 milljarða.",
+  "speaker": "Sigríður Á. Andersen",
+  "party": "Miðflokkurinn",
+  "date": "16.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261116T171405.html",
+  "facts": "Ekki tókst að staðfesta um hvaða frumvarp er rætt, því ræðan var ekki lesin. Upphæðin var því ekki borin saman við þingskjal.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "835ffeb8db22",
+  "status": "open",
+  "title": "Lagabreyting 2016 og verðlagsþróun",
+  "claim": "Þeim var síðast breytt með lögum árið 2016 og hafa ekki fylgt verðlagsþróun.",
+  "speaker": "Ólafur Adolfsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "20.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261120T142901.html",
+  "facts": "Brotið nefnir ekki hvaða fjárhæðir eða lög er átt við. Án samhengis er ekki hægt að sannreyna fullyrðinguna.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "d6810694dddc",
+  "status": "open",
+  "title": "Skattheimta og framlög úr sjóðum",
+  "claim": "Það er ekki aðeins að ekkert af þessari auknu skattheimtu, ekki 1%, ekki 0,1%, skili sér í það sem sagt er í frumvarpinu að það eigi að skila sér í, heldur eru í ofanálag teknar yfir 100 milljónir frá þeim sjóðum sem hafa verið að fjármagna þetta og hafa að fullu verið fjármagnaðir af skattgreiðslum á ferðaþjónustu fram til þessa og gott betur.",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "20.11.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261120T143759.html",
+  "facts": "Ekki liggur fyrir án samhengis um hvaða frumvarp og sjóði er rætt, og ummælin fela jafnframt í sér pólitíska túlkun. Tölurnar voru ekki sannreyndar.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "a2b4f3277ac6",
+  "status": "open",
+  "title": "Tala sem sögð er nálgast 400 milljarða",
+  "claim": "Staðreyndin er sú að talan sem ég spurði um hallar í 400 milljarða, 400.000 milljónir, þannig að allt þetta kvak um stórkostlegan árangur og aga er ekki að birtast í rauntölunum.",
+  "speaker": "Bergþór Ólason",
+  "party": "Miðflokkurinn",
+  "date": "10.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261210T134546.html",
+  "facts": "Brotið segir ekki hvaða tala eða tímabil er átt við, og seinni hlutinn er pólitískt mat. Án samhengis er ekki hægt að sannreyna töluna.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "68c5b326e426",
+  "status": "open",
+  "title": "Fjárveiting til skóla 2025 og 2027",
+  "claim": "Útgjöld skólans voru um 380 milljónir árið 2025 en í fjárlagafrumvarpi 2027 er gert ráð fyrir að hann fái um 309 millj.",
+  "speaker": "Halla Hrund Logadóttir",
+  "party": "Framsókn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T103305.html",
+  "facts": "Ekki kemur fram í brotinu um hvaða skóla er rætt og ekki fannst heimild með tölunum 380 og 309 milljónir. Fylgirit með sundurliðun á einstaka skóla var ekki skoðað.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "ace7ea98483f",
+  "status": "ok",
+  "title": "Rammi framhaldsskólastigsins lækkar um 4 milljarða",
+  "claim": "Samkvæmt fjárhagsáætlun 2027–2031 lækkar útgjaldarammi framhaldsskólastigsins um 4 milljarða kr.",
+  "speaker": "Halla Hrund Logadóttir",
+  "party": "Framsókn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T103305.html",
+  "facts": "Fjármálaáætlun 2027–2031 gerir ráð fyrir að útgjaldarammi framhaldsskólastigsins lækki um 4 ma.kr. á tímabili áætlunarinnar. Sami kafli boðar einnig 1,7 ma.kr. viðbótarframlag til framhaldsskóla árið 2027.",
+  "sources": [
+   {
+    "title": "Fjármálaáætlun 2027–2031, kafli 20 Framhaldsskólastig",
+    "url": "https://www.stjornarradid.is/verkefni/opinber-fjarmal/fjarmalaaaetlun/fjarmalaaaetlun-2027-2031/stefnumotun-malefnasvida/kafli/20"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "623844af3307",
+  "status": "ok",
+  "title": "Aðhaldskrafa á framhaldsskólastigið 2027",
+  "claim": "Á sama tíma er gert ráð fyrir því í fjárlagafrumvarpi fyrir árið 2027 að skólar eigi að mæta 1,2 milljarða kr.",
+  "speaker": "Halla Hrund Logadóttir",
+  "party": "Framsókn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T103305.html",
+  "facts": "Fjárlagafrumvarpið 2027 lækkar fjárheimild framhaldsskóla um 1.178,6 m.kr. vegna aðhaldskröfu og fækkunar starfsfólks. Að meðtöldum tónlistarfræðslu og jöfnun námskostnaðar er aðhald málefnasviðsins um 1.259 m.kr.; á móti koma aukin framlög.",
+  "sources": [
+   {
+    "title": "Frumvarp til fjárlaga fyrir árið 2027 (Stjórnarráðið)",
+    "url": "https://www.stjornarradid.is/library/?itemid=6d41488b-6385-438f-8ae7-0eedddffe8fe"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "f2347eed86ef",
+  "status": "ok",
+  "title": "Þrjár tölur um atvinnuleysi í nefndaráliti",
+  "claim": "Í sama nefndaráliti eru nefndar þrjár tölur um atvinnuleysi: Frumvarpið byggir á 5,2% atvinnuleysi, nýjasta spá Seðlabankans er 5,6% en þegar kemur að sjálfri fjárveitingunni til atvinnuleysisbóta er miðað við 4,9%.",
+  "speaker": "Nanna Margrét Gunnlaugsdóttir",
+  "party": "Miðflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T103535.html",
+  "facts": "Nefndarálit 1. minni hluta fjárlaganefndar nefnir 5,2% (ágústspá Seðlabankans), 5,6% (nóvemberspá) og 4,9% sem fjárveiting atvinnuleysisbóta er sögð miðast við. Álit 2. minni hluta sýnir hins vegar 5,0% sem forsendu frumvarpsins (maíspá).",
+  "sources": [
+   {
+    "title": "Þingskjal 592: nefndarálit 1. minni hluta fjárlaganefndar um fjárlög 2027",
+    "url": "https://www.althingi.is/altext/pdf/158/s/0592.pdf"
+   },
+   {
+    "title": "Þingskjal 594: nefndarálit 2. minni hluta fjárlaganefndar um fjárlög 2027",
+    "url": "https://www.althingi.is/altext/pdf/158/s/0594.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "4612d06f369c",
+  "status": "open",
+  "title": "Lækkun útgjalda um 3 eða 200 milljarða",
+  "claim": "Í nefndaráliti um fjárlög næsta árs lækka útgjöld annars vegar um 3 milljarða og hins vegar um 200 milljarða, bara svona eftir hentugleika, eftir því um hvað er verið að tala.",
+  "speaker": "Nanna Margrét Gunnlaugsdóttir",
+  "party": "Miðflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T103535.html",
+  "facts": "Ummælin eru gagnrýni á framsetningu og ekki liggur fyrir við hvaða kafla nefndarálits er átt. Í þeim minnihlutaálitum sem voru skoðuð fannst hvorki 3 né 200 milljarða útgjaldalækkun.",
+  "sources": [
+   {
+    "title": "Þingskjal 592: nefndarálit 1. minni hluta fjárlaganefndar um fjárlög 2027",
+    "url": "https://www.althingi.is/altext/pdf/158/s/0592.pdf"
+   },
+   {
+    "title": "Þingskjal 594: nefndarálit 2. minni hluta fjárlaganefndar um fjárlög 2027",
+    "url": "https://www.althingi.is/altext/pdf/158/s/0594.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "a4890104870d",
+  "status": "open",
+  "title": "4,5 milljarða stofnframlög færð úr 2027",
+  "claim": "út úr áætlunum næsta árs útgjöldum til húsnæðismála upp á 4,5 milljarða og kallar það aðhald.",
+  "speaker": "Nanna Margrét Gunnlaugsdóttir",
+  "party": "Miðflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T103535.html",
+  "facts": "Nefndarálit staðfesta að stofnframlög lækki um 4,5 ma.kr. árið 2027 og sama fjárhæð sé færð til ársins 2026. Ekki fannst opinber heimild um að stjórnvöld kalli þessa tilfærslu sjálfa aðhald.",
+  "sources": [
+   {
+    "title": "Þingskjal 592: nefndarálit 1. minni hluta fjárlaganefndar um fjárlög 2027",
+    "url": "https://www.althingi.is/altext/pdf/158/s/0592.pdf"
+   },
+   {
+    "title": "Þingskjal 594: nefndarálit 2. minni hluta fjárlaganefndar um fjárlög 2027",
+    "url": "https://www.althingi.is/altext/pdf/158/s/0594.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "593f103b0e78",
+  "status": "open",
+  "title": "Tilfærsla 4,5 milljarða í fjárauka",
+  "claim": "En ef maður er ekki tilbúinn að fara raunverulega í aðhald þá setur maður sömu 4,5 milljarða til húsnæðismála inn í fjáraukann í ár því þetta ár er orðið algerlega fordæmalaust þegar kemur að útgjaldaaukningu milli ára svo það sér kannski ekki á svörtu með þetta ár.",
+  "speaker": "Nanna Margrét Gunnlaugsdóttir",
+  "party": "Miðflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T103535.html",
+  "facts": "Ummælin eru að mestu pólitískt mat, þótt nefndarálit staðfesti að 4,5 ma.kr. stofnframlög séu færð til ársins 2026. Fullyrðingin um fordæmalausa útgjaldaaukningu milli ára var ekki sannreynd.",
+  "sources": [
+   {
+    "title": "Þingskjal 592: nefndarálit 1. minni hluta fjárlaganefndar um fjárlög 2027",
+    "url": "https://www.althingi.is/altext/pdf/158/s/0592.pdf"
+   },
+   {
+    "title": "Þingskjal 594: nefndarálit 2. minni hluta fjárlaganefndar um fjárlög 2027",
+    "url": "https://www.althingi.is/altext/pdf/158/s/0594.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "4810d1a8e217",
+  "status": "open",
+  "title": "Áhrif 1 prósentustigs vaxtalækkunar á heimili",
+  "claim": "Heimili sem skuldar 50 milljónir sparar hálfa milljón á ári ef vextir lækka um 1 prósentustig, rúmlega 40.000 kr.",
+  "speaker": "Pawel Bartoszek",
+  "party": "Viðreisn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T104040.html",
+  "facts": "Reikningurinn stenst sem einfalt dæmi: 1% af 50 m.kr. er 500.000 kr. á ári eða um 41.700 kr. á mánuði. Þetta er reiknidæmi sem gerir ráð fyrir að vaxtalækkunin nái til allrar skuldarinnar og engin opinber heimild var notuð til staðfestingar.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "b12609032601",
+  "status": "ok",
+  "title": "Stæðiskort og gjaldfrelsi í umferðarlögum",
+  "claim": "Árið 2019 samþykkti Alþingi ný umferðarlög þar sem skýrt var kveðið á um að hreyfihömluðu fólki með stæðiskort væri ekki skylt að greiða fyrir bílastæði.",
+  "speaker": "Þóra Gunnlaug Briem",
+  "party": "Flokkur fólksins",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T104421.html",
+  "facts": "Ákvæði umferðarlaga nr. 77/2019 heimilar handhafa stæðiskorts að leggja í gjaldskylt bifreiðastæði án sérstakrar greiðslu. Deilt hefur verið um hvort það nái til bílastæðahúsa og einkarekinna stæða.",
+  "sources": [
+   {
+    "title": "Erindi til Alþingis um 87. gr. umferðarlaga (154. þing)",
+    "url": "https://www.althingi.is/altext/erindi/154/154-2152.pdf"
+   },
+   {
+    "title": "Reykjavíkurborg: svar við fyrirspurn um stæðiskort",
+    "url": "https://fundur.reykjavik.is/sites/default/files/agenda-items/svar_vid_fyrirspurn_7.pdf"
+   },
+   {
+    "title": "Reykjavíkurborg: fallið frá gjaldtöku í bílastæðahúsum",
+    "url": "https://reykjavik.is/frettir/2023/fallid-fra-gjaldtoku-af-handhofum-staediskorta-i-bilastaedahusum-reykjavikurborgar"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "19eb0ae12968",
+  "status": "open",
+  "title": "Hlutfall meðal einstæðra foreldra",
+  "claim": "Ef við skoðum einstaka hópa eins og einstæða foreldra er hlutfallið enn hærra, 40%.",
+  "speaker": "Dagur B. Eggertsson",
+  "party": "Samfylkingin",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T104633.html",
+  "facts": "Brotið segir ekki hvaða hlutfall er 40% og ekki var hægt að sannreyna það án samhengis. Lífskjararannsókn Hagstofunnar, eins og ráðuneytið greinir frá henni, sýnir t.d. að 57% einstæðra foreldra eigi erfitt með að ná endum saman, en það kann að vera annar mælikvarði.",
+  "sources": [
+   {
+    "title": "Stjórnarráðið 27. nóvember 2026: lífskjararannsókn Hagstofunnar",
+    "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2026-11-27"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "5d0806ba1338",
+  "status": "open",
+  "title": "Hlutfall launafólks sem telur leikskólagjöld íþyngjandi",
+  "claim": "Ein athyglisverðasta og alvarlegasta breytingin sem sást í þessum tölum er að á liðnum árum hefur um 5% af launafólki gefið það upp að leikskólagjöld séu íþyngjandi og raunar aðeins lægra hlutfall en það.",
+  "speaker": "Dagur B. Eggertsson",
+  "party": "Samfylkingin",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T104633.html",
+  "facts": "Engin opinber heimild eða könnun fannst sem staðfestir að um eða innan við 5% launafólks telji leikskólagjöld íþyngjandi. Það sem var lesið (umfjöllun ASÍ um skýrslu Vörðu) notar annan mælikvarða.",
+  "sources": [
+   {
+    "title": "ASÍ: Fjórir af hverjum tíu foreldrum eiga erfitt með að ná endum saman",
+    "url": "https://asi.is/fjorir-af-hverjum-tiu-foreldrum-eiga-erfitt-med-ad-na-endum-saman/"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "7900324ab33c",
+  "status": "open",
+  "title": "Dvalartími leikskólabarna í takt við þarfir",
+  "claim": "Þetta hlutfall, þegar spurt er um hvort launafólk geti þegið dvalartíma í takt við þarfir, er komið upp í 36% sem segir að svo sé ekki.",
+  "speaker": "Dagur B. Eggertsson",
+  "party": "Samfylkingin",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T104633.html",
+  "facts": "Könnunin að baki 36% hlutfallinu fannst ekki eða var ekki aðgengileg. Umfjöllun ASÍ um skýrslu Vörðu (könnun sumarið 2025) nefnir annan mælikvarða: 12% foreldra geta ekki greitt leikskólagjöld eða þann vistunartíma sem hentar þeim.",
+  "sources": [
+   {
+    "title": "ASÍ: Fjórir af hverjum tíu foreldrum eiga erfitt með að ná endum saman",
+    "url": "https://asi.is/fjorir-af-hverjum-tiu-foreldrum-eiga-erfitt-med-ad-na-endum-saman/"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "4d82ace6c042",
+  "status": "ok",
+  "title": "Hallalaus ríkisfjármál 2027, ári fyrr",
+  "claim": "Við myndun þessarar ríkisstjórnar var því lofað að við myndum skila hallalausum fjárlögum fyrir árið 2027, ári fyrr en fyrri ríkisstjórn stefndi að, og það er sá grundvöllur sem við byggjum á.",
+  "speaker": "Grímur Grímsson",
+  "party": "Viðreisn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T104853.html",
+  "facts": "Fyrsta fjármálaáætlun ríkisstjórnarinnar (mars 2025) boðaði hallalausan ríkissjóð strax 2027, ári fyrr en áætlun fyrri ríkisstjórnar gerði ráð fyrir. Fjárlagafrumvarpið 2027 gerir ráð fyrir 4,7 milljarða króna afgangi.",
+  "sources": [
+   {
+    "title": "Stjórnarráðið: Fyrsta fjármálaáætlun ríkisstjórnarinnar (31.3.2025)",
+    "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/03/31/Fyrsta-fjarmalaaaetlun-rikisstjornarinnar-Abyrgd-og-hagsyni-fyrir-heimili-og-fyrirtaeki/"
+   },
+   {
+    "title": "Frumvarp til fjárlaga fyrir árið 2027 (stjornarradid.is)",
+    "url": "https://www.stjornarradid.is/library/?itemid=6d41488b-6385-438f-8ae7-0eedddffe8fe"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "a1dae8c30953",
+  "status": "open",
+  "title": "147% hækkun gjalds fyrir 36 tíma vistun",
+  "claim": "Dæmi eru um að fyrir par með 36 tíma vistun, sem borgarfulltrúi Sjálfstæðisflokksins segir að sé löng dvöl, sjö og hálfur tími á dag — foreldrar eru að berjast við að ná að minnka við sig vinnu til að ná því — sé hækkunin upp á 147%, frú forseti.",
+  "speaker": "Ragna Sigurðardóttir",
+  "party": "Samfylkingin",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T105318.html",
+  "facts": "Samkvæmt BHM hækkar gjald með fæði og án afsláttar fyrir 36 tíma vistun úr 15.290 í 37.790 kr. (147%), en Heimildin og DV nefna 38.171 kr. (um 150%). Tillögu borgarinnar sjálfrar tókst ekki að lesa, og afsláttur getur breytt hækkuninni.",
+  "sources": [
+   {
+    "title": "BHM gagnrýnir fyrirhugaða hækkun leikskólagjalda í Reykjavík",
+    "url": "https://www.bhm.is/greinar/bhm-gagnrynir-fyrirhug-ada-haekkun-leikskolagjalda-i"
+   },
+   {
+    "title": "Heimildin: Svona breytast leikskólagjöldin í Reykjavík",
+    "url": "https://heimildin.is/fg3sk/svona-breytast-leikskolagjoldin-i-reykjavik/"
+   },
+   {
+    "title": "DV: Svona gætu leikskólagjöldin breyst hjá þinni fjölskyldu",
+    "url": "https://www.dv.is/frettir/2026/12/10/svona-gaetu-leikskolagjoldin-i-reykjavik-breyst-profadu-reiknivelina-0"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "b879f2439ec1",
+  "status": "open",
+  "title": "Hækkun gjalda hjá pörum með meðallaun",
+  "claim": "Í gær bárust fréttir af því úr borgarráði að til stæði að hækka leikskólagjöld á par með meðallaun með fulla vistun um 45%.",
+  "speaker": "Ragna Sigurðardóttir",
+  "party": "Samfylkingin",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T105318.html",
+  "facts": "BHM reiknar 44% hækkun fyrir par með 1,2 milljónir króna í mánaðarlaun og 8 tíma vistun, en DV greinir frá 39% fyrir par með 1,6 milljónir. Frumgögn borgarinnar tókst ekki að lesa og „meðallaun“ eru ekki skilgreind.",
+  "sources": [
+   {
+    "title": "BHM gagnrýnir fyrirhugaða hækkun leikskólagjalda í Reykjavík",
+    "url": "https://www.bhm.is/greinar/bhm-gagnrynir-fyrirhug-ada-haekkun-leikskolagjalda-i"
+   },
+   {
+    "title": "DV: Meirihlutinn vill hækka leikskólagjöld",
+    "url": "https://www.dv.is/frettir/2026/12/10/meirihlutinn-vill-haekka-leikskolagjold-allt-ad-147-haekkun-andstaett-fyrirheitum-sveitarfelaga-ad-mati-asi"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "5e0ddeaedcd2",
+  "status": "open",
+  "title": "Hækkun gjalds fyrir fulla vistun án afsláttar",
+  "claim": "Án afsláttar hækkar gjaldið fyrir barn og fyrir foreldra með fulla vistun um 56%, frú forseti.",
+  "speaker": "Ragna Sigurðardóttir",
+  "party": "Samfylkingin",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T105318.html",
+  "facts": "BHM segir gjald fyrir 40 tíma vistun með fæði og án afsláttar hækka úr 33.290 í 51.790 kr. (56%), og Heimildin nefnir 52.171 kr. (57%) fyrir 8 tíma á dag. Opinber gögn borgarinnar um tillöguna tókst ekki að lesa.",
+  "sources": [
+   {
+    "title": "BHM gagnrýnir fyrirhugaða hækkun leikskólagjalda í Reykjavík",
+    "url": "https://www.bhm.is/greinar/bhm-gagnrynir-fyrirhug-ada-haekkun-leikskolagjalda-i"
+   },
+   {
+    "title": "Heimildin: Svona breytast leikskólagjöldin í Reykjavík",
+    "url": "https://heimildin.is/fg3sk/svona-breytast-leikskolagjoldin-i-reykjavik/"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "59816d182b84",
+  "status": "open",
+  "title": "Sveitarfélög og 2,5% þak á gjaldskrár",
+  "claim": "Þetta er eftir að öll sveitarfélög á landinu skuldbundu sig í september til að hækka ekki gjaldskrár um meira en 2,5% og í staðinn ræðst borgarstjórn Reykjavíkur í tugprósenta skattahækkun á barnafjölskyldur í Reykjavík.",
+  "speaker": "Ragna Sigurðardóttir",
+  "party": "Samfylkingin",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T105318.html",
+  "facts": "Landsþing Sambands íslenskra sveitarfélaga samþykkti 25. september 2026 ályktun um að halda hækkunum almennra gjaldskráa innan 2,5% árið 2027. Ályktunin er viljayfirlýsing og orðalagið um „tugprósenta skattahækkun“ felur í sér mat.",
+  "sources": [
+   {
+    "title": "Samband íslenskra sveitarfélaga: Sveitarfélög sýna ábyrgð gagnvart verðbólgu",
+    "url": "https://www.samband.is/frettir/sveitarfelog-syna-abyrgd-gagnvart-verdbolgu"
+   },
+   {
+    "title": "Heimildin: Svona breytast leikskólagjöldin í Reykjavík",
+    "url": "https://heimildin.is/fg3sk/svona-breytast-leikskolagjoldin-i-reykjavik/"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "7b22d3cb7dc9",
+  "status": "ok",
+  "title": "3,2% samdráttur á þriðja ársfjórðungi",
+  "claim": "Þegar við erum farin að skera okkur úr þar sem er 3,2% samdráttur á síðasta ársfjórðungi á Íslandi þegar aðeins Frakkland var með samdrátt, þá þurfum við að velta því fyrir okkur hvort það sé nú skynsamlegast að halda áfram þeirri skattlagningu á atvinnuvegina sem hér stendur til, samanber náttúru- og innviðagjald.",
+  "speaker": "Sigurður Ingi Jóhannsson",
+  "party": "Framsókn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T105557.html",
+  "facts": "Árstíðaleiðrétt dróst landsframleiðsla Íslands saman um 3,2% milli ára á 3. ársfj. 2026 samkvæmt Eurostat og Frakklands um 0,2%; önnur ríki í samanburðinum uxu. Óleiðrétt tala Hagstofunnar er 4,2% samdráttur.",
+  "sources": [
+   {
+    "title": "Eurostat: landsframleiðsla 3. ársfj. 2026, árstíðaleiðrétt breyting milli ára (gagnaveita)",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&freq=Q&unit=CLV_PCH_SM&s_adj=SCA&na_item=B1GQ&time=2026-Q3"
+   },
+   {
+    "title": "Statistics Iceland: GDP decreased by 4.2% in the third quarter",
+    "url": "https://statice.is/publications/news-archive/national-accounts/national-accounts-3rd-quarter-2026"
+   },
+   {
+    "title": "Statistics Norway: National accounts",
+    "url": "https://www.ssb.no/en/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/statistikk/nasjonalregnskap"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "2665c57de82d",
+  "status": "open",
+  "title": "Fjárþörf vegna gildandi skuldbindinga",
+  "claim": "Það þurfa að vera 360–370 milljónir til að standa undir þeim skuldbindingum sem eru nú þegar til staðar.",
+  "speaker": "Njáll Trausti Friðbertsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T105831.html",
+  "facts": "Brotið segir ekki til hvaða verkefnis eða skuldbindinga 360–370 milljónirnar vísa, og ræðan var ekki lesin.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "2e835bdae55a",
+  "status": "open",
+  "title": "600 milljónir til þyrlu á Akureyri",
+  "claim": "Ég vil byrja á að fagna innilega þeirri ákvörðun sem hefur verið tekin um að styðja þyrlu á Akureyri upp á 600 milljónir á næsta ári og vonandi verður þetta stóra og mikla skref okkur til góðs í framtíðinni.",
+  "speaker": "Njáll Trausti Friðbertsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T105831.html",
+  "facts": "Heimildin greindi 4. desember 2026 frá því að óskað hefði verið eftir 600 milljónum til að hefja framkvæmdir við flugskýli. Þingskjal fjárlaganefndar með endanlegri tillögu tókst ekki að lesa.",
+  "sources": [
+   {
+    "title": "Heimildin: Undirbúningur hafinn fyrir þyrluna á Akureyri",
+    "url": "https://heimildin.is/b3j5t/undirbuningur-hafinn-fyrir-thyrluna-a-akureyri/"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "0d58a9ad7cef",
+  "status": "open",
+  "title": "Tillaga um 100 milljónir til Loftbrúar",
+  "claim": "Annars vegar að settar verði aukalega 100 milljónir til Loftbrúar þannig að hún sé fullfjármögnuð á næsta ári þannig að kerfið geti haldið áfram með sama hætti og hefur verið síðastliðin sex ár.",
+  "speaker": "Njáll Trausti Friðbertsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T105831.html",
+  "facts": "Breytingartillöguna og fjárveitingar til Loftbrúar tókst ekki að lesa í opinberum gögnum. Mat á því hvort 100 milljónir nægi til fullrar fjármögnunar verður því ekki staðfest.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "6e2a780c7bfd",
+  "status": "open",
+  "title": "Tillaga um 130 milljónir til flugþróunarsjóðs",
+  "claim": "Síðari tillagan snýr að framlagi til flugþróunarsjóðs, að það verði hækkað um 130 milljónir.",
+  "speaker": "Njáll Trausti Friðbertsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T105831.html",
+  "facts": "Breytingartillöguna sjálfa tókst ekki að lesa á vef Alþingis.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "03cdd7db822c",
+  "status": "ok",
+  "title": "Samdráttur á Íslandi borinn saman við Evrópu",
+  "claim": "Á þriðja ársfjórðungi dróst landsframleiðsla saman um 3,2% hér á landi borið saman við sama fjórðung í fyrra en í öllum öðrum ríkjum Evrópu mældist hagvöxtur nema í Frakklandi.",
+  "speaker": "Rósa Guðbjartsdóttir",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T110102.html",
+  "facts": "Árstíðaleiðrétt dróst landsframleiðslan saman um 3,2% milli ára á 3. ársfj. 2026 (Eurostat); í gögnunum mælist annars aðeins samdráttur í Frakklandi (0,2%), og Noregur óx. Óleiðrétt tala Hagstofunnar er 4,2%.",
+  "sources": [
+   {
+    "title": "Eurostat: landsframleiðsla 3. ársfj. 2026, árstíðaleiðrétt breyting milli ára (gagnaveita)",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/namq_10_gdp?format=JSON&freq=Q&unit=CLV_PCH_SM&s_adj=SCA&na_item=B1GQ&time=2026-Q3"
+   },
+   {
+    "title": "Statistics Iceland: GDP decreased by 4.2% in the third quarter",
+    "url": "https://statice.is/publications/news-archive/national-accounts/national-accounts-3rd-quarter-2026"
+   },
+   {
+    "title": "Statistics Norway: National accounts",
+    "url": "https://www.ssb.no/en/nasjonalregnskap-og-konjunkturer/nasjonalregnskap/statistikk/nasjonalregnskap"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "519a758846a8",
+  "status": "ok",
+  "title": "Meðalhalli ríkissjóðs síðustu sjö ár",
+  "claim": "Eftir að hafa verið síðustu sjö ár með meðalhalla á ríkissjóði upp á 115 milljarða er verið að snúa við rekstri ríkisins á þessum tveimur árum með skynsamlegum aðgerðum.",
+  "speaker": "Guðmundur Ari Sigurjónsson",
+  "party": "Samfylkingin",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T110551.html",
+  "facts": "Samkvæmt fjárlagafrumvarpinu var meðalhalli um 114 milljarðar árin 2019–2025 og um 118 milljarðar árin 2020–2026. 115 milljarðar er því nærri lagi.",
+  "sources": [
+   {
+    "title": "Frumvarp til fjárlaga fyrir árið 2027 (stjornarradid.is)",
+    "url": "https://www.stjornarradid.is/library/?itemid=6d41488b-6385-438f-8ae7-0eedddffe8fe"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "811c73b3c049",
+  "status": "open",
+  "title": "Gjaldskrárhækkanir Reykjavíkur og samkomulag við launafólk",
+  "claim": "að ná niður vöxtum og verðbólgu samhliða hallalausum ríkisfjármálum og með stöðugleika á vinnumarkaði, ætli höfuðborg landsins að svíkja þetta samkomulag við launafólk með því að ráðast í tugprósenta hækkanir á öllu, allt frá sundkortum, mat til eldri borgara, gjaldskrá Faxaflóahafna til leikskólagjalda, nú síðast um tæplega 150%.",
+  "speaker": "Guðmundur Ari Sigurjónsson",
+  "party": "Samfylkingin",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T110551.html",
+  "facts": "Fullyrðingin blandar saman pólitísku mati („svíkja samkomulag“) og tölum. Um 147–150% hækkun á við gjald fyrir 36 tíma vistun án afsláttar samkvæmt BHM og fjölmiðlum; aðrar hækkanir sem nefndar eru voru ekki sannreyndar.",
+  "sources": [
+   {
+    "title": "BHM gagnrýnir fyrirhugaða hækkun leikskólagjalda í Reykjavík",
+    "url": "https://www.bhm.is/greinar/bhm-gagnrynir-fyrirhug-ada-haekkun-leikskolagjalda-i"
+   },
+   {
+    "title": "DV: Svona gætu leikskólagjöldin breyst hjá þinni fjölskyldu",
+    "url": "https://www.dv.is/frettir/2026/12/10/svona-gaetu-leikskolagjoldin-i-reykjavik-breyst-profadu-reiknivelina-0"
+   },
+   {
+    "title": "Samband íslenskra sveitarfélaga: Sveitarfélög sýna ábyrgð gagnvart verðbólgu",
+    "url": "https://www.samband.is/frettir/sveitarfelog-syna-abyrgd-gagnvart-verdbolgu"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "ebcb44d18ebf",
+  "status": "open",
+  "title": "Skipting raunaukningar útgjalda í fjármálaáætlun",
+  "claim": "Í áliti meiri hlutans um fjármálaáætlun síðastliðið vor kom fram að af 103 milljarða áætlaðri raunaukningu rammasettra útgjalda frá fjárlögum 2026–2031 færu 68 milljarðar til heilbrigðismála og 24 milljarðar til málefna aldraðra.",
+  "speaker": "Sigurjón Þórðarson",
+  "party": "Flokkur fólksins",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T110927.html",
+  "facts": "Nefndarálit meiri hlutans um fjármálaáætlun var ekki aðgengilegt á vef Alþingis, svo tölurnar 103, 68 og 24 milljarðar voru ekki staðfestar.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "d3f6ac79bdd2",
+  "status": "open",
+  "title": "Uppfærð tekjuáætlun 2027",
+  "claim": "Í uppfærðri tekjuáætlun er áætlað að heildartekjur verði 1.711,8 milljarðar eða 30,5% af vergri landsframleiðslu.",
+  "speaker": "Sigurjón Þórðarson",
+  "party": "Flokkur fólksins",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T110927.html",
+  "facts": "Nefndarálit meiri hluta fjárlaganefndar var ekki aðgengilegt, svo 1.711,8 milljarðar (30,5% af VLF) voru ekki staðfestir. Frumvarpið sjálft gerði ráð fyrir 1.708,5 milljörðum (30,6%).",
+  "sources": [
+   {
+    "title": "Frumvarp til fjárlaga fyrir árið 2027 (stjornarradid.is)",
+    "url": "https://www.stjornarradid.is/library/?itemid=6d41488b-6385-438f-8ae7-0eedddffe8fe"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "58a97e0fb78a",
+  "status": "ok",
+  "title": "Tekjuáætlun fjárlagafrumvarpsins 2027",
+  "claim": "Í framlögðu frumvarpi höfðu tekjur verið áætlaðar 1.708,5 milljarðar eða 30,6% af vergri landsframleiðslu.",
+  "speaker": "Sigurjón Þórðarson",
+  "party": "Flokkur fólksins",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T110927.html",
+  "facts": "Fjárlagafrumvarpið áætlar heildartekjur ríkissjóðs 1.708.451 m.kr. árið 2027, eða 30,6% af VLF.",
+  "sources": [
+   {
+    "title": "Frumvarp til fjárlaga fyrir árið 2027 (stjornarradid.is)",
+    "url": "https://www.stjornarradid.is/library/?itemid=6d41488b-6385-438f-8ae7-0eedddffe8fe"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "8897cc81fcee",
+  "status": "open",
+  "title": "Heildargjöld 2027 eftir breytingar meiri hluta",
+  "claim": "Heildargjöld ríkissjóðs að teknu tilliti til breytinga meiri hluta nefndarinnar eru áætluð 1.703,6 milljarðar árið 2027.",
+  "speaker": "Sigurjón Þórðarson",
+  "party": "Flokkur fólksins",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T110927.html",
+  "facts": "Nefndarálit og breytingartillögur meiri hlutans voru ekki aðgengilegar, svo talan 1.703,6 milljarðar var ekki staðfest. Í frumvarpinu fyrir breytingar voru heildargjöldin 1.703,8 milljarðar.",
+  "sources": [
+   {
+    "title": "Frumvarp til fjárlaga fyrir árið 2027 (stjornarradid.is)",
+    "url": "https://www.stjornarradid.is/library/?itemid=6d41488b-6385-438f-8ae7-0eedddffe8fe"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "01eb4eb92bf4",
+  "status": "open",
+  "title": "Um 15 milljarðar vegna tveggja þátta",
+  "claim": "Þetta gætu verið um 15 milljarðar sem falla bara til vegna þessara tveggja hluta, þ.e.",
+  "speaker": "Njáll Trausti Friðbertsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T115745.html",
+  "facts": "Brotið segir ekki til hvaða tveggja þátta er vísað, og auk þess er um mat að ræða („gætu verið“).",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "9a7f10126d4f",
+  "status": "open",
+  "title": "Hagvaxtarspá OECD fyrir Ísland 2027",
+  "claim": "Það kom bara hagvaxtarspá frá OECD fyrir viku, eins og ég greindi hér frá í fyrri umræðunni, sem sagði að hagvöxtur næsta árs væri miklum mun líklega nær því sem upphaflegar áætlanir gerðu ráð fyrir eða 1,7% á næsta ári þannig að aðalatriðið er að við séum að stefna í rétta átt.",
+  "speaker": "Sigurjón Þórðarson",
+  "party": "Flokkur fólksins",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T115852.html",
+  "facts": "Desemberspá OECD (Economic Outlook 2026, 2. hefti) tókst ekki að opna, svo 1,7% spáin var ekki staðfest.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "280d8def5112",
+  "status": "open",
+  "title": "Framlag til flugþróunarsjóðs 237 milljónir",
+  "claim": "Flugþróunarsjóður er ekki með nema 237 milljónir í fjárlögunum.",
+  "speaker": "Njáll Trausti Friðbertsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T120013.html",
+  "facts": "Sundurliðun sem sýnir 237 milljónir til flugþróunarsjóðs fannst ekki. Greinargerð frumvarpsins nefnir aðeins að tímabundið 100 m.kr. framlag frá 2026 falli niður.",
+  "sources": [
+   {
+    "title": "Frumvarp til fjárlaga fyrir árið 2027 (stjornarradid.is)",
+    "url": "https://www.stjornarradid.is/library/?itemid=6d41488b-6385-438f-8ae7-0eedddffe8fe"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "0681ed4b0ffe",
+  "status": "open",
+  "title": "Tillaga um 130 milljóna hækkun framlags",
+  "claim": "Sá sem hér stendur er með breytingartillögu um að hækka í gegnum nefndina um 130 milljónir til að standa undir þeim skuldbindingum sem hafa verið gerðar og vera á sömu nótum í fjárveitingu og hefur verið mjög lengi.",
+  "speaker": "Njáll Trausti Friðbertsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T120013.html",
+  "facts": "Ekki tókst að sjá af samhengi til hvaða fjárveitingar 130 milljónirnar taka og breytingartillagan sjálf fannst ekki. Ræðan var ekki lesin.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "a1e1cf329da7",
+  "status": "open",
+  "title": "Viðbætur fjárlaganefndar um 100 milljónir árlega",
+  "claim": "Fjárlaganefnd hefur verið að bæta við um 100 milljónum á ári undanfarin ár.",
+  "speaker": "Njáll Trausti Friðbertsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T120013.html",
+  "facts": "Brotið tilgreinir ekki til hvaða málefnis fjárlaganefnd hefur bætt um 100 milljónum á ári. Ræðan var ekki lesin og engin heimild fannst sem staðfestir eða hrekur þetta.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "466bf04fdab0",
+  "status": "open",
+  "title": "Tillaga um 900 milljónir til Loftbrúar",
+  "claim": "Sá sem hér stendur er með aukin framlög til að standa við þær skuldbindingar sem eru varðandi Loftbrú þannig að það verði 900 milljónir.",
+  "speaker": "Njáll Trausti Friðbertsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T120013.html",
+  "facts": "Fullyrðingin lýsir breytingartillögu þingmannsins. Tillöguskjalið fannst ekki og upphæð Loftbrúar fannst ekki í þeim hlutum fjárlagafrumvarpsins sem voru lesnir.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "23c6cb555790",
+  "status": "open",
+  "title": "Spá OECD um hagvöxt á næsta ári",
+  "claim": "OECD er að spá hér 1,7% hagvexti á næsta ári og ef menn skoða líka hvernig raunhagvöxtur er út frá spám er það nú sjaldnast alveg upp á kommu.",
+  "speaker": "Sigurjón Þórðarson",
+  "party": "Flokkur fólksins",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T120130.html",
+  "facts": "OECD birti nýja efnahagsspá í desember 2026 en ekki tókst að opna Íslandskaflann eða töfluna með hagvaxtarspánni, svo 1,7% er óstaðfest. Síðari hluti fullyrðingarinnar er mat.",
+  "sources": [
+   {
+    "title": "OECD Economic Outlook, Volume 2026 Issue 2 – umfjöllun um einstök lönd",
+    "url": "https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/component-5.html"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "fdae6fe2997e",
+  "status": "open",
+  "title": "Uppsafnaður halli Landspítala og heilbrigðisstofnana",
+  "claim": "Ef mér telst rétt til þá eru þetta um 11 milljarðar sem er uppsafnaður halli á Landspítalanum og heilbrigðisstofnunum hringinn í kringum landið.",
+  "speaker": "Stefán Vagn Stefánsson",
+  "party": "Framsókn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T120544.html",
+  "facts": "Engin opinber heimild fannst eða tókst að opna sem staðfestir að uppsafnaður halli Landspítala og heilbrigðisstofnana sé um 11 milljarðar kr. Þingmaðurinn setur auk þess fyrirvara um töluna.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "f59b03b20506",
+  "status": "open",
+  "title": "Aukning til heilbrigðiskerfisins í fjárlagafrumvarpi",
+  "claim": "En hvað varðar Landspítalann þá er alveg ljóst að það var bætt verulega í heilbrigðiskerfið í fjárlagafrumvarpinu, hvort það voru ekki 10 milljarðar.",
+  "speaker": "Sigurjón Þórðarson",
+  "party": "Flokkur fólksins",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T120724.html",
+  "facts": "Fjárlagafrumvarp 2027 segir heilbrigðismál í heild hækka um 7,2 ma.kr. að raunvirði. Þingmaðurinn nefnir 10 milljarða með fyrirvara og ekki er ljóst við hvaða mælikvarða hann miðar, t.d. nafnverð eða raunverð.",
+  "sources": [
+   {
+    "title": "Frumvarp til fjárlaga fyrir árið 2027 (Stjórnarráðið)",
+    "url": "https://www.stjornarradid.is/library/?itemid=6d41488b-6385-438f-8ae7-0eedddffe8fe"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "150bf31aaf15",
+  "status": "open",
+  "title": "Viðbót meiri hluta fjárlaganefndar til Landspítala",
+  "claim": "Í ofanálag gerir meiri hlutinn ráð fyrir að það komi ríflega 2,5 milljarðar í viðbót í þessu meirihlutaáliti sem hér er.",
+  "speaker": "Sigurjón Þórðarson",
+  "party": "Flokkur fólksins",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T120724.html",
+  "facts": "Ekki tókst að opna nefndarálit meiri hluta fjárlaganefndar, svo ríflega 2,5 milljarða viðbótin er óstaðfest.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "172d65159e8b",
+  "status": "open",
+  "title": "Halli ríkissjóðs 2026 miðað við fjárlög",
+  "claim": "Við erum núna búin að fá að vita það að hallinn á þessu ári sem átti að vera 25 milljarðar er 77 milljarðar.",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T120900.html",
+  "facts": "Samþykkt fjárlög 2026 gerðu ráð fyrir rúmlega 28 ma.kr. halla, ekki 25, en ekki er ljóst við hvaða mælikvarða eða áætlun þingmaðurinn miðar. Opinber heimild um 77 milljarða hallann í fjáraukalagafrumvarpinu var ekki opnuð.",
+  "sources": [
+   {
+    "title": "Fjárlög fyrir árið 2026 samþykkt (Stjórnarráðið)",
+    "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2025/12/19/Fjarlog-fyrir-arid-2026-samthykkt-Markviss-forgangsrodun-i-thagu-grunnthjonustu-og-innvida/"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "c241b6ca60a6",
+  "status": "open",
+  "title": "Vaxtagjöld í fjáraukalögum 2026",
+  "claim": "þingmanns á því að fjáraukalögin sem nú eru til umræðu, sem eru vissulega talsverðar upphæðir en helmingurinn, 30 milljarðar, eru vextir — þetta er samt sem áður með lægsta móti.",
+  "speaker": "Sigurjón Þórðarson",
+  "party": "Flokkur fólksins",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T121029.html",
+  "facts": "Ekki tókst að opna fjáraukalagafrumvarpið eða aðra opinbera heimild sem staðfestir að um 30 milljarðar séu vextir. Hitt, að þetta sé með lægsta móti, er mat.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "3096993b204d",
+  "status": "open",
+  "title": "Lækkun útgjalda til þjóðarhallar",
+  "claim": "að lækka útgjöld um 2,4 milljarða, svo ég taki eitt dæmi, til þjóðarhallar.",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T121158.html",
+  "facts": "Brotið sýnir ekki hver leggur til lækkunina. Fjárlagafrumvarp 2027 gerir ráð fyrir 2,4 ma.kr. til þjóðarhallar (1,2 ma.kr. 2026), en tillagan sjálf var ekki sannreynd.",
+  "sources": [
+   {
+    "title": "Frumvarp til fjárlaga fyrir árið 2027 (Stjórnarráðið)",
+    "url": "https://www.stjornarradid.is/library/?itemid=6d41488b-6385-438f-8ae7-0eedddffe8fe"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "899290f4a6fc",
+  "status": "open",
+  "title": "Spurning um 2,4 milljarða í þjóðarhöll",
+  "claim": "Þegar maður spyr: Á að setja þessa 2,4 milljarða í þjóðarhöllina?",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T121158.html",
+  "facts": "Þetta er spurning. Til samhengis gerir fjárlagafrumvarp 2027 ráð fyrir 2,4 ma.kr. framlagi til þjóðarhallar.",
+  "sources": [
+   {
+    "title": "Frumvarp til fjárlaga fyrir árið 2027 (Stjórnarráðið)",
+    "url": "https://www.stjornarradid.is/library/?itemid=6d41488b-6385-438f-8ae7-0eedddffe8fe"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "ffb467774868",
+  "status": "open",
+  "title": "Spá Seðlabankans um hagvöxt, atvinnuleysi og verðbólgu",
+  "claim": "Í Peningamálum 2024 spáir bankinn um 1% hagvexti árið 2026 og um 1,2% hagvexti árið 2027, 5,6% atvinnuleysi og 3,7% verðbólgu árið 2027.",
+  "speaker": "Stefán Vagn Stefánsson",
+  "party": "Framsókn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T121455.html",
+  "facts": "Peningamál 2026/4 spá 1% hagvexti 2026 og 1,2% 2027, en 5,6% atvinnuleysi og 3,7% verðbólgu 2027 tókst ekki að sannreyna. „Peningamál 2024“ virðist vera mismæli eða misritun fyrir nýjustu útgáfuna.",
+  "sources": [
+   {
+    "title": "Peningamál 2026/4 (Seðlabanki Íslands)",
+    "url": "https://sedlabanki.is/frettir-og-utgefid-efni/grein/peningamal-2026-4"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "4a3050bff6de",
+  "status": "open",
+  "title": "Aðgerðir í þremur skrefum",
+  "claim": "Aðgerðirnar eru í þremur skrefum: fyrst í fjáraukalögum fyrir árið 2026, síðan í fjárlögum fyrir árið 2027 og loks í fjármálaáætlun fyrir árin 2028–2032 og fjárlögum fyrir árið 2028.",
+  "speaker": "Stefán Vagn Stefánsson",
+  "party": "Framsókn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T121455.html",
+  "facts": "Fullyrðingin lýsir tillögum eða áformum um aðgerðir og brotið sýnir ekki um hvaða aðgerðir ræðir. Engin heimild fannst til að sannreyna þetta.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "cf05c5bdc97a",
+  "status": "ok",
+  "title": "Ágústspá Seðlabankans um hagvöxt",
+  "claim": "umræðu byggist hins vegar að meginstefnu á ágústspá bankans þar sem gert var ráð fyrir 1,4% hagvexti árið 2026 og 1,9% árið 2027.",
+  "speaker": "Stefán Vagn Stefánsson",
+  "party": "Framsókn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T121455.html",
+  "facts": "Peningamál 2026/3 (ágúst) spáðu 1,4% hagvexti 2026 og 1,9% 2027. Brotið hefst í miðri setningu og sýnir ekki hvað er sagt byggjast á spánni; staðfestingin nær til spátalnanna.",
+  "sources": [
+   {
+    "title": "Monetary Bulletin / Peningamál 2026/3 (Seðlabanki Íslands)",
+    "url": "https://english.sedlabanki.is/frettir-og-utgefid-efni/grein/peningamal-2026-3"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "c15480ba9fbf",
+  "status": "open",
+  "title": "Vaxtakostnaður af fullnýttri heimild",
+  "claim": "Við 7–8% vexti næmi vaxtakostnaður af fullnýttri heimild 5,9–6,7 milljörðum kr.",
+  "speaker": "Stefán Vagn Stefánsson",
+  "party": "Framsókn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T121455.html",
+  "facts": "Brotið tilgreinir ekki um hvaða heimild ræðir, svo ekki var hægt að sannreyna fjárhæð hennar eða útreikninginn 5,9–6,7 milljarða kr.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "55e2bdb69e9e",
+  "status": "open",
+  "title": "Uppsafnaður halli ríkissjóðs frá 2019",
+  "claim": "En það sem mig langar að byrja á og er kannski svona mikilvægast er að Framsókn sat í ríkisstjórn sem rak ríkissjóð með halla frá 2019 og það er, eins og umtalað er, 866 milljarða halli.",
+  "speaker": "Sandra Sigurðardóttir",
+  "party": "Viðreisn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T131509.html",
+  "facts": "Fjárlagafrumvarp 2027 sýnir 866 ma.kr. uppsafnaðan halla árin 2019–2026. Talan nær þó einnig til 2025 og 2026, eftir að ný ríkisstjórn án Framsóknar tók við í lok 2024, svo hana má ekki alla rekja til stjórnar sem Framsókn sat í.",
+  "sources": [
+   {
+    "title": "Frumvarp til fjárlaga fyrir árið 2027 (Stjórnarráðið)",
+    "url": "https://www.stjornarradid.is/library/?itemid=6d41488b-6385-438f-8ae7-0eedddffe8fe"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "c2c41f4ec912",
+  "status": "open",
+  "title": "Verri afkoma 2026 og horfur 2027",
+  "claim": "Ef þú skoðar fjáraukann fyrir árið 2026 og þær breytingar sem hafa orðið á ríkissjóði, 50 milljarða verri afkomu 2026 miðað við nýjustu spá Seðlabanka Íslands, þjóðhagsspá, þá er alveg ljóst að við munum ekki ná jákvæðum afgangi á næsta ári.",
+  "speaker": "Stefán Vagn Stefánsson",
+  "party": "Framsókn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T131624.html",
+  "facts": "50 milljarða versnun afkomu 2026 miðað við þjóðhagsspá tókst ekki að sannreyna í opinberri heimild. Að ekki náist afgangur 2027 er spá þingmannsins.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "8790fe1473e1",
+  "status": "open",
+  "title": "Skýrsla um bankaskatt og ávinning hluthafa",
+  "claim": "Minni hlutinn segir að hækkun bankaskatts fari út í vaxtakjörin en skýrsla sem var unnin fyrir Lilju Alfreðsdóttur, formann Framsóknar, sýndi að þegar skatturinn var lækkaður 2020 runnu tugir milljarða til hluthafa en ekki viðskiptavina.",
+  "speaker": "Sandra Sigurðardóttir",
+  "party": "Viðreisn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T131754.html",
+  "facts": "Skýrslan (2023) segir lækkun bankaskattsins og aukna hagkvæmni ekki hafa skilað sér í minni vaxtamun heldur bættri arðsemi, og metur lækkunina á rúma 12 ma.kr. til 2024. Í þeim hlutum sem voru lesnir sást ekki að tugir milljarða hafi runnið til hluthafa vegna lækkunarinnar, en skýrslan var ekki lesin í heild.",
+  "sources": [
+   {
+    "title": "Gjaldtaka og arðsemi viðskiptabankanna, ágúst 2023 (skýrsla starfshóps)",
+    "url": "https://www.stjornarradid.is/library/04-Raduneytin/Menningar--og-vidskiptaraduneytid/Gjaldtaka%20og%20ar%C3%B0semi%20vi%C3%B0skiptabankanna.pdf"
+   },
+   {
+    "title": "Skýrsla starfshóps um gjaldtöku og arðsemi bankanna (Stjórnarráðið)",
+    "url": "https://www.stjornarradid.is/efst-a-baugi/frettir/stok-frett/2023/08/29/Skyrsla-starfshops-um-gjaldtoku-og-ardsemi-islensku-bankanna/"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "8dd2a8987904",
+  "status": "open",
+  "title": "Tillaga minni hluta um vaxtabótaauka",
+  "claim": "Svo langar mig líka að gera athugasemdir við að minni hlutinn vilji nú setja 1 milljarð í vaxtabótaauka en eins og ég kom inn á áðan var hv.",
+  "speaker": "Sandra Sigurðardóttir",
+  "party": "Viðreisn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T131754.html",
+  "facts": "Ekki tókst að opna tillögu eða nefndarálit minni hlutans, svo 1 milljarðs vaxtabótaauki er óstaðfestur. Brotið er auk þess slitið í lokin.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "89bdc7627455",
+  "status": "open",
+  "title": "Afþakkaðar tekjur ríkissjóðs",
+  "claim": "Menn hafa afþakkað 30–40 milljarða í tekjuaukningu fyrir ríkissjóð og eru hér að bæta eitthvað í kostnaðinn, sýnist mér.",
+  "speaker": "Sigurjón Þórðarson",
+  "party": "Flokkur fólksins",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T132715.html",
+  "facts": "Mat þingmannsins á tillögum annarra, sett fram með fyrirvara („sýnist mér“). Brotið sýnir ekki um hvaða tekjutillögur ræðir.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "6216a56ddd70",
+  "status": "open",
+  "title": "Varnaðarorð fyrir árið 2026",
+  "claim": "Seðlabankinn benti á þetta, við bentum á þetta, það var ekki hlustað og því miður sitjum við eftir með þá stöðu að það fór sem fór árið 2026.",
+  "speaker": "Stefán Vagn Stefánsson",
+  "party": "Framsókn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T133124.html",
+  "facts": "Almenn pólitísk ályktun um varnaðarorð Seðlabankans og þingmanna. Brotið sýnir ekki um hvaða ábendingu ræðir.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "dee3bad370d7",
+  "status": "open",
+  "title": "Mat á umfangi tillagna",
+  "claim": "Þetta eru tillögur sem eru metnar á, sumir segja hátt í 40 milljarða.",
+  "speaker": "Arna Lára Jónsdóttir",
+  "party": "Samfylkingin",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T133246.html",
+  "facts": "Þingmaðurinn hefur töluna eftir ónafngreindum aðilum („sumir segja“) og brotið sýnir ekki um hvaða tillögur ræðir.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "9b148d8ad072",
+  "status": "open",
+  "title": "Útgjaldatillögur minni hluta upp á 3,7 milljarða",
+  "claim": "minni hluta eru líka fleiri útgjaldatillögur upp á 3,7 milljarða, allt fínustu tillögur svo sem en mjög lítið fer fyrir sparnaðartillögum.",
+  "speaker": "Arna Lára Jónsdóttir",
+  "party": "Samfylkingin",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T133246.html",
+  "facts": "Ekki tókst að opna breytingartillögur eða nefndarálit á vef Alþingis. Fjárhæðina og hvaða minni hluta er átt við tókst því ekki að sannreyna.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "5b4cdd481890",
+  "status": "open",
+  "title": "Hækkun skulda ríkissjóðs frá stjórnarskiptum",
+  "claim": "ríkisstjórn tók við hafi skuldir ríkissjóðs hækkað um 384 milljarða.",
+  "speaker": "Stefán Vagn Stefánsson",
+  "party": "Framsókn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T133412.html",
+  "facts": "Lánamál ríkisins telja heildarskuldir 1.863 ma.kr. í árslok 2024 og 2.363 ma.kr. 30. september 2026, um 500 ma.kr. hækkun. Ekki er ljóst við hvaða mælikvarða eða tímabil talan 384 miðast. Ræðan og þingskjöl á vef Alþingis opnuðust ekki.",
+  "sources": [
+   {
+    "title": "Lánamál ríkisins: Markaðsupplýsingar, janúar 2025",
+    "url": "https://lanamal.is/asset/13669/markadsupplysingar_januar-2025.pdf"
+   },
+   {
+    "title": "Lánamál ríkisins: Markaðsupplýsingar, október 2026",
+    "url": "https://www.lanamal.is/asset/13998/markadsupplysingar_oktober-2026.pdf"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "592f193fd56a",
+  "status": "open",
+  "title": "Gjaldskrárhækkanir í Reykjavík",
+  "claim": "En mig langar að spyrja hann um þessar gríðarlegu hækkanir sem eru að gerast hjá hans fólki hinum megin við Vonarstrætið þar sem verið er að hækka leikskólagjöld um allt að 147%, sundkort var hækkað um 40%, það er verið að hækka mat fyrir eldri borgara um 73%.",
+  "speaker": "Arna Lára Jónsdóttir",
+  "party": "Samfylkingin",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T133535.html",
+  "facts": "Stakur sundmiði fullorðinna kostar 2.100 kr. frá 8. desember 2026 (áður 1.500 kr., 40% hækkun), en árskort hafði lækkað; ASÍ segir mat eldri borgara hafa hækkað um allt að 73%. Allt að 147% hækkun leikskólagjalda tókst ekki að staðfesta með opinberri heimild; dæmi Heimildarinnar um barn í 8 tíma án afsláttar sýnir 57%.",
+  "sources": [
+   {
+    "title": "Reykjavíkurborg: Gjaldskrá sundlauga",
+    "url": "https://reykjavik.is/gjaldskrar/sundlaugar"
+   },
+   {
+    "title": "Reykjavíkurborg: Breytt gjaldskrá sundlauga (maí 2026)",
+    "url": "https://reykjavik.is/frettir/2026/breytt-gjaldskra-sundlauga-ylstrandar-og-fjolskyldu-og-husdyragards"
+   },
+   {
+    "title": "DV: Gjaldskrárhækkun á sundmiðum",
+    "url": "https://dv.is/frettir/2026/12/02/gagnryna-gjaldskrarhaekkun-i-naestu-viku-thau-eru-snidug-krakkarnir-i-meirihlutanum"
+   },
+   {
+    "title": "ASÍ: Gjaldskrárhækkun á máltíðum eldri borgara",
+    "url": "https://asi.is/gjaldskrarhaekkun-a-maltidum-eldri-borgara-sendir-ut-alrong-skilabod/"
+   },
+   {
+    "title": "Heimildin: Svona breytast leikskólagjöldin í Reykjavík",
+    "url": "https://heimildin.is/fg3sk/svona-breytast-leikskolagjoldin-i-reykjavik/"
+   }
+  ],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "07a33b0c23d8",
+  "status": "open",
+  "title": "Gjaldahækkanir meiri hluta miðaðar við 2,5%",
+  "claim": "þingmanns hér áðan nefndi hann að það væri mikilvægt að gjöld myndu haldast í 2,5% sem er verðbólgumarkmið Seðlabankans og það er auðvitað það sem meiri hluti efnahags- og viðskiptanefndar leggur til í sínu nefndaráliti nema tekur út fyrir sviga kílómetragjaldið.",
+  "speaker": "Arna Lára Jónsdóttir",
+  "party": "Samfylkingin",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T133535.html",
+  "facts": "Ekki tókst að opna nefndarálit meiri hluta efnahags- og viðskiptanefndar (þskj. 561). Því er óstaðfest að gjöld önnur en kílómetragjald eigi að hækka um 2,5%.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "fd881e42d1de",
+  "status": "open",
+  "title": "Áhyggjur af endurtekningu ársins 2026",
+  "claim": "Við sáum hvernig hún fór árið 2026 og ég vona svo innilega að 2027 verði hún ekki endurtekin en því miður óttast ég það.",
+  "speaker": "Stefán Vagn Stefánsson",
+  "party": "Framsókn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T133650.html",
+  "facts": "Um er að ræða von og ótta þingmannsins um framtíðina og brotið skilst ekki án samhengis. Það er ekki sannreynanleg staðreynd.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "2f9f6d7b5bb6",
+  "status": "open",
+  "title": "Mat á halla af tillögum Sjálfstæðisflokksins",
+  "claim": "Það er mitt mat að heildarniðurstaða breytingartillagna Sjálfstæðisflokksins í bandormi og fjárlögum verði til þess að halli ríkissjóðs verði á bilinu 20–30 milljarðar.",
+  "speaker": "Pawel Bartoszek",
+  "party": "Viðreisn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T143931.html",
+  "facts": "Þetta er yfirlýst mat þingmannsins á áhrifum breytingartillagna. Það er ekki staðreynd sem opinber heimild getur staðfest eða hrakið.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "259e3b65a231",
+  "status": "open",
+  "title": "Spurning um halla í tillögum Sjálfstæðisflokksins",
+  "claim": "Og hvor talan er nærri, eru það 20 milljarðarnir eða 30 milljarðarnir sem Sjálfstæðisflokkurinn ætlar að skila í halla?",
+  "speaker": "Pawel Bartoszek",
+  "party": "Viðreisn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T143931.html",
+  "facts": "Þetta er spurning til andmælanda og felur í sér túlkun á tillögum flokksins. Hún er ekki sannreynanleg staðreynd.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "3f0ffd34323d",
+  "status": "open",
+  "title": "Ólík sýn á halla ríkissjóðs",
+  "claim": "þingmanns er sú að við skilum hér ríkissjóði með 20, 30, 40, 50 milljarða halla og ég deili ekki þeirri sýn.",
+  "speaker": "Pawel Bartoszek",
+  "party": "Viðreisn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T144408.html",
+  "facts": "Þingmaðurinn lýsir sýn andmælanda og segist ekki deila henni. Brotið er skoðun og skilst ekki til fulls án samhengis.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "2eaf13533c87",
+  "status": "open",
+  "title": "Ummæli um 28 milljarða halla",
+  "claim": "Alveg eins og þið sögðuð: Það verður 28 milljarða halli á þessu ári.",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T144527.html",
+  "facts": "Þingmaðurinn vísar í eldri ummæli annarra um halla. Án samhengis er óljóst hver sagði hvað og um hvaða ár, og ræðan opnaðist ekki.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "101848cf26bb",
+  "status": "open",
+  "title": "Halli án eingreiðslu",
+  "claim": "Hann hefði verið 100 milljarðar ef ekki hefði komið til eingreiðsla.",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T144527.html",
+  "facts": "Fullyrðingin lýsir því hver stærðin hefði orðið án eingreiðslu, en brotið sýnir ekki við hvaða stærð, ár eða eingreiðslu er átt. Það tókst ekki að sannreyna.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "c29145c2ef48",
+  "status": "open",
+  "title": "Lækkun útgjalda um 6–8 milljarða á blaði",
+  "claim": "Menn lækka útgjöld um 6, 8 milljarða á blaði en ætla að nota fjármunina samt sem áður.",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T145215.html",
+  "facts": "Ekki kemur fram í brotinu um hvaða útgjaldalið er að ræða og fullyrðingin um áform stjórnarliða er túlkun. Ræðan og þingskjöl á vef Alþingis opnuðust ekki.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "eaeddb142a09",
+  "status": "open",
+  "title": "Færsla 6–8 milljarða úr frumvarpinu",
+  "claim": "En það kemur auðvitað alltaf fram í ríkisreikningi ef þú gerir það, en núna þá bara blygðunarlaust taka menn eitthvað sem var í frumvarpinu, 6–8 milljarða, og færa inn í 6.",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T145543.html",
+  "facts": "Brotið skilst ekki án samhengis og felur í sér gagnrýni á meðferð fjárheimilda. Ræðan og þingskjöl á vef Alþingis opnuðust ekki.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "cb1965170550",
+  "status": "open",
+  "title": "Heimild og lækkun útgjalda um 6–8 milljarða",
+  "claim": "heimild og þá lækkarðu útgjöldin um 6–8 milljarða en þú ætlar að greiða þau samt sem áður.",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T145543.html",
+  "facts": "Ekki kemur fram um hvaða heimild eða útgjöld er rætt, og fullyrðingin um að þau verði samt greidd er túlkun. Ræðan og þingskjöl á vef Alþingis opnuðust ekki.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "412d3d9165f8",
+  "status": "open",
+  "title": "Milljarður og ráðning starfsfólks",
+  "claim": "1 milljarð og til þess hefur þá væntanlega verið ráðið eitthvað fólk.",
+  "speaker": "Þorgrímur Sigmundsson",
+  "party": "Miðflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T145751.html",
+  "facts": "Brotið er slitrótt og byggist á ágiskun („væntanlega“). Ekki er ljóst um hvaða verkefni er rætt.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "2b285fd25ada",
+  "status": "open",
+  "title": "Starfsmenn í skatteftirliti og áætlaðar tekjur",
+  "claim": "Það mátti ráða, ef ég man rétt, 16 starfsmenn sem áttu að skila 1,1 milljarði.",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T145915.html",
+  "facts": "Þingmaðurinn slær sjálfur þann varnagla að hann muni þetta ef til vill ekki rétt. Ekki fannst opinber heimild sem tókst að lesa um 16 starfsmenn og 1,1 milljarð.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "62f197804a96",
+  "status": "open",
+  "title": "Tveir milljarðar með hertu skatteftirliti",
+  "claim": "Núna bæta þeir um betur og ætla að fá 2 milljarða í hert skatteftirlit.",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T145915.html",
+  "facts": "Ekki tókst að opna nefndarálit meiri hluta fjárlaganefndar (þskj. 604) eða ræður á vef Alþingis. Fjárhæðina 2 milljarða tókst ekki að staðfesta annars staðar.",
+  "sources": [],
+  "checked": "2026-12-15"
+ },
+ {
+  "key": "1e12d2393ab6",
+  "status": "open",
+  "title": "Spurning um umfang skatteftirlits",
+  "claim": "Ég ætla ekkert að spá fyrir um hvernig það á eftir að ganga en maður spyr sig: Af hverju bara 2 milljarða?",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "11.12.2026",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261211T145915.html",
+  "facts": "Þetta er spurning og athugasemd þingmannsins án spár. Hún er ekki sannreynanleg staðreynd.",
+  "sources": [],
+  "checked": "2026-12-15"
  }
 ]
