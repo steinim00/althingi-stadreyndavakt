@@ -1,21 +1,21 @@
 {
  "lthing": "158",
- "fundur": "51",
- "name": "51. fundur",
- "date": "11.12.2026",
+ "fundur": "53",
+ "name": "53. fundur",
+ "date": "15.12.2026",
  "time": "10:30",
  "started": false,
  "ended": false,
  "items": [
   {
    "nr": "1",
-   "title": "störf þingsins",
+   "title": "Störf þingsins",
    "topic": "",
    "kind": "störf þingsins",
    "stage": "",
    "who": "",
    "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/bferill/?ltg=158&mnr=310"
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/bferill/?ltg=158&mnr=321"
   },
   {
    "nr": "2",
@@ -26,6 +26,46 @@
    "who": "",
    "to": "",
    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=1"
+  },
+  {
+   "nr": "3",
+   "title": "aðlögunarkerfi landamæra vegna kolefnis",
+   "topic": "",
+   "kind": "Frumvarp til laga",
+   "stage": "3. umræða",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=233"
+  },
+  {
+   "nr": "4",
+   "title": "varfærniskröfur til verðbréfafyrirtækja",
+   "topic": "",
+   "kind": "Frumvarp til laga",
+   "stage": "2. umræða",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=155"
+  },
+  {
+   "nr": "5",
+   "title": "breyting á ýmsum lögum vegna sameiningar sýslumannsembætta",
+   "topic": "",
+   "kind": "Frumvarp til laga",
+   "stage": "2. umræða",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=364"
+  },
+  {
+   "nr": "6",
+   "title": "breyting á ýmsum lögum vegna fjárlaga 2027",
+   "topic": "",
+   "kind": "Frumvarp til laga",
+   "stage": "framhald 2. umræðu",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=2"
   }
  ]
 }

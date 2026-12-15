@@ -1038,69 +1038,195 @@
    "party": "Þorgerður Katrín Gunnarsdóttir",
    "platform": "instagram",
    "count": 19271
+  },
+  {
+   "date": "2026-12-15",
+   "party": "Bryndís Haraldsdóttir",
+   "platform": "instagram",
+   "count": 2052
+  },
+  {
+   "date": "2026-12-15",
+   "party": "Flokkur fólksins",
+   "platform": "instagram",
+   "count": 1249
+  },
+  {
+   "date": "2026-12-15",
+   "party": "Framsóknarflokkur",
+   "platform": "instagram",
+   "count": 1609
+  },
+  {
+   "date": "2026-12-15",
+   "party": "Guðlaugur Þór Þórðarson",
+   "platform": "instagram",
+   "count": 7820
+  },
+  {
+   "date": "2026-12-15",
+   "party": "Guðrún Hafsteinsdóttir",
+   "platform": "instagram",
+   "count": 4185
+  },
+  {
+   "date": "2026-12-15",
+   "party": "Hildur Sverrisdóttir",
+   "platform": "instagram",
+   "count": 2190
+  },
+  {
+   "date": "2026-12-15",
+   "party": "Ingveldur Anna Sigurðardóttir",
+   "platform": "instagram",
+   "count": 3438
+  },
+  {
+   "date": "2026-12-15",
+   "party": "Kristrún Frostadóttir",
+   "platform": "instagram",
+   "count": 234924
+  },
+  {
+   "date": "2026-12-15",
+   "party": "Miðflokkurinn",
+   "platform": "instagram",
+   "count": 3565
+  },
+  {
+   "date": "2026-12-15",
+   "party": "Pawel Bartoszek",
+   "platform": "instagram",
+   "count": 972
+  },
+  {
+   "date": "2026-12-15",
+   "party": "Píratar",
+   "platform": "instagram",
+   "count": 2100
+  },
+  {
+   "date": "2026-12-15",
+   "party": "Samfylkingin",
+   "platform": "instagram",
+   "count": 5152
+  },
+  {
+   "date": "2026-12-15",
+   "party": "Sigmundur Davíð Gunnlaugsson",
+   "platform": "instagram",
+   "count": 2671
+  },
+  {
+   "date": "2026-12-15",
+   "party": "Silja Sól",
+   "platform": "instagram",
+   "count": 2546
+  },
+  {
+   "date": "2026-12-15",
+   "party": "Sjálfstæðisflokkur",
+   "platform": "instagram",
+   "count": 7265
+  },
+  {
+   "date": "2026-12-15",
+   "party": "Snorri Másson",
+   "platform": "instagram",
+   "count": 13491
+  },
+  {
+   "date": "2026-12-15",
+   "party": "Sósíalistaflokkurinn",
+   "platform": "instagram",
+   "count": 1195
+  },
+  {
+   "date": "2026-12-15",
+   "party": "Vinstri græn",
+   "platform": "instagram",
+   "count": 1762
+  },
+  {
+   "date": "2026-12-15",
+   "party": "Viðreisn",
+   "platform": "instagram",
+   "count": 4530
+  },
+  {
+   "date": "2026-12-15",
+   "party": "Þorbjörg Sigríður Gunnlaugsdóttir",
+   "platform": "instagram",
+   "count": 4409
+  },
+  {
+   "date": "2026-12-15",
+   "party": "Þorgerður Katrín Gunnarsdóttir",
+   "platform": "instagram",
+   "count": 19263
   }
  ],
- "last_attempt": "2026-12-13",
+ "last_attempt": "2026-12-15",
  "activity": {
   "Samfylkingin": {
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "days": 30,
    "followers": 5152,
-   "posts": 10,
+   "posts": 11,
    "reels": 5,
-   "reel_views": 51805,
-   "likes": 83.2,
-   "comments": 3.0,
+   "reel_views": 54670,
+   "likes": 81.2,
+   "comments": 3.8,
    "videos": 5
   },
   "Sjálfstæðisflokkur": {
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "days": 30,
-   "followers": 7263,
-   "posts": 20,
+   "followers": 7265,
+   "posts": 21,
    "reels": 11,
-   "reel_views": 12528,
-   "likes": 279.2,
-   "comments": 4.2,
+   "reel_views": 12982,
+   "likes": 277.5,
+   "comments": 4.1,
    "videos": 11
   },
   "Miðflokkurinn": {
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "days": 30,
-   "followers": 3566,
-   "posts": 27,
+   "followers": 3565,
+   "posts": 28,
    "reels": 17,
-   "reel_views": 19091,
-   "likes": 56.3,
+   "reel_views": 19283,
+   "likes": 55.2,
    "comments": 1.4,
    "videos": 17
   },
   "Viðreisn": {
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "days": 30,
    "followers": 4530,
-   "posts": 21,
-   "reels": 12,
-   "reel_views": 10491,
+   "posts": 23,
+   "reels": 14,
+   "reel_views": 9219,
    "likes": null,
-   "comments": 1.7,
-   "videos": 12
+   "comments": 1.6,
+   "videos": 14
   },
   "Framsóknarflokkur": {
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "days": 30,
-   "followers": 1611,
-   "posts": 13,
-   "reels": 11,
+   "followers": 1609,
+   "posts": 14,
+   "reels": 12,
    "reel_views": null,
-   "likes": 24.4,
+   "likes": 24.6,
    "comments": 0.2,
-   "videos": 11
+   "videos": 12
   },
   "Vinstri græn": {
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "days": 30,
-   "followers": 1763,
+   "followers": 1762,
    "posts": 1,
    "reels": 1,
    "reel_views": 2113,
@@ -1109,18 +1235,18 @@
    "videos": 1
   },
   "Flokkur fólksins": {
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "days": 30,
    "followers": 1249,
-   "posts": 36,
-   "reels": 19,
-   "reel_views": 21795,
-   "likes": 4.3,
+   "posts": 33,
+   "reels": 18,
+   "reel_views": 24084,
+   "likes": 4.5,
    "comments": 0.1,
-   "videos": 19
+   "videos": 18
   },
   "Sósíalistaflokkurinn": {
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "days": 30,
    "followers": 1195,
    "posts": 0,
@@ -1131,9 +1257,9 @@
    "videos": 0
   },
   "Píratar": {
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "days": 30,
-   "followers": 2099,
+   "followers": 2100,
    "posts": 0,
    "reels": 0,
    "reel_views": null,
@@ -1142,95 +1268,95 @@
    "videos": 0
   },
   "Pawel Bartoszek": {
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "days": 30,
    "followers": 972,
    "posts": 4,
    "reels": 3,
-   "reel_views": 12147,
-   "likes": 18.8,
+   "reel_views": 13048,
+   "likes": 19.0,
    "comments": 0.5,
    "videos": 3
   },
   "Þorbjörg Sigríður Gunnlaugsdóttir": {
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "days": 30,
    "followers": 4409,
-   "posts": 6,
+   "posts": 5,
    "reels": 0,
    "reel_views": null,
-   "likes": 144.0,
-   "comments": 2.0,
+   "likes": 152.5,
+   "comments": 2.2,
    "videos": 0
   },
   "Þorgerður Katrín Gunnarsdóttir": {
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "days": 30,
-   "followers": 19271,
-   "posts": 16,
+   "followers": 19263,
+   "posts": 17,
    "reels": 6,
-   "reel_views": 26387,
-   "likes": 209.6,
-   "comments": 2.9,
+   "reel_views": 26715,
+   "likes": 195.4,
+   "comments": 2.6,
    "videos": 6
   },
   "Snorri Másson": {
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "days": 30,
-   "followers": 13489,
-   "posts": 6,
-   "reels": 2,
-   "reel_views": 21532,
-   "likes": 369.5,
-   "comments": 3.7,
-   "videos": 2
+   "followers": 13491,
+   "posts": 4,
+   "reels": 1,
+   "reel_views": 16101,
+   "likes": 417.8,
+   "comments": 3.0,
+   "videos": 1
   },
   "Guðlaugur Þór Þórðarson": {
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "days": 30,
-   "followers": 7821,
+   "followers": 7820,
    "posts": 1,
    "reels": 0,
    "reel_views": null,
-   "likes": 47.0,
-   "comments": 5.0,
+   "likes": 71.0,
+   "comments": 6.0,
    "videos": 0
   },
   "Guðrún Hafsteinsdóttir": {
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "days": 30,
-   "followers": 4183,
+   "followers": 4185,
    "posts": 2,
    "reels": 2,
-   "reel_views": 3616,
-   "likes": 32.0,
-   "comments": 0.5,
+   "reel_views": 7775,
+   "likes": 49.0,
+   "comments": 1.0,
    "videos": 2
   },
   "Ingveldur Anna Sigurðardóttir": {
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "days": 30,
-   "followers": 3437,
+   "followers": 3438,
    "posts": 10,
    "reels": 8,
-   "reel_views": 4944,
-   "likes": 62.4,
-   "comments": 1.6,
+   "reel_views": 4948,
+   "likes": 62.6,
+   "comments": 1.7,
    "videos": 8
   },
   "Bryndís Haraldsdóttir": {
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "days": 30,
    "followers": 2052,
-   "posts": 6,
-   "reels": 5,
-   "reel_views": 4846,
-   "likes": 15.7,
-   "comments": 0.8,
-   "videos": 5
+   "posts": 4,
+   "reels": 3,
+   "reel_views": 5647,
+   "likes": 19.2,
+   "comments": 1.0,
+   "videos": 3
   },
   "Sigmundur Davíð Gunnlaugsson": {
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "days": 30,
    "followers": 2671,
    "posts": 0,
@@ -1241,35 +1367,35 @@
    "videos": 0
   },
   "Kristrún Frostadóttir": {
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "days": 30,
-   "followers": 235339,
-   "posts": 4,
+   "followers": 234924,
+   "posts": 5,
    "reels": 0,
    "reel_views": null,
-   "likes": 9215.8,
-   "comments": 447.8,
+   "likes": 8246.0,
+   "comments": 410.6,
    "videos": 0
   },
   "Hildur Sverrisdóttir": {
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "days": 30,
-   "followers": 2189,
+   "followers": 2190,
    "posts": 2,
    "reels": 2,
-   "reel_views": 19920,
+   "reel_views": 19948,
    "likes": 99.5,
    "comments": 6.0,
    "videos": 2
   },
   "Silja Sól": {
-   "date": "2026-12-13",
+   "date": "2026-12-15",
    "days": 30,
-   "followers": 2545,
+   "followers": 2546,
    "posts": 3,
    "reels": 2,
-   "reel_views": 23412,
-   "likes": 135.3,
+   "reel_views": 24612,
+   "likes": 138.7,
    "comments": 3.0,
    "videos": 2
   }
