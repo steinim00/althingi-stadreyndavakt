@@ -1,10 +1,10 @@
 {
  "lthing": "158",
- "fundur": "53",
- "name": "53. fundur",
- "date": "15.12.2026",
- "time": "10:30",
- "started": true,
+ "fundur": "54",
+ "name": "54. fundur",
+ "date": "16.12.2026",
+ "time": "13:30",
+ "started": false,
  "ended": false,
  "items": [
   {
@@ -15,20 +15,10 @@
    "stage": "",
    "who": "",
    "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/bferill/?ltg=158&mnr=321"
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/bferill/?ltg=158&mnr=324"
   },
   {
    "nr": "2",
-   "title": "fjárlög 2027",
-   "topic": "",
-   "kind": "Frumvarp til laga",
-   "stage": "2. umræða",
-   "who": "",
-   "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=1"
-  },
-  {
-   "nr": "3",
    "title": "aðlögunarkerfi landamæra vegna kolefnis",
    "topic": "",
    "kind": "Frumvarp til laga",
@@ -38,7 +28,7 @@
    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=233"
   },
   {
-   "nr": "4",
+   "nr": "3",
    "title": "varfærniskröfur til verðbréfafyrirtækja",
    "topic": "",
    "kind": "Frumvarp til laga",
@@ -48,11 +38,21 @@
    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=155"
   },
   {
+   "nr": "4",
+   "title": "náttúru- og innviðagjald",
+   "topic": "",
+   "kind": "Frumvarp til laga",
+   "stage": "2. umræða",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=328"
+  },
+  {
    "nr": "5",
    "title": "breyting á ýmsum lögum vegna sameiningar sýslumannsembætta",
    "topic": "",
    "kind": "Frumvarp til laga",
-   "stage": "2. umræða",
+   "stage": "framhald 2. umræðu",
    "who": "",
    "to": "",
    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=364"
