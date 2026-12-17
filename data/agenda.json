@@ -1,48 +1,48 @@
 {
  "lthing": "158",
- "fundur": "54",
- "name": "54. fundur",
- "date": "16.12.2026",
- "time": "13:30",
- "started": true,
+ "fundur": "55",
+ "name": "55. fundur",
+ "date": "17.12.2026",
+ "time": "10:30",
+ "started": false,
  "ended": false,
  "items": [
   {
    "nr": "1",
-   "title": "Störf þingsins",
+   "title": "óundirbúinn fyrirspurnatími",
    "topic": "",
-   "kind": "störf þingsins",
+   "kind": "óundirbúinn fyrirspurnatími",
    "stage": "",
    "who": "",
    "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/bferill/?ltg=158&mnr=324"
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/bferill/?ltg=158&mnr=326"
   },
   {
    "nr": "2",
-   "title": "aðlögunarkerfi landamæra vegna kolefnis",
+   "title": "þróun raforkuverðs á smásölumarkaði",
    "topic": "",
-   "kind": "Frumvarp til laga",
-   "stage": "3. umræða",
+   "kind": "Beiðni um skýrslu",
+   "stage": "hvort leyfð skuli",
    "who": "",
    "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=233"
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=414"
   },
   {
    "nr": "3",
-   "title": "varfærniskröfur til verðbréfafyrirtækja",
+   "title": "ráðstöfun Breiðafjarðarferjunnar Baldurs sumarið 2026",
    "topic": "",
-   "kind": "Frumvarp til laga",
-   "stage": "2. umræða",
+   "kind": "Beiðni um skýrslu",
+   "stage": "hvort leyfð skuli",
    "who": "",
    "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=155"
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=415"
   },
   {
    "nr": "4",
    "title": "náttúru- og innviðagjald",
    "topic": "",
    "kind": "Frumvarp til laga",
-   "stage": "2. umræða",
+   "stage": "framhald 2. umræðu",
    "who": "",
    "to": "",
    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=328"
@@ -66,6 +66,26 @@
    "who": "",
    "to": "",
    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=2"
+  },
+  {
+   "nr": "7",
+   "title": "skattar og gjöld",
+   "topic": "tekjuskattur, tollar o.fl.",
+   "kind": "Frumvarp til laga",
+   "stage": "2. umræða",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=329"
+  },
+  {
+   "nr": "8",
+   "title": "fjármálafyrirtæki",
+   "topic": "EES-reglur",
+   "kind": "Frumvarp til laga",
+   "stage": "2. umræða",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=293"
   }
  ]
 }
