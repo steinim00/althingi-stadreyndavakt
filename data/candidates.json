@@ -1070,5 +1070,269 @@
   "date": "17.12.2026",
   "claim": "Fjöldi annarra pakkaferða sem innihalda Gullna hringinn með einum eða öðrum hætti er að hækka um 30–60%.",
   "speech": "https://www.althingi.is/altext/raeda/158/rad20261217T112103.html"
+ },
+ {
+  "key": "2f2d2f93e3da",
+  "speaker": "Jens Garðar Helgason",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "15.12.2026",
+  "claim": "Nú höfum við skuldbundið okkur í 1,5% framlag til NATO sem er um 75 milljarðar á ári til björgunar- og varnartengdrar starfsemi.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T154315.html"
+ },
+ {
+  "key": "bcb299b1fac0",
+  "speaker": "Sigmundur Davíð Gunnlaugsson",
+  "party": "Miðflokkurinn",
+  "date": "15.12.2026",
+  "claim": "En þetta er ekki bara spurning um 3 milljarða sparnað á næsta ári.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T155242.html"
+ },
+ {
+  "key": "d52f6b2106b7",
+  "speaker": "Sigurður Ingi Jóhannsson",
+  "party": "Framsókn",
+  "date": "15.12.2026",
+  "claim": "Á sama tíma áformar þessi ríkisstjórn að setja svona á bilinu 32–33 milljarða í allt viðhald og allar nýfjárfestingar á vegakerfinu, sem er 10 milljörðum lægri upphæð en bara kílómetragjaldið.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T155357.html"
+ },
+ {
+  "key": "4b313c2f3216",
+  "speaker": "Sigurður Ingi Jóhannsson",
+  "party": "Framsókn",
+  "date": "15.12.2026",
+  "claim": "Hér er ég ekki að telja með vörugjöld, sem eru 15 milljarðar, eða bifreiðagjöldin, sem eru einhver álíka tala, og hvað þá virðisaukaskatt eða slíkt.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T155357.html"
+ },
+ {
+  "key": "420ecd4c63ff",
+  "speaker": "Sigurður Ingi Jóhannsson",
+  "party": "Framsókn",
+  "date": "15.12.2026",
+  "claim": "Ég segi þetta vegna þess að ríkisstjórnin hefur haldið því fram að hækkun á vörugjöldum í fyrra upp á 7,5 milljarða, kílómetragjald og veiðigjöld hafi allt átt að fara í uppbyggingu á vegum en er einungis að fara í höfuðborgarsáttmálann.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T155357.html"
+ },
+ {
+  "key": "592e29a564a1",
+  "speaker": "Njáll Trausti Friðbertsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "15.12.2026",
+  "claim": "Í fjárlögum hafa þetta verið um 600 milljónir síðustu sex ár, síðan hún var tekin í notkun í september 2020.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T155539.html"
+ },
+ {
+  "key": "dab7a0e36ccc",
+  "speaker": "Njáll Trausti Friðbertsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "15.12.2026",
+  "claim": "Í tengslum við þessi fjárlög, í vinnslu nefndarinnar, kom fram að fjármálaráðuneytið ætlaði að setja 100 milljónir inn í fjárlögin og innviðaráðuneytið aðrar 100 milljónir.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T155539.html"
+ },
+ {
+  "key": "04c6df3a3f56",
+  "speaker": "Njáll Trausti Friðbertsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "15.12.2026",
+  "claim": "Til þess að tryggja að fullu loftbrúna með þeim hætti sem við þekkjum hana vantar 100 milljónir.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T155539.html"
+ },
+ {
+  "key": "2dbc68968f1d",
+  "speaker": "Arna Lára Jónsdóttir",
+  "party": "Samfylkingin",
+  "date": "15.12.2026",
+  "claim": "Ég bara minni á að þau voru 12,4 milljarðar árið 2024 og eru komin núna í 18,6 milljarða, enda ekki skrýtið; það er mjög mikil þörf á því að vinna á innviðaskuldinni í viðhaldi vega þannig að ég er sérstaklega ánægð með þetta og líka á tímum aðhalds og aga í ríkisfjármálum.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T155815.html"
+ },
+ {
+  "key": "ad6103488e2e",
+  "speaker": "Arna Lára Jónsdóttir",
+  "party": "Samfylkingin",
+  "date": "15.12.2026",
+  "claim": "Hér erum við til að mynda að bæta í viðhald vega um 1 milljarð kr.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T155815.html"
+ },
+ {
+  "key": "16cca7a8d6e8",
+  "speaker": "Arna Lára Jónsdóttir",
+  "party": "Samfylkingin",
+  "date": "15.12.2026",
+  "claim": "þannig að framlög til viðhalds vega eru komin í 18,6 milljarða og hafa aldrei verið svona há.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T155815.html"
+ },
+ {
+  "key": "bb661444f6b6",
+  "speaker": "Arna Lára Jónsdóttir",
+  "party": "Samfylkingin",
+  "date": "15.12.2026",
+  "claim": "Loftbrú hefur aldrei verið jafn vel fjármögnuð og við erum að gera ráð fyrir núna; 800 milljónir.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T155815.html"
+ },
+ {
+  "key": "3a6d5e3cc509",
+  "speaker": "Lilja Rafney Magnúsdóttir",
+  "party": "Flokkur fólksins",
+  "date": "15.12.2026",
+  "claim": "Við erum að bæta aukamilljarði í viðhald til vega svo að heildarframlagið verði 18,6 milljarðar en það var 12,8 milljarðar 2024.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T160019.html"
+ },
+ {
+  "key": "6968e00f8033",
+  "speaker": "Lilja Rafney Magnúsdóttir",
+  "party": "Flokkur fólksins",
+  "date": "15.12.2026",
+  "claim": "Engin ríkisstjórn hefur sett jafnmikið fé í flugsamgöngur á landsbyggðinni, 2,3 milljarða, sem er 30% raunaukning frá árinu 2024.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T160019.html"
+ },
+ {
+  "key": "5947fff8f8f2",
+  "speaker": "Lilja Rafney Magnúsdóttir",
+  "party": "Flokkur fólksins",
+  "date": "15.12.2026",
+  "claim": "Þetta er um 5 milljörðum hærri fjárhæð en fyrri ríkisstjórn áætlaði fyrir árið 2027.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T160019.html"
+ },
+ {
+  "key": "4c32760b45e0",
+  "speaker": "Sigurður Ingi Jóhannsson",
+  "party": "Framsókn",
+  "date": "15.12.2026",
+  "claim": "Tækjum við saman viðhald og fjárfestingar í vegum á tímabilinu 2021 til 2024, 2025, þá eru það 35 milljarðar á verðlagi þessa árs.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T160322.html"
+ },
+ {
+  "key": "6c70085fc0ce",
+  "speaker": "Njáll Trausti Friðbertsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "15.12.2026",
+  "claim": "Og þó að það sé bætt við 200 milljónum — þingmenn meiri hlutans eru ekki alveg með á hreinu hvort þær eru 100 eða 200, en þær eru 200 eins og við skiljum þetta í fjárlaganefnd.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T160431.html"
+ },
+ {
+  "key": "ed06256aeca1",
+  "speaker": "Njáll Trausti Friðbertsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "15.12.2026",
+  "claim": "Ef við værum að uppfæra tölurnar frá 2014 þegar sjóðurinn hóf starfsemi þá væru um 500 milljónir í sjóðnum á ári.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T160932.html"
+ },
+ {
+  "key": "af1654914aa2",
+  "speaker": "Njáll Trausti Friðbertsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "15.12.2026",
+  "claim": "Þá erum við með svipaða tölu og hefur verið á síðustu árum þar sem þingið hefur komið inn með auka 100 milljónir á ári.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T160932.html"
+ },
+ {
+  "key": "72244aa811b7",
+  "speaker": "Halla Hrund Logadóttir",
+  "party": "Framsókn",
+  "date": "15.12.2026",
+  "claim": "sem tengjast orkusparnaði þegar kemur að gróðurhúsum og fleiru, þannig að förum vel með féð en tökum þátt í framþróun og gleymum ekki sögu þessa mikilvæga sjóðs sem hitar hvert einasta hús eða 90% húsa á Íslandi í dag.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T161543.html"
+ },
+ {
+  "key": "532eb6ad0ef4",
+  "speaker": "Arna Lára Jónsdóttir",
+  "party": "Samfylkingin",
+  "date": "15.12.2026",
+  "claim": "Með því að hækka þetta gjald erum við að jafna raforkukostnað um 95%.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T161732.html"
+ },
+ {
+  "key": "922253ec46b6",
+  "speaker": "Njáll Trausti Friðbertsson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "15.12.2026",
+  "claim": "Fjárlagaliðurinn hér er 186 milljónir og það er ekki hægt að koma með nákvæmari tölur fyrr en það kemur bara í ljós hvernig sameiningar sem eru fyrirhugaðar á næsta ári gætu litið út.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T162122.html"
+ },
+ {
+  "key": "84320358656b",
+  "speaker": "Karl Gauti Hjaltason",
+  "party": "Miðflokkurinn",
+  "date": "15.12.2026",
+  "claim": "Hér er tillaga frá Miðflokknum um að leggja niður loftslagsráð, 67 litlar milljónir.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T162727.html"
+ },
+ {
+  "key": "7e1c7893a124",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "15.12.2026",
+  "claim": "Hér sé sparnaður upp á 2,4 milljarða en það á að eyða 2,4 milljörðum og það mun koma fram í ríkisreikningi, koma í afkomu ríkissjóðs.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T163021.html"
+ },
+ {
+  "key": "4438483b27cd",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "15.12.2026",
+  "claim": "Ef við skoðum þennan lið sjáum við að ríkisstjórnin ætlaði ekki að setja krónu í þjóðarhöll, tekur bara niður 2,4 milljarða og nær þessum fína sparnaði.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T163021.html"
+ },
+ {
+  "key": "86bd8cde9680",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "15.12.2026",
+  "claim": "Hún ætlar að setja 2,4 milljarða í þjóðarhöll, ætlar bara ekki að sýna það.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T163021.html"
+ },
+ {
+  "key": "2fe8b1dcd49e",
+  "speaker": "Dagur B. Eggertsson",
+  "party": "Samfylkingin",
+  "date": "15.12.2026",
+  "claim": "Það er gaman að geta greitt atkvæði með því að meiri hluti fjárlaganefndar og ríkisstjórnarflokkarnir eru að auka framlög í Kvikmyndasjóð um rúmlega 300 milljónir, setja 50 milljónir í sérstakan sjóð innan Kvikmyndamiðstöðvar sem mun styrkja kvikmyndahátíðir og viðburði sem tengjast skapandi greinum.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T163156.html"
+ },
+ {
+  "key": "902d3631bd9d",
+  "speaker": "Þorgrímur Sigmundsson",
+  "party": "Miðflokkurinn",
+  "date": "15.12.2026",
+  "claim": "Þar er hækkunin 92,3%, held ég að ég fari rétt með.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T163428.html"
+ },
+ {
+  "key": "3386762b225d",
+  "speaker": "Þorgrímur Sigmundsson",
+  "party": "Miðflokkurinn",
+  "date": "15.12.2026",
+  "claim": "Það getur ekki talist eðlilegt að leggja á landbúnaðinn að fara í hér um bil 100% hækkun á þeim grundvelli að það gangi svo vel.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T163428.html"
+ },
+ {
+  "key": "b1d8866d1b3c",
+  "speaker": "Sandra Sigurðardóttir",
+  "party": "Viðreisn",
+  "date": "15.12.2026",
+  "claim": "Hér erum við að leggja til aukið fjármagn í ferðasjóð ÍSÍ um 100 milljónir.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T163900.html"
+ },
+ {
+  "key": "58106b19a9ec",
+  "speaker": "Þorgerður Katrín Gunnarsdóttir",
+  "party": "Viðreisn",
+  "date": "15.12.2026",
+  "claim": "Við Íslendingar erum ásamt tveimur öðrum Norðurlandaþjóðum að fara að halda hér heimsmeistaramót í handbolta árið 2031.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T164413.html"
+ },
+ {
+  "key": "1e303831450f",
+  "speaker": "Karl Gauti Hjaltason",
+  "party": "Miðflokkurinn",
+  "date": "15.12.2026",
+  "claim": "Hér erum við að leggja til fjórðungsaðhald hjá Ríkisútvarpinu, einungis fjórðung, en við spörum samt 2,5 milljarða.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T164725.html"
+ },
+ {
+  "key": "346c538ed2c5",
+  "speaker": "Guðlaugur Þór Þórðarson",
+  "party": "Sjálfstæðisflokkurinn",
+  "date": "15.12.2026",
+  "claim": "En ég vek athygli á því, þar sem línan var Þjóðarhöll — mínus 2,4 milljarðar af því sem það kostar á næsta ári — að hún sagði: Hún mun rísa.",
+  "speech": "https://www.althingi.is/altext/raeda/158/rad20261215T164851.html"
  }
 ]
