@@ -8179,5 +8179,85 @@
    "https://www.althingi.is/altext/raeda/158/rad20261214T140351.html",
    "https://www.althingi.is/altext/raeda/158/rad20261214T140522.html"
   ]
+ },
+ {
+  "lthing": 158,
+  "date": "17.12.2026",
+  "topic": "vinnubrögð ríkisstjórnarinnar",
+  "asker": "Sigmundur Davíð Gunnlaugsson",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/158/rad20261217T104337.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261217T104600.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261217T104811.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261217T104935.html"
+  ]
+ },
+ {
+  "lthing": 158,
+  "date": "17.12.2026",
+  "topic": "málefni Landsvirkjunar",
+  "asker": "Stefán Vagn Stefánsson",
+  "asker_party": "Framsókn",
+  "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/158/rad20261217T105100.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261217T105251.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261217T105511.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261217T105628.html"
+  ]
+ },
+ {
+  "lthing": 158,
+  "date": "17.12.2026",
+  "topic": "viðbrögð við umsögnum um frumvarp til laga um náttúru- og innviðagjald",
+  "asker": "Sigríður Á. Andersen",
+  "asker_party": "Miðflokkurinn",
+  "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/158/rad20261217T105803.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261217T110042.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261217T110317.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261217T110442.html"
+  ]
+ },
+ {
+  "lthing": 158,
+  "date": "17.12.2026",
+  "topic": "horfur og aðgerðir í efnahagsmálum",
+  "asker": "Hildur Sverrisdóttir",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Kristrún Frostadóttir",
+  "asked_title": "forsætisráðherra",
+  "asked_party": "Samfylkingin",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/158/rad20261217T110700.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261217T110942.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261217T111221.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261217T111420.html"
+  ]
+ },
+ {
+  "lthing": 158,
+  "date": "17.12.2026",
+  "topic": "kostnaðar- og áhrifamat vegna áforma um gjaldtöku á ferðamenn",
+  "asker": "Jón Gunnarsson",
+  "asker_party": "Sjálfstæðisflokkurinn",
+  "asked": "Hanna Katrín Friðriksson",
+  "asked_title": "atvinnuvegaráðherra",
+  "asked_party": "Viðreisn",
+  "speeches": [
+   "https://www.althingi.is/altext/raeda/158/rad20261217T111605.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261217T111830.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261217T112103.html",
+   "https://www.althingi.is/altext/raeda/158/rad20261217T112247.html"
+  ]
  }
 ]
