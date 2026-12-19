@@ -1,10 +1,10 @@
 {
  "lthing": "158",
- "fundur": "56",
- "name": "56. fundur",
- "date": "18.12.2026",
- "time": "10:30",
- "started": true,
+ "fundur": "57",
+ "name": "57. fundur",
+ "date": "19.12.2026",
+ "time": "11:00",
+ "started": false,
  "ended": false,
  "items": [
   {
@@ -12,50 +12,20 @@
    "title": "breyting á ýmsum lögum vegna fjárlaga 2027",
    "topic": "",
    "kind": "Frumvarp til laga",
-   "stage": "framhald 2. umræðu",
+   "stage": "2. umræða",
    "who": "",
    "to": "",
    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=2"
   },
   {
    "nr": "2",
-   "title": "skattar og gjöld",
-   "topic": "tekjuskattur, tollar o.fl.",
+   "title": "fjáraukalög 2026",
+   "topic": "",
    "kind": "Frumvarp til laga",
    "stage": "2. umræða",
    "who": "",
    "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=329"
-  },
-  {
-   "nr": "3",
-   "title": "fjármálafyrirtæki",
-   "topic": "EES-reglur",
-   "kind": "Frumvarp til laga",
-   "stage": "2. umræða",
-   "who": "",
-   "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=293"
-  },
-  {
-   "nr": "4",
-   "title": "breyting á ýmsum lögum vegna sameiningar sýslumannsembætta",
-   "topic": "",
-   "kind": "Frumvarp til laga",
-   "stage": "framhald 2. umræðu",
-   "who": "",
-   "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=364"
-  },
-  {
-   "nr": "5",
-   "title": "náttúru- og innviðagjald",
-   "topic": "",
-   "kind": "Frumvarp til laga",
-   "stage": "framhald 2. umræðu",
-   "who": "",
-   "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=328"
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=402"
   }
  ]
 }
