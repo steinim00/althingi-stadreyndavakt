@@ -1,24 +1,44 @@
 {
  "lthing": "158",
- "fundur": "57",
- "name": "57. fundur",
- "date": "19.12.2026",
+ "fundur": "59",
+ "name": "59. fundur",
+ "date": "21.12.2026",
  "time": "11:00",
- "started": true,
+ "started": false,
  "ended": false,
  "items": [
   {
    "nr": "1",
-   "title": "breyting á ýmsum lögum vegna fjárlaga 2027",
+   "title": "biðlistar eftir skurðaðgerðum",
    "topic": "",
+   "kind": "Beiðni um skýrslu",
+   "stage": "hvort leyfð skuli",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=421"
+  },
+  {
+   "nr": "2",
+   "title": "skattar og gjöld",
+   "topic": "tekjuskattur, tollar o.fl.",
    "kind": "Frumvarp til laga",
    "stage": "2. umræða",
    "who": "",
    "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=2"
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=329"
   },
   {
-   "nr": "2",
+   "nr": "3",
+   "title": "fjármálafyrirtæki",
+   "topic": "EES-reglur",
+   "kind": "Frumvarp til laga",
+   "stage": "2. umræða",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=293"
+  },
+  {
+   "nr": "4",
    "title": "fjáraukalög 2026",
    "topic": "",
    "kind": "Frumvarp til laga",
@@ -26,6 +46,26 @@
    "who": "",
    "to": "",
    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=402"
+  },
+  {
+   "nr": "5",
+   "title": "breyting á ýmsum lögum vegna sameiningar sýslumannsembætta",
+   "topic": "",
+   "kind": "Frumvarp til laga",
+   "stage": "framhald 2. umræðu",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=364"
+  },
+  {
+   "nr": "6",
+   "title": "náttúru- og innviðagjald",
+   "topic": "",
+   "kind": "Frumvarp til laga",
+   "stage": "framhald 2. umræðu",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=328"
   }
  ]
 }
