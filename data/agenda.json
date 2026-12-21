@@ -1,71 +1,111 @@
 {
  "lthing": "158",
- "fundur": "59",
- "name": "59. fundur",
- "date": "21.12.2026",
- "time": "11:00",
- "started": true,
+ "fundur": "60",
+ "name": "60. fundur",
+ "date": "22.12.2026",
+ "time": "10:00",
+ "started": false,
  "ended": false,
  "items": [
   {
    "nr": "1",
-   "title": "biðlistar eftir skurðaðgerðum",
+   "title": "Kosning eins aðalmanns í stað Kristínar Edwald og eins varamanns í stað Iðunnar Garðarsdóttur í landskjörstjórn, skv. 12. gr. laga nr. 112/2021, um kosningar",
    "topic": "",
-   "kind": "Beiðni um skýrslu",
-   "stage": "hvort leyfð skuli",
+   "kind": "kosningar",
+   "stage": "",
    "who": "",
    "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=421"
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/bferill/?ltg=158&mnr=342"
   },
   {
    "nr": "2",
-   "title": "skattar og gjöld",
-   "topic": "tekjuskattur, tollar o.fl.",
-   "kind": "Frumvarp til laga",
-   "stage": "2. umræða",
+   "title": "Kosning tveggja áheyrnarfulltrúa sem sitja stjórnarfundi Ganga og brúar ohf. skv. 5. gr. laga nr. 70/2026",
+   "topic": "",
+   "kind": "kosningar",
+   "stage": "",
    "who": "",
    "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=329"
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/bferill/?ltg=158&mnr=343"
   },
   {
    "nr": "3",
-   "title": "fjármálafyrirtæki",
-   "topic": "EES-reglur",
-   "kind": "Frumvarp til laga",
-   "stage": "2. umræða",
+   "title": "frestun á fundum Alþingis",
+   "topic": "",
+   "kind": "Tillaga til þingsályktunar",
+   "stage": "ein umræða",
    "who": "",
    "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=293"
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=429"
   },
   {
    "nr": "4",
-   "title": "fjáraukalög 2026",
+   "title": "breyting á ýmsum lögum vegna fjárlaga 2027",
    "topic": "",
    "kind": "Frumvarp til laga",
-   "stage": "2. umræða",
+   "stage": "3. umræða",
    "who": "",
    "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=402"
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=2"
   },
   {
    "nr": "5",
-   "title": "breyting á ýmsum lögum vegna sameiningar sýslumannsembætta",
-   "topic": "",
+   "title": "skattar og gjöld",
+   "topic": "tekjuskattur, tollar o.fl.",
    "kind": "Frumvarp til laga",
-   "stage": "framhald 2. umræðu",
+   "stage": "3. umræða",
    "who": "",
    "to": "",
-   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=364"
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=329"
   },
   {
    "nr": "6",
    "title": "náttúru- og innviðagjald",
    "topic": "",
    "kind": "Frumvarp til laga",
-   "stage": "framhald 2. umræðu",
+   "stage": "3. umræða",
    "who": "",
    "to": "",
    "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=328"
+  },
+  {
+   "nr": "7",
+   "title": "fjármálafyrirtæki",
+   "topic": "EES-reglur",
+   "kind": "Frumvarp til laga",
+   "stage": "3. umræða",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=293"
+  },
+  {
+   "nr": "8",
+   "title": "breyting á ýmsum lögum vegna sameiningar sýslumannsembætta",
+   "topic": "",
+   "kind": "Frumvarp til laga",
+   "stage": "3. umræða",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=364"
+  },
+  {
+   "nr": "9",
+   "title": "varfærniskröfur til verðbréfafyrirtækja",
+   "topic": "",
+   "kind": "Frumvarp til laga",
+   "stage": "3. umræða",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=155"
+  },
+  {
+   "nr": "10",
+   "title": "brottfall laga um Söfnunarsjóð lífeyrisréttinda",
+   "topic": "",
+   "kind": "Frumvarp til laga",
+   "stage": "2. umræða",
+   "who": "",
+   "to": "",
+   "url": "https://www.althingi.is/thingstorf/thingmalalistar-eftir-thingum/ferill/?ltg=158&mnr=292"
   }
  ]
 }
