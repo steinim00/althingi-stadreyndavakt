@@ -4,7 +4,7 @@
  "name": "59. fundur",
  "date": "21.12.2026",
  "time": "11:00",
- "started": false,
+ "started": true,
  "ended": false,
  "items": [
   {
